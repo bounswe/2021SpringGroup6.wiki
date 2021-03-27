@@ -39,7 +39,7 @@ CAN ATAKAN UĞUR
 **Task5:** DENİZ ARDA BUDAK\
 **Task6:** BERK ATIL (In fact, done during the lecture, but noted first time in a written document in this meeting.)\
 **Task7:** MUSA NURİ İHTİYAR\
-**Task8:** BERK ATIL
+**Task8:** BERK ATIL\
 **Task9:** ELİF SEMA BALCIOĞLU
 
 ## Conclusion
