@@ -26,6 +26,7 @@ CAN ATAKAN UĞUR
 6. Selecting a person as spokesman who will be responsible for the communication between the group and teaching staff
 7. Selecting a person as writer of the meetings 
 8. Preparing a page about how to communicate
+9. Preparing tools over which we can communicate (Slack etc.)
 - Reminding ourselves that each person should keep track of what is done personally for each week in addition to the collaborative effort.
 
 ## Results
@@ -39,6 +40,7 @@ CAN ATAKAN UĞUR
 **Task6:** BERK ATIL (In fact, done during the lecture, but noted first time in a written document in this meeting.)\
 **Task7:** MUSA NURİ İHTİYAR\
 **Task8:** BERK ATIL
+**Task9:** ELİF SEMA BALCIOĞLU
 
 ## Conclusion
 The meeting was a good starting point for us. All the necessary issues are discussed.
