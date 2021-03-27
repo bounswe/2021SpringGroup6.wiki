@@ -26,7 +26,7 @@ CAN ATAKAN UĞUR
 6. Selecting a person as spokesman who will be responsible for the communication between the group and teaching staff
 7. Selecting a person as writer of the meetings 
 8. Preparing a page about how to communicate
-9. Preparing tools over which we can communicate (Slack etc.)
+9. Preparing tools over which we can communicate (like Slack)
 - Reminding ourselves that each person should keep track of what is done personally for each week in addition to the collaborative effort.
 
 ## Results
