@@ -35,7 +35,7 @@ CAN ATAKAN UĞUR
 **Task1:** İBRAHİM MELİH AKTAŞ\
 **Task2:** ELİF SEMA BALCIOĞLU (Design part) and ÖMER FARUK SÜVE (Implementation part)\
 **Task3:** EKREM YUSUF EKMEKCİ\
-**Task4:** CAN ATAKAN UĞUR (who will use not only his personal research but also benefit from the research of other people in order to depict group's idea better\
+**Task4:** CAN ATAKAN UĞUR (who will use not only his personal research but also benefit from the research of other people in order to depict group's idea better)\
 **Task5:** DENİZ ARDA BUDAK\
 **Task6:** BERK ATIL (In fact, done during the lecture, but noted first time in a written document in this meeting.)\
 **Task7:** MUSA NURİ İHTİYAR\
