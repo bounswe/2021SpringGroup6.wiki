@@ -6,6 +6,7 @@
 ## Team
 * [Berk Atıl](https://github.com/bounswe/2021SpringGroup6/wiki/Berk-At%C4%B1l)
 * [Elif Sema Balcıoğlu](https://github.com/bounswe/2021SpringGroup6/wiki/Elif-Sema-Balc%C4%B1o%C4%9Flu)
+* [İbrahim Melih Aktaş](https://github.com/bounswe/2021SpringGroup6/wiki/%C4%B0brahim-Melih-Akta%C5%9F)
 
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
