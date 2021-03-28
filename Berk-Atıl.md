@@ -10,4 +10,4 @@ I am Berk and a senior Computer Engineering student at Bogazici University. I am
 ## Contact Information
 * [Linkedin](https://www.linkedin.com/in/berk-at%C4%B1l-7316b5133/)
 * [Github](https://github.com/berkatil)
-* [Mail](berk.atil@boun.edu.tr)
+* **Mail**: berk.atil@boun.edu.tr
