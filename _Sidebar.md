@@ -1,0 +1,10 @@
+## General
+:house:	[Home](https://github.com/bounswe/2021SpringGroup6/wiki)  
+
+:telephone_receiver: [Communication Plan](https://github.com/bounswe/2021SpringGroup6/wiki/Communication-Plan) 
+ 
+## Team
+## Meeting Notes
+* [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
+
+## Research 
