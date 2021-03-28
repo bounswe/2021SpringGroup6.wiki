@@ -4,6 +4,7 @@
 :telephone_receiver: [Communication Plan](https://github.com/bounswe/2021SpringGroup6/wiki/Communication-Plan) 
  
 ## Team
+* [Berk Atıl](https://github.com/bounswe/2021SpringGroup6/wiki/Berk-At%C4%B1l)
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 
