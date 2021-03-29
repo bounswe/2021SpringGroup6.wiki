@@ -4,10 +4,10 @@ I am Ekrem. I am a junior computer engineering student at Boğaziçi University.
 
 # Skills
 
-C++, Javascript
+* C++, Javascript
 
 # Contact
 
-[Linkedin](https://www.linkedin.com/in/eye78/)
+* [Linkedin](https://www.linkedin.com/in/eye78/)
 
-[E-mail](mailto:ekremyusufekmekci@gmail.com)
+* [E-mail](mailto:ekremyusufekmekci@gmail.com)
