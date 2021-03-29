@@ -8,6 +8,8 @@ I am Ekrem. I am a junior computer engineering student at Boğaziçi University.
 
 # Contact
 
+* [Github](https://github.com/eye-78)
+
 * [Linkedin](https://www.linkedin.com/in/eye78/)
 
 * [E-mail](mailto:ekremyusufekmekci@gmail.com)
