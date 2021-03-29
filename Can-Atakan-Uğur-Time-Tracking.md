@@ -1,0 +1,21 @@
+# 1st Week
+
+### Git Research
+**Date:** 27.03.2021   
+**Task:** Studying Git    
+**Details:** I  watched some videos about Git and Github because I needed a background.   
+**Duration:** 1 Hour
+
+### GitHub Repository Research
+**Date:** 28.03.2021   
+**Task:** Conducting a research about repositories that I am interested in 
+**Details:** I firstly searched for well-known projects in the space. Then, I checked some of my favorite projects' source codes, and relevant repositories. I examined those by checking their README, Issues, Pull requests, etc. and created a file to brief my work.
+**Duration:** 1.5 Hours  
+
+### Assigned Work
+**Date:** 28.03.2021  
+**Task:** To create a report for everyone's Github Repository Research and put it to the Wiki page
+**Details:** My task for the first week was to write a report including everyone's favorite repositories and make some inferences from these research. Then I was supposed to add this final work to the Wiki page of our repository.
+**Duration:** 1 Hour
+
+**Total Time Spent on Week 1:** 3 hours and 30 minutes of personal effort and 40 minutes for the group meeting. 
