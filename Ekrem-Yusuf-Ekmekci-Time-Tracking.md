@@ -1,0 +1,25 @@
+## Week 1
+* **Task 1**: Learn git   
+  Type: Research and Learning   
+  Details: I watched a [youtube video](https://www.youtube.com/watch?v=1ffBJ4sVUb4) about git.   
+  Duration: 1,5 hours   
+
+* **Task 2**: Explore Github   
+  Type: Research   
+  Details: I searched for best github repositories and starred the ones that I liked.   
+  Duration: 1,5 hours
+
+* **Task 3**: Meet with teammates and share tasks   
+  Type: Meeting   
+  Details: We met via Zoom.   
+  Duration: 40 minutes.
+
+* **Task 4**: Create Personal Wiki Page   
+  Type: Research and Learning   
+  Details: I copy-pasted other's pages.   
+  Duration: 10 minutes
+
+* **Task 5**: Assign tasks to teammates on Github   
+  Type: Organization   
+  Details: I should have assign my teammates their tasks but I did not. Then, they assinged the tasks themselves.   
+  Duration: None
