@@ -3,7 +3,7 @@
 ### Group Meeting
 **Date:** 26.03.2021 \
 **Type:** Meeting \
-**Task:** We did a Zoom Meeting with my group. \
+**Task:** Do a Zoom Meeting with my group. \
 **Details:** We have introduced ourselves to the group, allocated the tasks and did some planning for the future. \
 **Duration:** 40 Minutes
 
