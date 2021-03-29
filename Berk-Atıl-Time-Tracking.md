@@ -16,7 +16,7 @@
 
 **Date:** 28.03.2021  
 **Task:** Creating a Personal Wiki Page  
-**Details:** Firstly I created an issue for this task and then I created my personal Wiki Page.  
+**Details:** Firstly I created an issue for this and then I created my personal Wiki Page.  
 **Duration:** 25 minutes  
 **Type of Work:** Documents  
 
