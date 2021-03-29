@@ -1,4 +1,4 @@
-# Self introduction
+# Who am I?
 I am a junior computer engineering student in Boğaziçi University. I am interested in machine learning and computer vision. 
 # My skills:
 - Programming languages: Python, C++, Java
