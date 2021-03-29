@@ -28,4 +28,4 @@
 **Details:** I took a look at the GitHub repositories of the libraries I previously knew and examined their source code. I also searched for some intriguing repositories which I did not know and inspected them. \
 **Duration:** 40 Minutes
 
-**Total time spent on Week 1:** 3 hours and 20 minutes of personal effort and 40 minutes for the group meeting. 
+**Total time spent on Week 1:** 4 hours and 10 minutes of personal effort and 40 minutes for the group meeting. 
