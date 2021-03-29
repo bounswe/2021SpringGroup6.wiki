@@ -6,7 +6,8 @@
 
 * **Task 2**: Explore Github   
   Type: Research   
-  Details: I searched for best github repositories and starred the ones that I liked.   
+  Details: I searched for best github repositories and starred the ones that I liked. 
+[Some of them are listed here](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)   
   Duration: 1,5 hours
 
 * **Task 3**: Meet with teammates and share tasks   
@@ -16,7 +17,7 @@
 
 * **Task 4**: Create Personal Wiki Page   
   Type: Research and Learning   
-  Details: I copy-pasted other's pages.   
+  Details: I copy-pasted other's pages. [This is mine](https://github.com/bounswe/2021SpringGroup6/wiki/Ekrem-Yusuf-Ekmekci)   
   Duration: 10 minutes
 
 * **Task 5**: Assign tasks to teammates on Github   
