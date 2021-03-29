@@ -3,7 +3,7 @@
 ### Group Meeting
 **Date:** 26.03.2021 \
 **Type:** Meeting \
-**Task:** Do a Zoom Meeting with my group. \
+**Task:** Do a Zoom Meeting with my group \
 **Details:** We have introduced ourselves to the group, allocated the tasks and did some planning for the future. \
 **Duration:** 40 Minutes
 
@@ -24,7 +24,7 @@
 ### GitHub Repository Research
 **Date:** 29.03.2021 \
 **Type:** Research \
-**Task:** Do research about some interesting and popular GitHub repositories. \
+**Task:** Do research about some interesting and popular GitHub repositories \
 **Details:** I took a look at the GitHub repositories of the libraries I previously knew and examined their source code. I also searched for some intriguing repositories which I did not know and inspected them. \
 **Duration:** 40 Minutes
 
