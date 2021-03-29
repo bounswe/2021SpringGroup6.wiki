@@ -81,3 +81,4 @@ An open-source cross-platform library mainly focused on real time computer visio
 - Most of the library is implemented in C++ since computer vision is an area which requires solid performance.
 - It is the most popular and widely used computer vision library.
 - It has a brief and a concise readme file, in which there are hyperlinks to home webpage of the library and documentation of the library.
+- The files are methodically arranged and looks very neat.
