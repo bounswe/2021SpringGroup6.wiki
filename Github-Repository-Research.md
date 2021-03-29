@@ -73,5 +73,5 @@ A data repository for COVID-19 provided by John Hopkins University Center for Sy
 # [Caffe](https://github.com/BVLC/caffe) (Provided by Berk Atıl)
 An easy to use and fast deep learning framework for some state of the art (SOTA) deep learning models.
 - It has a very compact README that explains the details of the repository in short.
-- It contains informative Wiki Pages that provides some installation instructions and usage examples.
+- It contains informative Wiki Pages that provide some installation instructions and usage examples.
 - It is also maintained very well which can be understood from that there are a lot of issues created before and they were solved quickly.
