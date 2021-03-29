@@ -22,7 +22,7 @@
 
 ### Preparation
 **Date:** 26.03.2021  
-**Task:** Discovering Issue Label Ideas
+**Task:** Discovering Issue Label Ideas  
 **Details:** Before Group Meeting 1, I researched labeling schemes that are recommended and considered as best practices.  
 Resources I Used:  
 - https://blog.adam-marsden.co.uk/better-github-labels-f1360b43e0a7
