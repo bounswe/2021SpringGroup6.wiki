@@ -10,4 +10,4 @@ C++, Javascript
 
 [Linkedin](https://www.linkedin.com/in/eye78/)
 
-[E-mail](ekremyusufekmekci@gmail.com)
+[E-mail](mailto:ekremyusufekmekci@gmail.com)
