@@ -82,3 +82,22 @@ An open-source cross-platform library mainly focused on real time computer visio
 - It is the most popular and widely used computer vision library.
 - It has a brief and a concise readme file, in which there are hyperlinks to home webpage of the library and documentation of the library.
 - The files are methodically arranged and looks very neat.
+
+# [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) (Provided by Ekrem Yusuf Ekmekci)
+An open-source education platform. Provides step by step learning and certification.
+- More than 300k stars, the most starred github repository.
+- Detailed information and curriculum
+- Nice projects and learning progress
+- Strong community
+
+# [Developer's Roadmap](https://github.com/kamranahmedse/developer-roadmap) (Provided by Ekrem Yusuf Ekmekci)
+Displays some charts for web developer candidates' roadmap. Includes which technologies they should learn etc.
+- Clear roadmap for newbies
+- Well classified and easy to understand
+- Reliable content
+
+# [996 ICU](https://github.com/996icu/996.ICU) (Provided by Ekrem Yusuf Ekmekci)
+Collects companies' work schedules. Mainly Chinese.
+- Some kind of civil rights movement
+- Important issue for most of us
+- An open community, everybody can contribute and communicate
