@@ -1,0 +1,47 @@
+# Week 1
+
+### Git Research
+**Date:** 25.03.2021   
+**Task:** Research Git    
+**Details:** I started by watching the Git For Ages 4 And Up video. Then researched new resources on Git for the next studies.  
+**Duration:** 1.5 Hours  
+**Type of Work:** Research and Learning  
+
+**Date:** 26.03.2021   
+**Task:** Research Git-2  
+**Details:** After the video, I had some questions in mind and started to read Atlassian Git Tutorials which are very detailed.  The bare concept was not clear so I searched for posts to make it clear.   
+**Duration:** 1 Hour  
+**Type of Work:** Research and Learning  
+
+### GitHub Repository Research
+**Date:** 27.03.2021   
+**Task:** Research Interesting GitHub Repositories  
+**Details:** I started by searching repositories with detailed Wiki's and manuals. When exploring repositories, I realized that to me the most important part of a project is its CONTRIBUTING page because it makes it very easy to understand the project and how to think about improving it.  
+**Duration:** 1 Hour  
+**Type of Work:** Research and Learning  
+
+### Preparation
+**Date:** 26.03.2021  
+**Task:** Discovering Issue Label Ideas
+**Details:** Before Group Meeting 1, I researched labeling schemes that are recommended and considered as best practices.  
+Resources I Used:  
+- https://blog.adam-marsden.co.uk/better-github-labels-f1360b43e0a7
+- https://seantrane.com/posts/logical-colorful-github-labels-18230/   
+
+**Duration:** 20 minutes  
+**Type of Work:** Research
+
+**Date:** 28.03.2021  
+**Task:** Editing Wiki Sidebar  
+**Details:** I opened an issue for this task and edited the sidebar.  
+**Duration:** 15 minutes  
+**Type of Work:** Documentation
+
+### Assigned Work
+**Date:** 27.03.2021  
+**Task:** Opening Slack Workspace
+**Details:** My task for this week was to create the communication channels. Opened Slack Workspace for the group as a form of communication. Made sure all the members could connect and communicate.  
+**Duration:** 10 minutes  
+**Type of Work:** Enhancement
+
+**Total Time Spent On Week 1:** 4 hours and 15 minutes of personal effort and 40 minutes for the group meeting. 
