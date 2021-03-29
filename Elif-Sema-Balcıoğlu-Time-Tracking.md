@@ -39,7 +39,7 @@ Resources I Used:
 
 ### Assigned Work
 **Date:** 27.03.2021  
-**Task:** Opening Slack Workspace
+**Task:** Opening Slack Workspace  
 **Details:** My task for this week was to create the communication channels. Opened Slack Workspace for the group as a form of communication. Made sure all the members could connect and communicate.  
 **Duration:** 10 minutes  
 **Type of Work:** Enhancement
