@@ -1,28 +1,28 @@
 # Week 1
 
 * **Date:** 28.03.2021   
-**Task:** Learning how to use github.
-**Details:** I have watched videos on Youtube.
-**Duration:** 1 hour
-**Type of Work:** Research
+**Task:** Learning how to use github.  
+**Details:** I have watched videos on Youtube.  
+**Duration:** 1 hour  
+**Type of Work:** Research  
 
 
 * **Date:** 28.03.2021  
 **Task:** Researching Github Repositories.  
-**Details:** I have looked for different repositories that is used effectively.
+**Details:** I have looked for different repositories that is used effectively.  
 **Duration:** 1 hour  
-**Type of Work:** Research
+**Type of Work:** Research  
 
 
 * **Date:** 29.03.2021  
 **Task:** Creating a Personal Wiki Page  
 **Details:** I have created a new repository for writing my personal Wiki Page.  
 **Duration:** 30 minutes  
-**Type of Work:** Documents
+**Type of Work:** Documents  
 
 
 * **Date:** 29.03.2021  
-**Task:** Creting labels for isssues.
-**Details:** I have assigned myself to this issue. I have created labels and give them colors and explanations.
-**Duration:** 1 hour
-**Type of Work:** Making progress
+**Task:** Creting labels for isssues.  
+**Details:** I have assigned myself to this issue. I have created labels and give them colors and explanations.  
+**Duration:** 1 hour  
+**Type of Work:** Making progress  
