@@ -31,7 +31,7 @@ CAN ATAKAN UĞUR
 
 ## Results
 - We decided to keep the most fundamental issues about the project in the Github repository as issues. Also we decided to hold our weekly meeting on Tuesday at 6 pm, which isn't that certain due to the fact that most of our PS sessions' time aren't announced yet. In addition, we decided to use both Slack and Whatsapp, both of which might have certain advantages in some cases. 
-- Tasks are signed like the following\
+- Tasks are assigned like the following\
 **Task1:** İBRAHİM MELİH AKTAŞ\
 **Task2:** ELİF SEMA BALCIOĞLU (Design part) and ÖMER FARUK SÜVE (Implementation part)\
 **Task3:** EKREM YUSUF EKMEKCİ\
