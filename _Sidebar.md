@@ -20,5 +20,5 @@
 * [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
 * [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
 
-## Template
+## Templates
 * [Group meeting template](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-Template)
