@@ -17,7 +17,7 @@ CAN ATAKAN UĞUR
 - Introducing ourselves
 - Sharing opinions about the course
 - Determining how to communicate
-- Assigning the tasks related with this
+- Assigning the tasks related with this week
 - Reminding ourselves that each person should keep track of what is done personally for each week in addition to the collaborative effort.
 
 ## Results
