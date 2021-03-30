@@ -11,6 +11,7 @@
 * [Can Atakan Uğur](https://github.com/bounswe/2021SpringGroup6/wiki/Can-Atakan-U%C4%9Fur)
 * [Deniz Arda Budak](https://github.com/bounswe/2021SpringGroup6/wiki/Deniz-Arda-Budak)
 * [Ekrem Yusuf Ekmekci](https://github.com/bounswe/2021SpringGroup6/wiki/Ekrem-Yusuf-Ekmekci)
+* [Musa Nuri İhtiyar] (https://github.com/bounswe/2021SpringGroup6/wiki/Musa-Nuri-%C4%B0htiyar)
 
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
