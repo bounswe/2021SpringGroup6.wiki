@@ -26,3 +26,11 @@
 **Details:** I watched the Git For Ages 4 And Up video and then looked at the tutorial on git-scm.com  
 **Duration:** 2 hours  
 **Type of Work:** Research and Learning  
+
+# Week 2
+
+**Date:** 03.04.2021  
+**Task:** Documenting Non-Functional Requirements  
+**Details:** I started to write non-functional requirements by writing the ones that we talked during the meeting and also did some research about what else can be added.
+**Duration:** 30 minutes  
+**Type of Work:** Documents 
