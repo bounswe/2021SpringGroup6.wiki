@@ -13,5 +13,5 @@
 ### 2.3 Legal and Ethical Issues
 * 2.3.1 The rules of [GDPR](https://gdpr-info.eu/) and [KVKK](https://kvkk.gov.tr/) will be followed regarding the "personal information", "contact information", "copyrighted contents", "licence issues" etc.
 * 2.3.2 There will be documents about "Terms of Use" and "Privacy Policy" of the application and they must be accepted during the registration.
-* #TODO Ethical values should be listed on another wiki page and we can give a reference here
+* 2.3.3 [Ethical values]()
 * #TODO There will be a statement regarding racism
