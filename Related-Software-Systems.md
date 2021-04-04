@@ -1,0 +1,9 @@
+Similar Software | Common Features | Missing Features|
+--|--|--|
+[Chember.co](https://chember.co/index_tr.html)|  |    |
+[BALLIN Spor Arkadaşını Bu‪l‬](https://apps.apple.com/tr/app/ballin-spor-arkada%C5%9F%C4%B1n%C4%B1-bul/id1481497521)| - All sports are included. <br/> | |
+[Sweaters App](https://www.sweatersapp.com/)| | |
+[Rooners: Yarış Topluluğ‪u](https://apps.apple.com/tr/app/rooners-yar%C4%B1%C5%9F-toplulu%C4%9Fu/id1441762539?l=tr)| | |
+[TeamSnap](https://www.teamsnap.com/)|  | - Only for organizers. <br/> - Events can not be searched. |
+
+Based on the research conducted by [Ekrem Yusuf Ekmekci](https://github.com/bounswe/2021SpringGroup6/wiki/Ekrem-Yusuf-Ekmekci).
