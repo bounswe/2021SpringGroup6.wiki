@@ -14,12 +14,12 @@ If an application has a subscription option and it is not free, user should be w
 
 ### 3. Collecting too much data about the user contact information
 
-When the user is logged in, there are questions about the user's information. The information about contact should not include very private information
+When the user is logged in, there are questions about the user's information. The information about contact should not include very private information.
 
 ***
 
 ### 4. Advertisements should not be placed as regular content
 
-Users should not be forced to see advertisements when he/she just wants to benefit from the app
+Users should not be forced to see advertisements when he/she just wants to benefit from the app.
 
 
