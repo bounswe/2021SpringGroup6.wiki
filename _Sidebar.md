@@ -2,6 +2,8 @@
 :house:	[Home](https://github.com/bounswe/2021SpringGroup6/wiki)  
 
 :telephone_receiver: [Communication Plan](https://github.com/bounswe/2021SpringGroup6/wiki/Communication-Plan) 
+
+:memo: [Contributing](https://github.com/bounswe/2021SpringGroup6/wiki/Contributing)
  
 ## Team
 * [Berk Atıl](https://github.com/bounswe/2021SpringGroup6/wiki/Berk-At%C4%B1l)
@@ -15,6 +17,7 @@
 
 ## Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements)
+* [Related Software Systems](https://github.com/bounswe/2021SpringGroup6/wiki/Related-Software-Systems)
 
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
