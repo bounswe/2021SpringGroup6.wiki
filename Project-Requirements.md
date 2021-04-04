@@ -1,5 +1,14 @@
 ## Glossary
 
+## 1. Functional Requirements 
+### 1.1 User Requirements
+* 1.1.1 Registration\
+   1.1.1.1 Users shall register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in and their skill level\
+   1.1.1.2 Users shall be able to provide additional information such as location,age, gender and email about themselves at the registration stage\
+   1.1.1.3 Users shall be able to delete their accounts whenever they want\
+* 1.1.2 Login\
+   1.1.2.1 Users shall be able to login using their username and password combination.
+   1.1.2.2 Users shall be able to log out whenever they want.
 
 
 ## 2. Non-Functional Requirements 
@@ -15,3 +24,14 @@
 * 2.3.2 There will be documents about "Terms of Use" and "Privacy Policy" of the application and they must be accepted during the registration.
 * 2.3.3 The Project will consider the [Ethical Values](https://github.com/bounswe/2021SpringGroup6/wiki/Ethical-Values)
 * #TODO There will be a statement regarding racism
+
+
+## Questions
+* Will registering be mandatory?
+* Will age, location, gender and email information be mandatory for registration?
+* Will there be a verification part for registration?
+* Should users be able to sign in using Google accounts?
+* Will things like "I am not a robot" used in registration and sign in parts?
+* Will there be different profile types? (Like individual and sport field owners)
+
+
