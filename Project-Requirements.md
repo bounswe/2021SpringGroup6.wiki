@@ -18,9 +18,13 @@
 
 ### 1.2 System Requirements
 * 1.2.1 Event Recommendations
+   * 1.2.1.1 The system shall recommend the events that are for sports selected by the user.
+   * 1.2.1.2 The system shall only recommend the events within 5 kilometers distance from the user. This feature only works if the user shares location data. 
+   * 1.2.1.3 The system prioritizes the events for users with the close skill level as the user.
+   * 1.2.1.4 The recommended events shall be automatically sorted by ascending distance.
 * 1.2.2 Notifications
-* 1.2.3 Search Engine
-* 1.2.4 Profile Page
+   * 1.2.2.1 The system shall send notifications on events, to which the user has sent an approval request when the user is approved or rejected by the event creator.
+
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
@@ -62,5 +66,11 @@
 * Should users be able to sign in using Google accounts?
 * Will things like "I am not a robot" used in registration and sign in parts?
 * Will there be different profile types? (Like individual and sport field owners)
+* Will there be the following option between users?
+* Will the event creators be authorized to mark the event as certainly happening, or will it automatically marked as certainly happening when all spots are taken?
+* Will there be a public or private profile page option?
+* What elements should be on the main page?
+
+
 
 
