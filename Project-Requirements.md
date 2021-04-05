@@ -24,7 +24,7 @@
    * 1.2.1.4 The recommended events shall be automatically sorted by ascending distance.
 * 1.2.2 Notifications
    * 1.2.2.1 The system shall send notifications on events, to which the user has sent an approval request when the user is approved or rejected by the event creator.
-* 1.2.2.2 The system shall send notifications when an event in which the user is "Interested" only has few available spots left.
+   * 1.2.2.2 The system shall send notifications when an event in which the user is "Interested" only has few available spots left.
    * 1.2.2.3 The system shall send notifications when all the spots in an event to which the user is approved to participate are taken.
    * 1.2.2.4 The system shall send notifications when an event to which the user has approved starts in a week, a day, and 3 hours.
    * 1.2.2.5 The system shall send notifications if an event to which the user has approved has been canceled by the event creator.
@@ -34,7 +34,7 @@
 * 1.2.4 Profile Page
    * 1.2.4.1 Every user shall have a profile page.
    * 1.2.4.2 Every user's profile page is visible to other users.
-   * 1.2.4.3 Profile page of a user shall include username, skill level for each sport, previously attended events, previously created events, if the user is a field owner previously hosted events.
+   * 1.2.4.3 Profile page of a user shall include username, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner previously hosted events.
    * 1.2.4.4 Users shall be given the option to show the full name, profile picture, age, user location.
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
