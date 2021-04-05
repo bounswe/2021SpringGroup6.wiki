@@ -27,7 +27,7 @@
 * 2.3.1 The rules of [GDPR](https://gdpr-info.eu/) and [KVKK](https://kvkk.gov.tr/) will be followed regarding the "personal information", "contact information", "copyrighted contents", "licence issues" etc.
 * 2.3.2 There will be documents about "Terms of Use" and "Privacy Policy" of the application and they must be accepted during the registration.
 * 2.3.3 The Project will consider the [Ethical Values](https://github.com/bounswe/2021SpringGroup6/wiki/Ethical-Values).
-* 2.3.4 There will be no tolerance for racist speech or content.
+* 2.3.4 There will be no tolerance for discriminatory speech or content.
 
 
 ## Questions
