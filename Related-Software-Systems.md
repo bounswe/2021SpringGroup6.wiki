@@ -1,7 +1,7 @@
 Similar Software | Common Features | Missing Features|
 --|--|--|
 [Chember.co](https://chember.co/index_tr.html)| - There are badges. <br/> - All users can create events and others can join. <br/> - It is possible to organize a competition/tournament. | - Only for basketball. <br/> - There is not any recommendation system.  |
-[BALLIN Spor Arkadaşını Bu‪l‬](https://apps.apple.com/tr/app/ballin-spor-arkada%C5%9F%C4%B1n%C4%B1-bul/id1481497521)| - All sports are included. <br/> - All users can create events and others can join. | |
+[BALLIN Spor Arkadaşını Bu‪l‬](https://apps.apple.com/tr/app/ballin-spor-arkada%C5%9F%C4%B1n%C4%B1-bul/id1481497521)| - All sports are included. <br/> - All users can create events and others can join. | - Field owners are not included. <br/>  |
 [Sweaters App](https://www.sweatersapp.com/)| | |
 [Rooners: Yarış Topluluğ‪u](https://apps.apple.com/tr/app/rooners-yar%C4%B1%C5%9F-toplulu%C4%9Fu/id1441762539?l=tr)| | |
 [TeamSnap](https://www.teamsnap.com/)|  | - Only for organizers. <br/> - Events can not be searched. |
