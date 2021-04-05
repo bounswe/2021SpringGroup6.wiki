@@ -22,7 +22,6 @@ This was the second week, so we learned what our project will be and have tried 
       https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements
 - I have assigned an issue about the part I should make in this week.
       https://github.com/bounswe/2021SpringGroup6/issues/12
-- Furthermore, I have conducted research about some example projects similar to our project. 
 - In addition, all the tasks given in this week’s assignment are done. For more detail, https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2 \
 
 At the moment, there isn’t any problem about following the plans.
