@@ -18,7 +18,7 @@
 **Task:** Creating a Personal Wiki Page  
 **Details:** Firstly I created an issue for this and then I created my personal Wiki Page.  
 **Duration:** 25 minutes  
-**Type of Work:** Documents  
+**Type of Work:** Documentation  
 
 
 **Date:** 28.03.2021  
@@ -31,6 +31,12 @@
 
 **Date:** 03.04.2021  
 **Task:** Documenting Non-Functional Requirements  
-**Details:** I started to write non-functional requirements by writing the ones that we talked during the meeting and also did some research about what else can be added.
+**Details:** I started to write non-functional requirements by writing the ones that we talked about during the meeting and also did some research about what else can be added.
 **Duration:** 30 minutes  
-**Type of Work:** Documents 
+**Type of Work:** Documentation 
+
+**Date:** 05.04.2021  
+**Task:** Analyzing Related Projects
+**Details:** I looked at the related projects and listed some common and missing features
+**Duration:** 30 minutes  
+**Type of Work:** Research and Documentation 
