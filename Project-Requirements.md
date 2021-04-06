@@ -1,5 +1,10 @@
 ## Glossary
 
+**Guest:** Any person without an account\
+**User:** Any person with an account
+
+
+
 ## 1. Functional Requirements 
 ### 1.1 User Requirements
 * 1.1.1 Registration
