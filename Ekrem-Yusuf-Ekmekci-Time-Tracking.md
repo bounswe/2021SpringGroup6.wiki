@@ -27,6 +27,6 @@
 
 ## Week 2
 * **Task 1**: Meeting   
-Type: Meeting   
-Details: ??   
-Duration: 2 hours
+  Type: Meeting   
+  Details: ??   
+  Duration: 2 hours
