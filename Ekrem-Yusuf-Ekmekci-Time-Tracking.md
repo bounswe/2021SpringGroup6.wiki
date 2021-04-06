@@ -31,8 +31,8 @@
   Details: We met via zoom. We share additional tasks during the meeting.   
   Duration: 2 hours   
 
-* **Task 2**: ??   
+* **Task 2**: Search for related software systems   
   Type: Search   
-  Details: ??   
+  Details: I looked at app stores and did a search on google.   
   Duration: 1 hour
   
