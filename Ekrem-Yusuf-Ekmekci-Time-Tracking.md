@@ -23,4 +23,10 @@
 * **Task 5**: Assign tasks to teammates on Github   
   Type: Organization   
   Details: I should have assigned their tasks to my teammates but I did not. Then, they assinged the tasks to themselves.   
-  Duration: None
+  Duration: None   
+
+## Week 2
+* **Task 1**: Meeting   
+Type: Meeting   
+Details: ??   
+Duration: 2 hours
