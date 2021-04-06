@@ -26,12 +26,12 @@
   Duration: None   
 
 ## Week 2
-* **Task 1**: Meeting   
+* **Task 1**: Meet with teammates to discuss project requirements   
   Type: Meeting   
-  Details: ??   
+  Details: We met via zoom. We share additional tasks during the meeting.   
   Duration: 2 hours   
 
-* **Task 2**:    
+* **Task 2**: ??   
   Type: Search   
   Details: ??   
   Duration: 1 hour
