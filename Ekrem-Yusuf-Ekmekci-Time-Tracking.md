@@ -29,4 +29,10 @@
 * **Task 1**: Meeting   
   Type: Meeting   
   Details: ??   
-  Duration: 2 hours
+  Duration: 2 hours   
+
+* **Task 2**:    
+  Type: Search   
+  Details: ??   
+  Duration: 1 hour
+  
