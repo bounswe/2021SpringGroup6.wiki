@@ -22,3 +22,18 @@ Type of Work: Documentation
 * Task: Editing Readme  
 Duration: 2 Hours  
 Type of Work: Enhancement
+
+## WEEK 2
+*   Task: Meeting  
+    Duration: 3 Hours  
+    Type of Work: Meeting
+
+*   Task: Examining related software systems  
+    Duration: 45 Minutes  
+    Type of Work: Research
+
+*   Task: Creating profile management section
+    Duration: 1 Hour  
+    Type of Work: Documentation
+
+
