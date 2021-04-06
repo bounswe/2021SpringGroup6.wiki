@@ -40,3 +40,9 @@
 **Details:** I looked at the related projects and listed some common and missing features
 **Duration:** 30 minutes  
 **Type of Work:** Research and Documentation 
+
+**Date:** 06.04.2021  
+**Task:** Glossary Contribution
+**Details:** I extracted the terms that should be explained in our Glossary from the Non-Functionalities part of the Requirements
+**Duration:** 30 minutes  
+**Type of Work:** Documentation 
