@@ -18,6 +18,7 @@
 ## Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements)
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup6/wiki/Related-Software-Systems)
+* [Requirements questions](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements)
 
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
