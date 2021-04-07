@@ -50,10 +50,10 @@
    * 1.3.1.2 The creator for an event shall be able to cancel the event before it starts. In that case, anyone who stated that they are "Coming" to the event or "Interested" in the event shall receive notifications about the cancellation.
 * 1.3.2 Event Page
    * 1.3.2.1 "About" Tab
-      * 1.3.2.1.1 There will be some basic information about the event on this page like "Time", "Location", and "Description".
+      * 1.3.2.1.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
       * 1.3.2.1.2 Also, some events might have some constraints for the users who want to participate. These "Requirements" are also shown in the "About" Tab.
    * 1.3.2.2 The event page will also include a "Discussion Page" for people to post their questions, talk about where to find the necessary equipment or offer changes in the plan. Who can post or see the posts on this page can be adjusted by the event creator.
-   * 1.3.2.3 Users shall be able to see who is "Coming" to the event or "Interested" in the event.
+   * 1.3.2.3 Unless otherwise stated, users shall be able to see who is "Coming" to the event or "Interested" in the event.
    * 1.3.2.4 Participants shall be able to share photos and videos after the event if the event creator allows, in the Event Page.
 * 1.3.3 Management
    * 1.3.3.1 Depending on the event creator's choices, some events might require an approval from the creator before the participation. In these cases, the user shall seem to be "Interested" in the event and wait for the event creator to approve their participation. They can send an "approval request message" as to why they want to participate to obtain a higher chance of getting an approval.
