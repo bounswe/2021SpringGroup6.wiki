@@ -25,4 +25,30 @@
 **Task:** Creting labels for isssues.  
 **Details:** I have assigned myself to this issue. I have created labels and give them colors and explanations.  
 **Duration:** 1 hour  
+**Type of Work:** Making progress
+
+# Week 2
+
+* **Date:** 04.04.2021  
+**Task:** Creating issues  
+**Details:** I have created aseveral issues and assign them to myself.  
+**Duration:** 30 minutes  
 **Type of Work:** Making progress  
+
+* **Date:** 04.04.2021  
+**Task:** Non-functionality Requirements  
+**Details:** I have searched the Ethical issues about Software Projects.  
+**Duration:** 1 hour  
+**Type of Work:** Research  
+
+* **Date:** 06.04.2021  
+**Task:** Filling the Related Software Systems page  
+**Details:** I have looked for and scan the different Software Apps similar to our project.  
+**Duration:** 1 hour  
+**Type of Work:** Research  
+
+* **Date:** 07.04.2021  
+**Task:** Writing Questions about the project  
+**Details:** I have thought about the porject requirements and ask the unclear points.  
+**Duration:** 30 minutes  
+**Type of Work:** Documentation
