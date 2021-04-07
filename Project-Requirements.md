@@ -4,7 +4,8 @@
 **User:** Any person with an account\
 **GDPR:** General Data Protection Regulation in European Union and European Economic Area on data protection and privacy. The main goal of this is to provide people with control over their private data/information.\
 **KVKK:** Kişisel Verilerin Korunması Kanunu is a law to protect and regulate private data/information introduced by the Republic of Turkey Government.\
-**Discriminatory speech or content:** Any content that detected as irrespectful.
+**Discriminatory speech or content:** Any content that detected as irrespectful.\
+**Visible:** Any information that is accessible by other users.
 
 
 
