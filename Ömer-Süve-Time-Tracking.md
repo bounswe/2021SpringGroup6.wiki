@@ -48,7 +48,7 @@
 **Type of Work:** Research  
 
 * **Date:** 07.04.2021  
-**Task:** Writing Questions about the project  
-**Details:** I have thought about the porject requirements and ask the unclear points.  
-**Duration:** 30 minutes  
+**Task:** Writing Glossary about the non-functional requirements part of the project  
+**Details:** I have written the unclear statements about the Ethical Values part.  
+**Duration:** 1 hour  
 **Type of Work:** Documentation
