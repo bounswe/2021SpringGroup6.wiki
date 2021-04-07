@@ -22,7 +22,6 @@
    * 1.1.3.2 Users shall be able to see the groups and organization they followed.
    * 1.1.3.3 Users shall be able to see their event history.
    * 1.1.3.4 Users shall be able to decide which information is visible to others.
-   * 1.1.3.5 Users shall be able to see badges and the other information that is allowed by the profile owner. 
 
 ### 1.2 System Requirements
 * 1.2.1 Event Recommendations
