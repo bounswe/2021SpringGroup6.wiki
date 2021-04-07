@@ -47,7 +47,8 @@
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
-   * 1.3.1.2 The creator for an event shall be able to cancel the event before it starts. In that case, anyone who stated that they are "Coming" to the event or "Interested" in the event shall receive notifications about the cancellation.
+   * 1.3.1.2 The creator for an event shall be able to cancel the event before it starts. In that case, anyone who stated that they are "Coming" to the event or "Interested" in the event shall receive notifications about the cancellation.   
+   * 1.3.1.3 Every event must have one host and any number of co-hosts.
 * 1.3.2 Event Page
    * 1.3.2.1 "About" Tab
       * 1.3.2.1.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
