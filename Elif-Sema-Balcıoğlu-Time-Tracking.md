@@ -47,14 +47,14 @@ Resources I Used:
 **Total Time Spent On Week 1:** 4 hours and 15 minutes of personal effort and 40 minutes for the group meeting. 
 # Week 2
 **Date:** 04.04.2021  
-**Task:** Research for Similar Systems
-**Details:** I visited similar software systems to compare the features.
-**Duration:** 1 hour  
-**Type of Work:** Research
+**Task:** Research for Similar Systems  
+**Details:** I visited similar software systems to compare the features.  
+**Duration:** 1 hour   
+**Type of Work:** Research  
 
-**Date:** 05.04.2021  
-**Task:** Meeting for System Requirements 
-**Details:** With Deniz Arda Budak, we wrote system requirements formally which were decided on the group meeting.
-**Duration:** 1 hour  
-**Type of Work:** Documentation
+**Date:** 05.04.2021   
+**Task:** Meeting for System Requirements   
+**Details:** With Deniz Arda Budak, we wrote system requirements formally which were decided on the group meeting.  
+**Duration:** 1 hour   
+**Type of Work:** Documentation  
 
