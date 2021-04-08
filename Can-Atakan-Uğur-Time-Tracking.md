@@ -24,7 +24,7 @@
 
 ### Complete the "Event Requirements" part
 **Date:** 04.04.2021   
-**Task:** Writing the "Event Requirements" part under the Functional Requirements 
+**Task:** Writing the "Event Requirements" part under the Functional Requirements  
 **Details:** I  completed my assigned part and Ekrem has reviewed it. We also had a chat as to whether everything is okay with the work.   
 **Duration:** 2 Hours
 
