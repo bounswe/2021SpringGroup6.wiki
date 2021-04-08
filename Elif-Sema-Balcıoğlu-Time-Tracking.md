@@ -46,6 +46,13 @@ Resources I Used:
 
 **Total Time Spent On Week 1:** 4 hours and 15 minutes of personal effort and 40 minutes for the group meeting. 
 # Week 2
+
+**Date:** 30.03.2021  
+**Task:** Create Contributing Page  
+**Details:** I created a [Contributing](https://github.com/bounswe/2021SpringGroup6/wiki/Contributing) Wiki page for instructions on how to contribute.    
+**Duration:** 1 hour   
+**Type of Work:** Enhancement  
+
 **Date:** 04.04.2021  
 **Task:** Research for Similar Systems  
 **Details:** I visited similar software systems to compare the features.  
