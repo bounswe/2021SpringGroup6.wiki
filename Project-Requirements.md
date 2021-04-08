@@ -2,12 +2,12 @@
 
 **Guest:** Any person without an account\
 **User:** Any person with an account\
+**Event:** A sports activity created by a user for other users to participate.
 **GDPR:** General Data Protection Regulation in European Union and European Economic Area on data protection and privacy. The main goal of this is to provide people with control over their private data/information.\
 **KVKK:** Kişisel Verilerin Korunması Kanunu is a law to protect and regulate private data/information introduced by the Republic of Turkey Government.\
 **Discriminatory speech or content:** Any content that detected as irrespectful.\
-**Visible:** Any information that is accessible by other users.
-
-
+**Visible:** Any information that is accessible by other users. \
+**Field:** Any location that event can take place. 
 
 ## 1. Functional Requirements 
 ### 1.1 User Requirements
@@ -31,19 +31,22 @@
    * 1.2.1.3 The system prioritizes the events for users with the close skill level as the user.
    * 1.2.1.4 The recommended events shall be automatically sorted by ascending distance.
 * 1.2.2 Notifications
-   * 1.2.2.1 The system shall send notifications on events, to which the user has sent an approval request when the user is approved or rejected by the event creator.
-   * 1.2.2.2 The system shall send notifications when an event in which the user is "Interested" only has few available spots left.
+   * 1.2.2.1 The system shall send notifications on events, to which the user is "Interested" when the user is approved or rejected by the event creator.
+   * 1.2.2.2 The system shall send notifications when an event in which the user is "Interested" only has few available spots left. The meaning of few shall be determined for each sport separately.
    * 1.2.2.3 The system shall send notifications when all the spots in an event to which the user is approved to participate are taken.
    * 1.2.2.4 The system shall send notifications when an event to which the user has approved starts in a week, a day, and 3 hours.
    * 1.2.2.5 The system shall send notifications if an event to which the user has approved has been canceled by the event creator.
 * 1.2.3 Search Engine
    * 1.2.3.1 The user shall be able to search events based on their name, sport type, location, time.
-   * 1.2.3.2 The user shall be able to sort search results based on their distance, starting time, skill level.
+   * 1.2.3.2 The user shall be able to search users based on their name and username.
+   * 1.2.3.3 The user shall be able to sort search results based on their distance if location data is shared, starting time, skill level for events.
 * 1.2.4 Profile Page
    * 1.2.4.1 Every user shall have a profile page.
    * 1.2.4.2 Every user's profile page is visible to other users.
-   * 1.2.4.3 Profile page of a user shall include username, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner previously hosted events.
+   * 1.2.4.3 Profile page of a user shall include username, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner, field details, previous events that took place in the fields the user has.
    * 1.2.4.4 Users shall be given the option to show the full name, profile picture, age, user location.
+* 1.2.5 Home Page
+   * 1.2.5.1 The home page shall have a search bar for search engine(1.2.3), recommended events(1.2.1), and buttons to create events, add fields and equipment.
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
