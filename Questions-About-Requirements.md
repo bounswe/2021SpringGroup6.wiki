@@ -8,5 +8,10 @@
 * Will there be the following option between users?
 * Will the event creators be authorized to mark the event as certainly happening, or will it automatically marked as certainly happening when all spots are taken?
 * Will there be a public or private profile page option?
-* What elements should be on the main page?
+* What elements should be on the home page?
 * What will be the consequence of not attending the event despite being registered?
+* What will happen if not enough people are selected to attend the event?
+* Can users block each other?
+* Can users give badges to each other or only the system and the event creators has the ability to do so?
+* Will the event creators mark users as attended or absent or can users self-check-in?
+* Will the skill levels be numeric or can they include statements?
