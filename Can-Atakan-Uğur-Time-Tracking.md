@@ -28,4 +28,4 @@
 **Details:** I  completed my assigned part and Ekrem has reviewed it. We also had a chat as to whether everything is okay with the work.   
 **Duration:** 2 Hours
 
-**Total Time Spent on Week 1:** 2 hours of personal effort and 2 hours for the group meeting.
+**Total Time Spent on Week 2:** 2 hours of personal effort and 2 hours for the group meeting.
