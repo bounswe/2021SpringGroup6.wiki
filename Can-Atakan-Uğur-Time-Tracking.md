@@ -19,3 +19,13 @@
 **Duration:** 1 Hour
 
 **Total Time Spent on Week 1:** 3 hours and 30 minutes of personal effort and 40 minutes for the group meeting. 
+
+# 2nd Week
+
+### Complete the "Event Requirements" part
+**Date:** 04.04.2021   
+**Task:** Writing the "Event Requirements" part under the Functional Requirements 
+**Details:** I  completed my assigned part and Ekrem has reviewed it. We also had a chat as to whether everything is okay with the work.   
+**Duration:** 2 Hours
+
+**Total Time Spent on Week 1:** 2 hours of personal effort and 2 hours for the group meeting.
