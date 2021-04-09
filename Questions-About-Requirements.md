@@ -1,5 +1,5 @@
 ## Questions
-* Will registering be mandatory?
+* Will registering be mandatory? \
 A: No
 * Will age, location, gender and email information be mandatory for registration? \
 A: Because this is a course project, requiring as minimum information data as possible from the user is better, so no.
