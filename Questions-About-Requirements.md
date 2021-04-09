@@ -6,7 +6,7 @@ A: Because this is a course project, requiring as minimum information data as po
 * Will there be a verification part for registration?
 * Should users be able to sign in using Google accounts? \
 A: No
-* Will things like "I am not a robot" used in registration and sign in parts?
+* Will things like "I am not a robot" be used in registration and sign in parts?
 * Will there be different profile types? (Like individual and sport field owners) \
 A: No, there will be only 1 user type who is able to take any allowed action in the website.
 * Will there be the following option between users?
