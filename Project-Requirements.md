@@ -1,15 +1,21 @@
 ## Glossary
 
-**Guest:** Any person without an account\
-**User:** Any person with an account\
-**Event:** A sports activity created by a user for other users to participate. \
-**GDPR:** General Data Protection Regulation in European Union and European Economic Area on data protection and privacy. The main goal of this is to provide people with control over their private data/information.\
-**KVKK:** Kişisel Verilerin Korunması Kanunu is a law to protect and regulate private data/information introduced by the Republic of Turkey Government.\
-**Discriminatory speech or content:** Any content that detected as irrespectful.\
-**User contact information:** The personal information about the user signed in.\
 **Advertisements:** The commercials that users of the app are exposed to.\
-**Visible:** Any information that is accessible by other users. \
-**Field:** Any location that event can take place. 
+**Discriminatory speech or content:** Any content that detected as irrespectful.\
+**Event:** A sports activity created by a user for other users to participate. \
+**Field:** Any location that event can take place. \
+**GDPR:** General Data Protection Regulation in European Union and European Economic Area on data protection and privacy. The main goal of this is to provide people with control over their private data/information.\
+**Guest:** Any person without an account\
+**KVKK:** Kişisel Verilerin Korunması Kanunu is a law to protect and regulate private data/information introduced by the Republic of Turkey Government.\
+**User:** Any person with an account\
+**User contact information:** The personal information about the user signed in.\
+**Visible:** Any information that is accessible by other users. 
+
+
+
+
+
+
 
 ## 1. Functional Requirements 
 ### 1.1 User Requirements
