@@ -1,6 +1,6 @@
 ## Glossary
 
-**Advertisements:** The commercials that users of the app are exposed to.\
+**Advertisements:** The commercials that the users of the app are exposed to.\
 **Discriminatory speech or content:** Any content that detected as irrespectful.\
 **Event:** A sports activity created by a user for other users to participate. \
 **Field:** Any location that event can take place. \
