@@ -9,15 +9,15 @@ A: No
 * Will things like "I am not a robot" be used in registration and sign in parts?
 * Will there be different profile types? (Like individual and sport field owners) \
 A: No, there will be only 1 user type who is able to take any allowed action in the website.
-* Will there be the following option between users?
+* Will there be the following option between users? \
 A: Yes, when the user follows another user, the event creation notification will be sent to the follower.
 * Will the event creators be authorized to mark the event as certainly happening, or will it automatically marked as certainly happening when all spots are taken?
 * Will there be a public or private profile page option?
 * What elements should be on the home page?
-* What will be the consequence of not attending the event despite being registered?
+* What will be the consequence of not attending the event despite being registered? \
 A: There could a badge indicating that the user was not attended.
 * What will happen if not enough people are selected to attend the event?
-* Can users block each other?
+* Can users block each other? \
 A: Yes, then the users are not able to see and attend the events created by users who block them
 * Can users give badges to each other or only the system and the event creators has the ability to do so? \
 A: There will be 3 types of badges: \
