@@ -16,13 +16,29 @@ A: Yes, when the user follows another user, the event creation notification will
 * What elements should be on the home page?
 * What will be the consequence of not attending the event despite being registered? \
 A: There could a badge indicating that the user was not attended.
-* What will happen if not enough people are selected to attend the event?
+* What will happen if not enough people are selected to attend the event?\
+A: The event creator can postpone the event, then a notification to attending users is sent.
 * Can users block each other? \
 A: Yes, then the users are not able to see and attend the events created by users who block them
 * Can users give badges to each other or only the system and the event creators has the ability to do so? \
 A: There will be 3 types of badges: \
 1- System assigned badges, \
 2- Player to player badges, \
-3- Event owner to player badges
+3- Event owner to player badges\
+There are also badges for bad traits such as not attending the events.\
+If users demand different badges, they will make a request.
 * Will the event creators mark users as attended or absent or can users self-check-in?
-* Will the skill levels be numeric or can they include statements?
+A: Event creators will mark users.
+* Will the skill levels be numeric or can they include statements?  
+A: Users can state skill levels with statements such as "I am good at free-kicks".  
+* Will the be a messaging system between users?  
+A: No. All communication will take place in event page discussion areas.  
+* Will there be a spectator quota?  
+A: Yes. Based on the features of the field, there may be a quota.  
+* What kind of event statistics will be displayed?  
+A: There will not be user-specific analytics. More general information will be given such as age, height, skill average of the users attended.  
+* Which information will be shown to the event creator when applying for an event?  
+A: Users will select the information they want to show to the creator for each event. Users can choose not to show specific information.  
+
+
+
