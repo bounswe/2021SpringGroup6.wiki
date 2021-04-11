@@ -65,6 +65,9 @@
    * 1.3.2.1 "About" Tab
       * 1.3.2.1.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
       * 1.3.2.1.2 Also, some events might have some constraints for the users who want to participate. These "Requirements" are also shown in the "About" Tab.
+      * 1.3.2.1.3 There will be information about the badges to be delivered. After the event, the ones who gained the badges will be displayed.
+      * 1.3.2.1.4 Badges to be delivered can be changed by the creator. That is, "event owner to players badges" is customizable. See [**badges**](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#14-badges) section.
+      * 1.3.2.1.4 After the event, the creator and the players that attend the event will vote for the related badges.
    * 1.3.2.2 The event page will also include a "Discussion Page" for people to post their questions, talk about where to find the necessary equipment or offer changes in the plan. Who can post or see the posts on this page can be adjusted by the event creator.
    * 1.3.2.3 Unless otherwise stated, users shall be able to see who is "Coming" to the event or "Interested" in the event.
    * 1.3.2.4 Participants shall be able to share photos and videos after the event if the event creator allows, in the Event Page.
