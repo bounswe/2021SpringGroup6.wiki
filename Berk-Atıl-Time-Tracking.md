@@ -36,13 +36,21 @@
 **Type of Work:** Documentation 
 
 **Date:** 05.04.2021  
-**Task:** Analyzing Related Projects
-**Details:** I looked at the related projects and listed some common and missing features
-**Duration:** 30 minutes  
+**Task:** Analyzing Related Projects  
+**Details:** I looked at the related projects and listed some common and missing features  
+**Duration:** 30 minutes   
 **Type of Work:** Research and Documentation 
 
 **Date:** 06.04.2021  
-**Task:** Glossary Contribution
-**Details:** I extracted the terms that should be explained in our Glossary from the Non-Functionalities part of the Requirements
+**Task:** Glossary Contribution   
+**Details:** I extracted the terms that should be explained in our Glossary from the Non-Functionalities part of the Requirements  
 **Duration:** 30 minutes  
+**Type of Work:** Documentation  
+
+# Week 1
+
+**Date:** 03.04.2021  
+**Task:** Filling out answers to some of the questions that were asked to the customer  
+**Details:** I wrote the answers to some of the questions that we asked during the meeting and also I added small details to the non-functional part of the requirements.  
+**Duration:** 20 minutes  
 **Type of Work:** Documentation 
