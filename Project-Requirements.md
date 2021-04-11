@@ -9,7 +9,7 @@
 **KVKK:** Kişisel Verilerin Korunması Kanunu is a law to protect and regulate private data/information introduced by the Republic of Turkey Government.\
 **User:** Any person with an account\
 **User contact information:** The personal information about the user signed in.\
-**Visible:** Any information that is accessible by other users. 
+**Visible:** Any information that is accessible by other users.   
 **Block:** Any user blocked by another user is invisible to the blocker.
 
 
