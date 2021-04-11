@@ -10,7 +10,7 @@
 **User:** Any person with an account\
 **User contact information:** The personal information about the user signed in.\
 **Visible:** Any information that is accessible by other users. 
-
+**Block:** Any user blocked by another user is invisible to the blocker.
 
 
 
@@ -53,8 +53,9 @@
    * 1.2.4.2 Every user's profile page is visible to other users.
    * 1.2.4.3 Profile page of a user shall include username, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner, field details, previous events that took place in the fields the user has.
    * 1.2.4.4 Users shall be given the option to show the full name, profile picture, age, user location.
+   * 1.2.4.5 Users shall be able to block other users from their profile pages.
 * 1.2.5 Home Page
-   * 1.2.5.1 The home page shall have a search bar for search engine(1.2.3), recommended events(1.2.1), and buttons to create events, add fields and equipment.
+   * 1.2.5.1 The home page shall have a search bar for search engine(1.2.3), a map which shows the events within the borders of it and buttons to create events, add fields and equipment.
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
@@ -74,6 +75,14 @@
    * 1.3.4.1 Users can ask their questions about the event in the "Discussion Page" if permitted.
    * 1.3.4.2 For approval-required events, the users who want to participate can send an approval request and explain why they want to attend.
    * 1.3.4.3 Users can also contact the event creator in order to ask about the details of the event privately.
+### 1.4 Badges
+* 1.4.1 Badge Types
+   * 1.4.1.1 There will be certain badges already designed in the system.
+   * 1.4.1.2 Users shall be able to request new type of badges from the system.
+   * 1.4.1.3 There will also be badges indicating the lack of engagement to an event, which is a negative badge.
+* 1.4.2 Badge Acquirement
+   * 1.4.2.1 Users shall be able to acquire badges.
+   * 1.4.2.2 The badges shall be given by the system, event participators and event creators.
 
 ## 2. Non-Functional Requirements 
 ### 2.1 Design
