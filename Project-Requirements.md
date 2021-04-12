@@ -1,6 +1,7 @@
 ## Glossary
 
 **Advertisements:** The commercials that the users of the app are exposed to.\
+**Block:** Any user blocked by another user is invisible to the blocker. \
 **Discriminatory speech or content:** Any content that detected as irrespectful.\
 **Event:** A sports activity created by a user for other users to participate. \
 **Field:** Any location that event can take place. \
@@ -10,7 +11,7 @@
 **User:** Any person with an account\
 **User contact information:** The personal information about the user signed in.\
 **Visible:** Any information that is accessible by other users.   
-**Block:** Any user blocked by another user is invisible to the blocker.
+
 
 
 
@@ -20,7 +21,7 @@
 ## 1. Functional Requirements 
 ### 1.1 User Requirements
 * 1.1.1 Registration
-   * 1.1.1.1 Users shall register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in, email address and their skill level.
+   * 1.1.1.1 Users shall register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in, their skill level and email address.
    * 1.1.1.2 Users shall be able to provide additional information such as location, age and gender about themselves at the registration stage.
    * 1.1.1.3 Users shall be able to delete their accounts whenever they want.
 * 1.1.2 Login
