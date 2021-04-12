@@ -10,12 +10,12 @@ This was the first week, so I have tried to get familiar with the fundamentals o
 - **Task:** Attending the meeting\
 **Duration:** Half an hour\
 **Type of work:** Communication
-## Meeting wiki page
+## Meeting Wiki Page
 - **Task:** Preparing wiki page for the meeting\
 **Duration:** Half an hour\
 **Type of work:** Documentation\
 **Details:** The wiki page can be accessed using the following link https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1
-## Github repos
+## Github Repos
 - **Task:** Conducting research about some example Github repositories\
 **Duration:** Half an hour\
 **Type of work:** Research\
@@ -23,7 +23,7 @@ This was the first week, so I have tried to get familiar with the fundamentals o
 https://github.com/bounswe/bounswe2016group6 \
 https://github.com/tensorflow/tensorflow \
 https://github.com/torvalds/linux 
-## Assigning an issue
+## Assigning an Issue
 - **Task:** Assign an issue to myself\
 **Duration:** 10 minutes\
 **Type of work:** Logistics\
@@ -40,12 +40,12 @@ This was the second week, so we learned what our project will be and have tried 
 - **Task:** Attending the meeting\
 **Duration:** 2 hours\
 **Type of work:** Communication
-## Meeting wiki page
+## Meeting Wiki Page
 - **Task:** Preparing wiki page for the meeting\
 **Duration:** Half an hour\
 **Type of work:** Documentation\
 **Details:** The wiki page can be accessed using the following link https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2
-## Requirements elicitation (my part)
+## Requirements Elicitation (My Part)
 - **Task:**  Completing registration and login sections of user requirements part in detail   \
 **Duration:** An hour   \
 **Type of work:** Documentation \
@@ -54,8 +54,27 @@ This was the second week, so we learned what our project will be and have tried 
 At the moment, there isn’t any problem about following the plans.
 
 
+# Personal Effort Week 3
 
 
+## Meeting
+- **Task:** Attending the meeting\
+**Duration:** 40 mins\
+**Type of work:** Communication
+## Meeting Wiki Page
+- **Task:** Preparing wiki page for the meeting\
+**Duration:** Half an hour\
+**Type of work:** Documentation\
+**Details:** The wiki page can be accessed using the following link https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-3
+## Questions to Customer
+- **Task:** Asking questions to customer (TA) about the part for which I'm responsible in requirements, documenting the answers and making related changes in the requirements document \
+**Duration:** 30 mins \
+**Type of work:** Communication and documentation 
+## Overview for Requirements
+- **Task:** Inspecting requirements part in general and sharing ideas about potential missing parts if they exist \
+**Duration:** 20 mins \
+**Type of work:** Documentation \
+**Details:**  For instance, https://github.com/bounswe/2021SpringGroup6/discussions/23
 
 
 
