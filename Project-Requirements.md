@@ -21,8 +21,8 @@
 ## 1. Functional Requirements 
 ### 1.1 User Requirements
 * 1.1.1 Registration
-   * 1.1.1.1 Users shall register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in, their skill level and email address.
-   * 1.1.1.2 Users shall be able to provide additional information such as location, age and gender about themselves at the registration stage.
+   * 1.1.1.1 Guests shall be able to register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in, their skill level and email address.
+   * 1.1.1.2 Guests shall be able to provide additional information such as name, surname, location, age and gender about themselves at the registration stage.
    * 1.1.1.3 Users shall be able to delete their accounts whenever they want.
 * 1.1.2 Login
    * 1.1.2.1 Users shall be able to login using their username and password combination.
