@@ -2,11 +2,14 @@
 * **Will registering be mandatory?** \
 A: No
 * **Will age, location, gender and email information be mandatory for registration?** \
-A: Because this is a course project, requiring as minimum information data as possible from the user is better, so no.
-* **Will there be a verification part for registration?**
+A: Email should be mandatory, but for the rest, requiring as minimum information data as possible from the user is better because this is a course project, so no.
+* **Will there be a verification part for registration?** \
+A: No
 * **Should users be able to sign in using Google accounts?** \
 A: No
-* **Will things like "I am not a robot" be used in registration and sign in parts?**
+* **Will things like "I am not a robot" be used in registration and sign in parts?**  \
+A: No
+
 * **Will there be different profile types? (Like individual and sport field owners)** \
 A: No, there will be only 1 user type who is able to take any allowed action in the website.
 * **Will there be the following option between users?** \
