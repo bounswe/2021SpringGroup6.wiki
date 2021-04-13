@@ -56,7 +56,7 @@
    * 1.2.4.4 Users shall be given the option to show the full name, profile picture, age, user location, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner, field details, previous events that took place in the fields the user has.
    * 1.2.4.5 Users shall be able to block other users from their profile pages.
 * 1.2.5 Home Page
-   * 1.2.5.1 The home page shall have a search bar for search engine(1.2.3), a map which shows the events within the borders of it and buttons to create events, add fields and equipment.
+   * 1.2.5.1 The home page shall have a search bar for the search engine(1.2.3), a map that shows the events within the borders of it.
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
