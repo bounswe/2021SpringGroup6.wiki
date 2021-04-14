@@ -58,8 +58,15 @@
 
 # Week 4
 
-**Date:** 14.04.2021  
-**Task:** Filling out answers to some of the questions that were asked to the customer  
-**Details:** I wrote the answers to some of the questions that we asked via an email
-**Duration:** 20 minutes  
-**Type of Work:** Documentation 
+**Date:** 14.04.2021   
+**Task:** Filling out answers to some of the questions that were asked to the customer   
+**Details:** I wrote the answers to some of the questions that we asked via an email.   
+**Duration:** 20 minutes   
+**Type of Work:** Documentation  
+
+
+**Date:** 14.04.2021   
+**Task:** Creating User Scenario Template  
+**Details:** I created a Scenario template so that all of our scenarios are consistent.  
+**Duration:** 15 minutes   
+**Type of Work:** Documentation  
