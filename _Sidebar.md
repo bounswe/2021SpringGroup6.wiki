@@ -24,6 +24,7 @@
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 * [Group Meeting 2 - 02.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2)
 * [Group Meeting 3 - 06.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-3)
+* [Group Meeting 4 - 13.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-4)
 
 ## Research
 * [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
