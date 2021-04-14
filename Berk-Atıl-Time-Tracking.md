@@ -71,8 +71,8 @@
 **Duration:** 15 minutes   
 **Type of Work:** Documentation  
 
-**Date:** 14.04.2021   
-**Task:** Beginning the User Block Scenario 
-**Details:** I started to write the user block scenario and finished all parts except Acceptance Criteria
-**Duration:** 1 hour
+**Date:** 14.04.2021    
+**Task:** Beginning the User Block Scenario   
+**Details:** I started to write the user block scenario and finished all parts except Acceptance Criteria  
+**Duration:** 1 hour  
 **Type of Work:** Documentation  
