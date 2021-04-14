@@ -31,4 +31,5 @@
 * [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
 
 ## Templates
-* [Group Meeting Template](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-Template)
+* [Group Meeting Template](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-Template)  
+* [Scenario Template](https://github.com/bounswe/2021SpringGroup6/wiki/Scenario-Template)
