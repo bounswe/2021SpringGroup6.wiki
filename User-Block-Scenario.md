@@ -26,4 +26,4 @@ Since Alfred mentioned that there is an application that is convenient to create
 
 ## Acceptance Criteria
 * 1.1.2.1 Users shall be able to login using their username and password combination.
-* TO BE CONTUNIUED
+* TO BE CONTINUED
