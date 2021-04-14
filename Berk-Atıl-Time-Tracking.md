@@ -47,10 +47,19 @@
 **Duration:** 30 minutes  
 **Type of Work:** Documentation  
 
-# Week 1
+# Week 3
 
-**Date:** 03.04.2021  
+**Date:** 07.04.2021  
 **Task:** Filling out answers to some of the questions that were asked to the customer  
 **Details:** I wrote the answers to some of the questions that we asked during the meeting and also I added small details to the non-functional part of the requirements.  
+**Duration:** 20 minutes  
+**Type of Work:** Documentation 
+
+
+# Week 4
+
+**Date:** 14.04.2021  
+**Task:** Filling out answers to some of the questions that were asked to the customer  
+**Details:** I wrote the answers to some of the questions that we asked via an email
 **Duration:** 20 minutes  
 **Type of Work:** Documentation 
