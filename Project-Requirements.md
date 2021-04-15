@@ -29,7 +29,7 @@
    * 1.1.2.2 Users shall be able to log out whenever they want.
 * 1.1.3 Profile Management
    * 1.1.3.1 Users shall update their username, password, location, age, gender, e-mail, skill level, and favorite sport.
-   * 1.1.3.2 Users shall be able to see the groups and organizations they followed.
+   * 1.1.3.2 Users shall be able to see the users they followed.
    * 1.1.3.3 Users shall be able to see their event history. 
    * 1.1.3.4 Users shall be able to decide which information is visible to others.
 
