@@ -53,16 +53,10 @@
 **Duration:** 1 hour  
 **Type of Work:** Documentation
 
-# Week 3
+# Week 3  
 
-* **Date:** 12.04.2021  
-**Task:** Creating issues  
-**Details:** I have created aseveral issues and assign them to myself.  
-**Duration:** 30 minutes  
-**Type of Work:** Making progress  
-
-* **Date:** 13.04.2021  
-**Task:** Non-functionality Requirements  
-**Details:** I have searched the Ethical issues about Software Projects.  
+* **Date:** 15.04.2021  
+**Task:** Creating Mockups  
+**Details:** I have created several mockups in draw.io for blocking operations.  
 **Duration:** 1 hour  
-**Type of Work:** Research  
+**Type of Work:** Requirements
