@@ -84,13 +84,13 @@
 **Type of Work:** Documentation  
 
 **Date:** 15.04.2021    
-**Task:** User Block Scenario 2 
-**Details:** I created another user block scenario from a perspective of the blocked user
+**Task:** User Block Scenario 2  
+**Details:** I created another user block scenario from a perspective of the blocked user  
 **Duration:** 20 minutes  
 **Type of Work:** Documentation  
 
 **Date:** 15.04.2021     
-**Task:** Mockup for a user block scenario 
-**Details:** I started creating some mockups for user block scenario 
+**Task:** Mockup for a user block scenario  
+**Details:** I started creating some mockups for user block scenario   
 **Duration:** 45 minutes   
 **Type of Work:** Documentation   
