@@ -29,5 +29,4 @@ Since Alfred mentioned that there is an application that is convenient to create
 * 1.1.2.1 Users shall be able to login using their username and password combination.
 * 1.2.3.2 The user shall be able to search users based on their name and username.
 * 1.2.4.5 Users shall be able to block other users from their profile pages.
-* 1.2.4.6 Users cannot see or attend an event that is created by a user who blocks them.
 * 1.1.2.2 Users shall be able to log out whenever they want
