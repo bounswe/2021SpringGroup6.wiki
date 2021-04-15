@@ -49,6 +49,7 @@
    * 1.2.3.1 The user shall be able to search events based on their name, sport type, location, time.
    * 1.2.3.2 The user shall be able to search users based on their name and username.
    * 1.2.3.3 The user shall be able to sort search results based on their distance if location data is shared, starting time, skill level for events.
+   * 1.2.3.4 The user shall be able to filter the results based on skill level and sport.
 * 1.2.4 Profile Page
    * 1.2.4.1 Every user shall have a profile page.
    * 1.2.4.2 Every user's profile page is visible to other users.
