@@ -1,9 +1,13 @@
+![image](https://user-images.githubusercontent.com/29127873/114939483-2a098400-9e49-11eb-8c82-b0e354961e3e.png)
+
 ## Persona
-* 
-*
+* Yaldıray Çınar
+* 43 years old, male
+* He is a Football Field Owner.
+* He wants to increase his income by organizing football games via this app. 
 
 ## User Story
-
+Yaldıray Çınar is a football field owner. He uses this app to fill empty weekly slots. For example, Monday 6-7 pm. He created an event for this week, as well. Now he wants to select appropriate participants.
 
 ## Preconditions
 *  The user has already logged in
