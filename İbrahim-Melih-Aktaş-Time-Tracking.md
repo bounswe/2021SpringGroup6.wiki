@@ -36,4 +36,11 @@ Type of Work: Enhancement
     Duration: 1 Hour  
     Type of Work: Documentation
 
+## WEEK 3
+*   Task: Meeting  
+    Duration: 1 Hours  
+    Type of Work: Meeting
 
+*   Task: Editing profile management section according to answers to the questions.  
+    Duration: 30 Minutes  
+    Type of Work: Documentation
