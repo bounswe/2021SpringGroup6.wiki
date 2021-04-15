@@ -19,9 +19,10 @@
 * [Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements)
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup6/wiki/Related-Software-Systems)
 * [Requirements Questions](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements)
-* [User Block Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario)
-   * Mockup 1
-
+* Scenarios
+  * [User Block Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario)
+    * Mockup 1
+  * [Person Selection for an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-for-an-Event-Scenario)
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 * [Group Meeting 2 - 02.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2)
