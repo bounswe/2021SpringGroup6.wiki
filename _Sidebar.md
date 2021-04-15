@@ -24,6 +24,8 @@
     * [Website Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Website-Mockup)
     * [Mobile Mockup]()
   * [User Block Scenario 2](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario-2)
+    * [Website Mockup]()
+    * [Mobile Mockup]()
   * [Person Selection for an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-for-an-Event-Scenario)
   * [Search an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-Event-Scenario)
   * [Send Request to Attend an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Send-Request-to-Attend-an-Event-Scenario)
