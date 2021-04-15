@@ -63,5 +63,11 @@ Resources I Used:
 **Task:** Meeting for System Requirements   
 **Details:** With Deniz Arda Budak, we wrote system requirements formally which were decided on the group meeting.  
 **Duration:** 1 hour   
-**Type of Work:** Documentation  
+**Type of Work:** Requirements  
 
+# Week 3
+**Date:** 15.04.2021  
+**Task:** Meeting for Scenario   
+**Details:** With Deniz Arda Budak, we wrote two scenarios that were decided on during the group meeting.  
+**Duration:** 1 hour   
+**Type of Work:** Requirements  
