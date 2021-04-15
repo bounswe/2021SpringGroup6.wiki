@@ -15,12 +15,12 @@ Rosemary had a tennis game planned with her friends, but her friend got infected
 * She wants to find someone close to her skill level to play a tennis match in her neighborhood.
 
 ## Scenario
-**1)**  She opens the home page.
-**2)**  She clicks the search bar.
-**3)**  She types "Tennis" and searches.
-**4)**  She filters the results in accordance with her skill level.
-**5)**  She sorts the results based on distance.
-**6)**  She picks an event and clicks.
+**1)**  She opens the home page.  
+**2)**  She clicks the search bar.  
+**3)**  She types "Tennis" and searches.  
+**4)**  She filters the results in accordance with her skill level.  
+**5)**  She sorts the results based on distance.  
+**6)**  She picks an event and clicks.  
 
 ## Acceptance Criteria
 * 1.2.5.1 The home page shall have a search bar for the search engine(1.2.3), a map that shows the events within the borders of it.
