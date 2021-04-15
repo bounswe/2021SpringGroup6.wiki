@@ -22,7 +22,7 @@ Oliver loves sport. Hence, he has been using an application to create and join s
 **1)** Firstly, he opens the application and is welcomed on the initial page.  
 **2)** Then he searches the user "Bruce Wayne" using the search engine.  
 **3)** Afterward, he clicks the profile of Bruce from the result of his search.  
-**4)** Then, he cannot see any event.
+**4)** Then, he cannot see any event.  
 **5)** Lastly, he logs out from the application
 
 ## Acceptance Criteria
