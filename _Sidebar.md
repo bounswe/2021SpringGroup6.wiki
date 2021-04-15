@@ -21,7 +21,7 @@
 * [Requirements Questions](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements)
 * Scenarios
   * [User Block Scenario 1](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario)
-    * Mockup 1
+    * [Website Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Website-Mockup)
   * [User Block Scenario 2](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario-2)
   * [Person Selection for an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-for-an-Event-Scenario)
 ## Meeting Notes
