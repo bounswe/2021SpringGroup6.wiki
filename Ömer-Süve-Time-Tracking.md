@@ -52,3 +52,17 @@
 **Details:** I have written the unclear statements about the Ethical Values part.  
 **Duration:** 1 hour  
 **Type of Work:** Documentation
+
+# Week 3
+
+* **Date:** 12.04.2021  
+**Task:** Creating issues  
+**Details:** I have created aseveral issues and assign them to myself.  
+**Duration:** 30 minutes  
+**Type of Work:** Making progress  
+
+* **Date:** 13.04.2021  
+**Task:** Non-functionality Requirements  
+**Details:** I have searched the Ethical issues about Software Projects.  
+**Duration:** 1 hour  
+**Type of Work:** Research  
