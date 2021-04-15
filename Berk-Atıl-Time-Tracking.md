@@ -76,3 +76,9 @@
 **Details:** I started to write the user block scenario and finished all parts except Acceptance Criteria  
 **Duration:** 1 hour  
 **Type of Work:** Documentation  
+
+**Date:** 15.04.2021    
+**Task:** User Block Scenario   
+**Details:** I finished the acceptance criteria part of the user block scenario and adjusted our requirements.  
+**Duration:** 20 minutes
+**Type of Work:** Documentation  
