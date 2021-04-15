@@ -17,13 +17,17 @@ Since Alfred mentioned that there is an application that is convenient to create
 * He wants to be happier and less nervous thanks to this action.
 
 ## Scenario
-**1)** Firstly, he enters the website and is welcomed on the initial page.  
+**1)** Firstly, he opens the application and is welcomed on the initial page.  
 **2)** He logs into the platform using his username and password.  
 **3)** After he logs in, he switches to the home page.  
 **4)** Then he searches the user "Oliver" using the search engine.  
-**5)** Afterward, he clicked the profile of Oliver from the result of his search.  
-**6)** Then he clicked the block button.  
+**5)** Afterward, he clicks the profile of Oliver from the result of his search.  
+**6)** Then he clicks the block button.  
+**7)** Lastly, he logs out from the application
 
 ## Acceptance Criteria
 * 1.1.2.1 Users shall be able to login using their username and password combination.
-* TO BE CONTINUED
+* 1.2.3.2 The user shall be able to search users based on their name and username.
+* 1.2.4.5 Users shall be able to block other users from their profile pages.
+* 1.2.4.6 Users cannot see or attend an event that is created by a user who blocks them.
+* 1.1.2.2 Users shall be able to log out whenever they want
