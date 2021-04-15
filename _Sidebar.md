@@ -24,6 +24,8 @@
     * [Website Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Website-Mockup)
   * [User Block Scenario 2](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario-2)
   * [Person Selection for an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-for-an-Event-Scenario)
+  * [Search an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-Event-Scenario)
+  * [Send Request to Attend an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Send-Request-to-Attend-an-Event-Scenario)
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 * [Group Meeting 2 - 02.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2)
