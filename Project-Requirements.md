@@ -21,17 +21,19 @@
 ## 1. Functional Requirements 
 ### 1.1 User Requirements
 * 1.1.1 Registration
-   * 1.1.1.1 Guests shall be able to register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in, their skill level and email address.
+   * 1.1.1.1 Guests shall be able to register using username and password that they determine and weren't used by any other user before, kinds of sports they are interested in, their skill level, and email address.
    * 1.1.1.2 Guests shall be able to provide additional information such as name, surname, location, age and gender about themselves at the registration stage.
    * 1.1.1.3 Users shall be able to delete their accounts whenever they want.
 * 1.1.2 Login
    * 1.1.2.1 Users shall be able to login using their username and password combination.
    * 1.1.2.2 Users shall be able to log out whenever they want.
 * 1.1.3 Profile Management
-   * 1.1.3.1 Users shall update their username, password, location, age, gender, e-mail, skill level and favorite sport.
-   * 1.1.3.2 Users shall be able to see the groups and organization they followed.
-   * 1.1.3.3 Users shall be able to see their event history.
+   * 1.1.3.1 Users shall update their username, password, location, age, gender, e-mail, skill level, and favorite sport.
+   * 1.1.3.2 Users shall be able to see the groups and organizations they followed.
+   * 1.1.3.3 Users shall be able to see their event history. 
    * 1.1.3.4 Users shall be able to decide which information is visible to others.
+   * 1.1.3.5 Users shall be able to block another user. After block operation, the blocked user cannot see or attend the event created by the user who blocks her/him.
+
 
 ### 1.2 System Requirements
 * 1.2.1 Event Recommendations
