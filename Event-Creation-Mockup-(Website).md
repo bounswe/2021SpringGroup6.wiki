@@ -9,4 +9,4 @@
 ![]('images/scenarios/Event_Creation/Web/Event_Creation Page_Filled.png')
 
 # 5) He creates the event.
-![](images/scenarios/Event_Creation/Web/Creation_Succesful.png)
+![](images/scenarios/Event_Creation/Web/Creataion_Succesfull.png)
