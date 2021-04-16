@@ -11,7 +11,7 @@
 ![oliver_search_android](https://user-images.githubusercontent.com/29717371/115075332-98128180-9f03-11eb-9525-bb1f854d1db4.png)
 
 **Afterward, he clicks the profile of Oliver from the result of his search.**  
-![oliver_profile_android](file:///C:/Users/Lenovo/Desktop/andr-profile.jpeg)
+![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115091910-9061d580-9f21-11eb-9422-02b429f5aa72.jpeg)
 
 **Then he clicks the block button.**  
 ![oliver_profile_android](file:///C:/Users/Lenovo/Desktop/andr-profile.jpeg)
