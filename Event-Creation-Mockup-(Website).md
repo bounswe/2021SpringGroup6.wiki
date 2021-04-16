@@ -1,4 +1,5 @@
 # 1) After login, he is in the home page.
+![Home Page](images/scenarios/Event_Creation/Web/Web_Home_Page.png)
 
 # 2) He clicks "Create event" button.
 
