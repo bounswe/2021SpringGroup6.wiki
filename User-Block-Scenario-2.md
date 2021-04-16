@@ -19,7 +19,7 @@ Oliver loves sport. Hence, he has been using an application to create and join s
 * He wants to learn if Bruce blocked him.
 
 ## Scenario
-**1)** Firstly, he opens the application and is welcomed on the initial page.  
+**1)** Firstly, he opens the application and he is on the home page.
 **2)** Then he searches the user "Bruce Wayne" using the search engine.  
 **3)** Afterward, he clicks the profile of Bruce from the result of his search.  
 **4)** Then, he cannot see any event.  
