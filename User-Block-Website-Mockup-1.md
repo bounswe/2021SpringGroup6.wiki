@@ -16,6 +16,7 @@
 ![oliver_profile](https://user-images.githubusercontent.com/29717371/115075812-56cea180-9f04-11eb-88c6-fd017b978a8e.png)
 
 **Then he clicks the block button.**  
-WE CAN SHOW A POPUP ON THE SAME PAGE THAT STATES SUCCESSFUL BLOCK OPERATION
+![oliver_profile_block](https://user-images.githubusercontent.com/45875987/115093972-a45b0680-9f24-11eb-834d-a6b28763632e.png)
 
-**Lastly, he logs out from the application**
+**Lastly, he logs out from the application**  
+![log_out](https://user-images.githubusercontent.com/45875987/115093972-a45b0680-9f24-11eb-834d-a6b28763632e.png)
