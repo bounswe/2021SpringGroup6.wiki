@@ -14,7 +14,7 @@
 ![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115091910-9061d580-9f21-11eb-9422-02b429f5aa72.jpeg)
 
 **Then he clicks the block button.**  
-![oliver_profile_android](file:///C:/Users/Lenovo/Desktop/andr-profile.jpeg)
+![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115093554-66a9ae00-9f23-11eb-8391-aed5c549079f.png)
 
 **Lastly, he logs out from the application**  
 ![oliver_profile_android](file:///C:/Users/Lenovo/Desktop/andr-profile.jpeg)
