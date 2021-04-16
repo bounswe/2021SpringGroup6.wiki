@@ -1,6 +1,10 @@
 **Firstly, he is at the home page.** \
-Put home page  \
+![Screenshot from 2021-04-16 19-36-48](https://user-images.githubusercontent.com/56412256/115056144-20d0f380-9eeb-11eb-9240-ac7e332f5ec4.png)
+
+
 **He selects the event he wants to examine from the list containing his events and looks at the event page.** \
-Event page  \
+![Screenshot from 2021-04-16 19-31-34](https://user-images.githubusercontent.com/56412256/115055830-b324c780-9eea-11eb-97c2-782496edcba7.png)
+
 **He clicks to participant applications page to select or reject people for the event.**  \
-Selection page   
+![Screenshot from 2021-04-16 19-34-40](https://user-images.githubusercontent.com/56412256/115055917-d3548680-9eea-11eb-9667-4e50a7b95a2f.png)
+ 
