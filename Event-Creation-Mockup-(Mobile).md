@@ -1,6 +1,4 @@
-# 1) After login, he is in the home page.
-
-# 2) He clicks "Create event" button.
+# 1-2) After login, he is in the home page. He clicks "Create event" button.
 
 # 3) He goes "Event creation Page".
 
