@@ -6,7 +6,7 @@
 ![](images/scenarios/Event_Creation/Web/Event_Creation_Page_2.png)
 
 # 4) He fills the description, requirements, and other parts.
-![]('images/scenarios/Event_Creation/Web/Event_Creation Page_Filled.png')
+![](images/scenarios/Event_Creation/Web/Event_Creation_Page_Filled.png)
 
 # 5) He creates the event.
-![](images/scenarios/Event_Creation/Web/Creataion_Succesfull.png)
+![](images/scenarios/Event_Creation/Web/Creataion_Successfull.png)
