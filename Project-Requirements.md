@@ -65,23 +65,39 @@
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
    * 1.3.1.2 The creator for an event shall be able to cancel the event before it starts. In that case, anyone who stated that they are "Coming" to the event or "Interested" in the event shall receive notifications about the cancellation.   
    * 1.3.1.3 Every event must have one host and any number of co-hosts.
+
 * 1.3.2 Event Page
-   * 1.3.2.1 "About" Tab
-      * 1.3.2.1.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
-      * 1.3.2.1.2 Also, some events might have some constraints for the users who want to participate. These "Requirements" are also shown in the "About" Tab.
-      * 1.3.2.1.3 There will be information about the badges to be delivered. After the event, the ones who gained the badges will be displayed.
-      * 1.3.2.1.4 Badges to be delivered can be changed by the creator. That is, "event owner to players badges" is customizable. See [**badges**](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#14-badges) section.
-      * 1.3.2.1.4 After the event, the creator and the players that attend the event will vote for the related badges.
-   * 1.3.2.2 The event page will also include a "Discussion Page" for people to post their questions, talk about where to find the necessary equipment or offer changes in the plan. Who can post or see the posts on this page can be adjusted by the event creator.
-   * 1.3.2.3 Unless otherwise stated, users shall be able to see who is "Coming" to the event or "Interested" in the event.
-   * 1.3.2.4 Participants shall be able to share photos and videos after the event if the event creator allows, in the Event Page.
+
+   * 1.3.2.1 General Information
+      * 1.3.2.1.1 Users can send registration request via event page.
+      * 1.3.2.1.2 Users can declare themselves as spectator via event page.
+      * 1.3.2.1.3 Users can access information and comments/discussions about the spesific event and place via the event page.
+
+   * 1.3.2.2 "About" Tab
+      * 1.3.2.2.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
+      * 1.3.2.2.2 Also, some events might have some constraints for the users who want to participate. These "Requirements" are also shown in the "About" Tab.
+      * 1.3.2.2.3 There will be information about the badges to be delivered. After the event, the ones who gained the badges will be displayed.
+      * 1.3.2.2.4 Badges to be delivered can be changed by the creator. That is, "event owner to players badges" is customizable. See [**badges**](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#14-badges) section.
+      * 1.3.2.2.5 After the event, the creator and the players that attend the event will vote for the related badges.
+
+   * 1.3.2.3 "Discussion" Tab
+      * 1.3.2.3.1 The event page will also include a "Discussion Page" for people to post their questions, talk about where to find the necessary equipment or offer changes in the plan. Who can post or see the posts on this page can be adjusted by the event creator.
+
+   * 1.3.2.4 Unless otherwise stated, users shall be able to see who is "Coming" to the event, "Interested" in the event, and "Wants to Watch" the event.
+
+   * 1.3.2.5 Participants shall be able to share photos and videos after the event if the event creator allows, in the Event Page.
+
 * 1.3.3 Management
    * 1.3.3.1 Depending on the event creator's choices, some events might require an approval from the creator before the participation. In these cases, the user shall seem to be "Interested" in the event and wait for the event creator to approve their participation. They can send an "approval request message" as to why they want to participate to obtain a higher chance of getting an approval.
    * 1.3.3.2 Event creator can make changes in the activity, even after its creation.
+
 * 1.3.4 Communication
    * 1.3.4.1 Users can ask their questions about the event in the "Discussion Page" if permitted.
    * 1.3.4.2 For approval-required events, the users who want to participate can send an approval request and explain why they want to attend.
-   * 1.3.4.3 Users can also contact the event creator in order to ask about the details of the event privately.
+
+* 1.3.5 Spectators
+   * 1.3.5.1 The users who do not participate as player can be spectator.
+
 ### 1.4 Badges
 * 1.4.1 Badge Types
    * 1.4.1.1 There will be certain badges already designed in the system.
