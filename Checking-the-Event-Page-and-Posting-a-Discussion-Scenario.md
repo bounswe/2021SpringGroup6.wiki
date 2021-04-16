@@ -16,8 +16,8 @@
 ## Scenario
 **1)** The user navigates to the event page.  
 **2)** He checks the description, event's location, and all the other details.  
-**3)** Then he checks the event's discussion page to find out whether any clarification about the venue is made because the location information is missing.  
-**4)** Since he is not able to find an answer to his question in his mind, he decides to post a question to the discussion page.
+**3)** Then he checks the event's discussion page to find out whether any clarification about the exact time the event is going to take place because the hours is not declared in the about page.  
+**4)** Since he is not able to find an answer to his question in his mind, he decides to post his question to the discussion page.
 
 ## Acceptance Criteria
 * 1.3.2.1.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
