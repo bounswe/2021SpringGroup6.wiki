@@ -13,7 +13,7 @@
 ![oliver_search](https://user-images.githubusercontent.com/29717371/115075329-96e15480-9f03-11eb-9f37-fe5ebd8f58c1.png)
 
 **Afterward, he clicks the profile of Oliver from the result of his search.**  
-PUT A PHOTO OF OLVIER'S PROFILE
+![oliver_profile](https://user-images.githubusercontent.com/29717371/115075812-56cea180-9f04-11eb-88c6-fd017b978a8e.png)
 
 **Then he clicks the block button.**  
 WE CAN SHOW A POPUP ON THE SAME PAGE THAT STATES SUCCESSFUL BLOCK OPERATION
