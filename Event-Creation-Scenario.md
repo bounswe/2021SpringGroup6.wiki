@@ -13,10 +13,10 @@ Ekrem moved to a new city recently. He likes basketball and used to play a lot i
 * He wants to create an event.
 
 ## Scenario
-**1)** After login, he is in the home page.
-**2)** He clicks "Create event" button.
-**3)** "Event creation form" pops up.
-**4)** He fills the description, requirements, and other parts.
+**1)** After login, he is in the home page.  
+**2)** He clicks "Create event" button.  
+**3)** "Event creation form" pops up.  
+**4)** He fills the description, requirements, and other parts.  
 **5)** He creates the event.
 
 ## Acceptance Criteria
