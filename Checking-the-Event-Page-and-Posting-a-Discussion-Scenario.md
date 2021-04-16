@@ -4,7 +4,7 @@
 * Computer engineering student.
 
 ## User Story
-* He is interested in basketball but having a hard time finding buddies to play because of the busy campus life that everyone is experiencing. Therefore, he checks the app and finds and event that he can participate and play basketball.
+* He is interested in basketball but having a hard time finding buddies to play because of the busy campus life that everyone is going through. Therefore, he checks the app and finds and event that he can participate and play basketball.
 
 ## Preconditions
 * The user has already logged in.
