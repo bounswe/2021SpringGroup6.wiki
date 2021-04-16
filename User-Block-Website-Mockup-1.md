@@ -19,4 +19,4 @@
 ![oliver_profile_block](https://user-images.githubusercontent.com/45875987/115093972-a45b0680-9f24-11eb-834d-a6b28763632e.png)
 
 **Lastly, he logs out from the application**  
-![log_out](https://user-images.githubusercontent.com/45875987/115093972-a45b0680-9f24-11eb-834d-a6b28763632e.png)
+![log_out](https://user-images.githubusercontent.com/45875987/115093975-a624ca00-9f24-11eb-8931-3ec5f83f0e43.png)
