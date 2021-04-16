@@ -96,7 +96,10 @@
    * 1.3.4.2 For approval-required events, the users who want to participate can send an approval request and explain why they want to attend.
 
 * 1.3.5 Spectators
-   * 1.3.5.1 The users who do not participate as player can be spectator.
+   * 1.3.5.1 The users who do not participate as player can be spectator. They also can undo it.
+   * 1.3.5.2 Users can declare themselves as spectator via event page. (See 1.3.2.1.2)
+   * 1.3.5.3 If the field capacity is less than or equal to the number of spectators, new spectators will be warned about it.
+   * 1.3.5.4 If the field capacity is less than the number of spectators, current spectators will be warned about it.
 
 ### 1.4 Badges
 * 1.4.1 Badge Types
