@@ -1,17 +1,16 @@
 **Firstly, he opens the application and is welcomed on the initial page.**  
-Put initial page
 
-
+![initial](https://user-images.githubusercontent.com/29717371/115074365-4a494980-9f02-11eb-98ae-74b4b9a2f895.png)
 
 **He logs into the platform using his username and password.**   
-put login screen
 
+![login](https://user-images.githubusercontent.com/29717371/115074473-6947db80-9f02-11eb-974c-8f532bdf1276.png)
 
 **After he logs in, he switches to the home page.**   
-put home page after login
+![home](https://user-images.githubusercontent.com/29717371/115074832-e3786000-9f02-11eb-9b5f-5b5093e33296.png)
 
 **Then he searches the user "Oliver" using the search engine.**  
-put the search page with results
+![oliver_search](https://user-images.githubusercontent.com/29717371/115075329-96e15480-9f03-11eb-9f37-fe5ebd8f58c1.png)
 
 **Afterward, he clicks the profile of Oliver from the result of his search.**  
 PUT A PHOTO OF OLVIER'S PROFILE
