@@ -3,7 +3,7 @@
 
 # 3) He goes "Event creation Page".
 ![Event_Creation_Page_1](images/scenarios/Event_Creation/Web/Event_Creation_Page_1.png)   
-...
+...   
 ![Event_Creation_Page_2](images/scenarios/Event_Creation/Web/Event_Creation Page_2.png)
 
 # 4) He fills the description, requirements, and other parts.
