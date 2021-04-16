@@ -17,4 +17,4 @@
 ![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115093554-66a9ae00-9f23-11eb-8391-aed5c549079f.png)
 
 **Lastly, he logs out from the application**  
-![oliver_profile_android](file:///C:/Users/Lenovo/Desktop/andr-profile.jpeg)
+![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115093555-67dadb00-9f23-11eb-8e53-1f66cba0f315.png)
