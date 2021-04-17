@@ -26,6 +26,7 @@
   * [User Block Scenario 2](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario-2)
     * [Website Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Website-Mockup-2)
     * [Mobile Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Mobile-Mockup-2)
+  * [User Block Scenario 3](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario-3)
   * [Search an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-Event-Scenario)
     * [Website Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-event--website-mock-up)
     * [Mobile Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-event-mobile-mock-up)
