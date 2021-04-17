@@ -97,7 +97,7 @@
 
 
 **Date:** 17.04.2021     
-**Task:** User Block Scenario
+**Task:** User Block Scenario  
 **Details:** I made small modifications on user block scenarios and created a new small one.   
 **Duration:** 15 minutes   
 **Type of Work:** Documentation   
