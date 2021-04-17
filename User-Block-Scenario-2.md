@@ -19,12 +19,12 @@ Oliver loves sport. Hence, he has been using an application to create and join s
 * He wants to learn if Bruce blocked him.
 
 ## Scenario
-**1)** Firstly, he opens the application and he is on the home page.
+**1)** Firstly, he opens the application and he is on the home page.  
 **2)** Then he searches the user "Bruce Wayne" using the search engine.  
-**3)** Afterward, he clicks the profile of Bruce from the result of his search and cannot see any event.    
+**3)** Afterward, he cannot see any profile that matches the search query.
 **4)** Lastly, he logs out from the application
 
 ## Acceptance Criteria
 * 1.2.3.2 The user shall be able to search users based on their name and username.
-* 1.2.4.6 Users cannot see or attend an event that is created by a user who blocks them.
+* 1.2.4.6 Users cannot see the profile of the user who blocks them.  
 * 1.1.2.2 Users shall be able to log out whenever they want
