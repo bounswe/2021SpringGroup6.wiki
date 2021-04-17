@@ -3,7 +3,7 @@
 
 
 **He selects the event he wants to examine from the list containing his events and looks at the event page.** \
-![Screenshot from 2021-04-16 19-31-34](https://user-images.githubusercontent.com/56412256/115055830-b324c780-9eea-11eb-97c2-782496edcba7.png)
+![Screenshot from 2021-04-17 15-08-47](https://user-images.githubusercontent.com/56412256/115112593-dd2fc580-9f8e-11eb-8e0a-b2dd2b7e8200.png)
 
 **He clicks to participant applications page to select or reject people for the event.**  \
 ![Screenshot from 2021-04-16 19-34-40](https://user-images.githubusercontent.com/56412256/115055917-d3548680-9eea-11eb-9667-4e50a7b95a2f.png)
