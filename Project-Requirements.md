@@ -56,7 +56,8 @@
    * 1.2.4.3 Profile page of a user shall include the username.
    * 1.2.4.4 Users shall be given the option to show the full name, profile picture, age, user location, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner, field details, previous events that took place in the fields the user has.
    * 1.2.4.5 Users shall be able to block other users from their profile pages.
-   * 1.2.4.6 Users cannot see the profile of the user who blocks them.
+   * 1.2.4.6 Users cannot see the profile of the user who blocks them. 
+   * 1.2.4.7 Users cannot move to the profile page of the user who blocks them when they see him/her on the event attendee list.
 
 * 1.2.5 Home Page
    * 1.2.5.1 The home page shall have a search bar for the search engine(1.2.3), a map that shows the events within the borders of it.
