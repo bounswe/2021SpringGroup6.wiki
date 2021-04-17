@@ -76,6 +76,23 @@ At the moment, there isn’t any problem about following the plans.
 **Type of work:** Documentation \
 **Details:**  For instance, https://github.com/bounswe/2021SpringGroup6/discussions/23
 
+# Personal Effort Week 4
+
+## Meeting
+- **Task:** Attending the meeting\
+**Duration:** 40 mins\
+**Type of work:** Communication
+## Meeting Wiki Page
+- **Task:** Preparing wiki page for the meeting\
+**Duration:** Half an hour\
+**Type of work:** Documentation\
+**Details:** The wiki page can be accessed using the following link https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-4
+## Scenario and mockup for person selection
+- **Task:** Preparing scenario and mockup for person selection to an event \
+**Duration:** 2 hours\
+**Type of work:** Requirements\
+**Details:** https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-for-an-Event-Scenario and https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-Website-Mockup can be examined
+
 
 
 
