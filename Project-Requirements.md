@@ -36,9 +36,9 @@
 ### 1.2 System Requirements
 * 1.2.1 Event Recommendations
    * 1.2.1.1 The system shall recommend the events that are for sports selected by the user.
-   * 1.2.1.2 The system shall only recommend the events within 5 kilometers distance from the user. This feature only works if the user shares location data. 
-   * 1.2.1.3 The system prioritizes the events for users with the close skill level as the user.
-   * 1.2.1.4 The recommended events shall be automatically sorted by ascending distance.
+   * 1.2.1.2 The system prioritizes the events for users with the close skill level as the user.
+   * 1.2.1.3 The recommended events shall be automatically sorted by ascending distance.
+   * 1.2.1.4 The events created by the event creators, whom the user is following, shall be recommended.
 * 1.2.2 Notifications
    * 1.2.2.1 The system shall send notifications on events, to which the user is "Interested" when the user is approved or rejected by the event creator.
    * 1.2.2.2 The system shall send notifications when an event in which the user is "Interested" only has few available spots left. The meaning of few shall be determined for each sport separately.
