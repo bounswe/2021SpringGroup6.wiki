@@ -7,16 +7,17 @@
 ![login](https://user-images.githubusercontent.com/29717371/115074473-6947db80-9f02-11eb-974c-8f532bdf1276.png)
 
 **After he logs in, he switches to the home page.**   
-![home](https://user-images.githubusercontent.com/29717371/115074832-e3786000-9f02-11eb-9b5f-5b5093e33296.png)
+![web_search_new](https://user-images.githubusercontent.com/29717371/115146642-0a987400-a060-11eb-97d2-d1ee766bbbca.png)
 
 **Then he searches the user "Oliver" using the search engine.**  
-![oliver_search](https://user-images.githubusercontent.com/29717371/115075329-96e15480-9f03-11eb-9f37-fe5ebd8f58c1.png)
+![oliver_search_New](https://user-images.githubusercontent.com/29717371/115146862-16386a80-a061-11eb-99c1-1dc72699989c.png)
 
 **Afterward, he clicks the profile of Oliver from the result of his search.**  
-![oliver_profile](https://user-images.githubusercontent.com/29717371/115075812-56cea180-9f04-11eb-88c6-fd017b978a8e.png)
+![ovlier_prf_new](https://user-images.githubusercontent.com/29717371/115147243-c9ee2a00-a062-11eb-86d8-60f976c93bd1.png)
 
 **Then he clicks the block button.**  
 ![oliver_profile_block](https://user-images.githubusercontent.com/45875987/115093975-a624ca00-9f24-11eb-8931-3ec5f83f0e43.png)
 
 **Lastly, he logs out from the application**  
 ![log_out](https://user-images.githubusercontent.com/45875987/115093972-a45b0680-9f24-11eb-834d-a6b28763632e.png)
+![logout](https://user-images.githubusercontent.com/29717371/115147573-4d5c4b00-a064-11eb-82e9-bd2139d056a9.png)
