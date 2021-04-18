@@ -4,12 +4,15 @@
 # **She clicks the Search Events on Map button.**  
 ![android-search-1](https://user-images.githubusercontent.com/56564683/115158664-f4a6a580-a097-11eb-96a2-36745a762087.png)
 # **She arranges the map. Then searches.**  
-![android-search](https://user-images.githubusercontent.com/19885359/115067606-d5721180-9ef9-11eb-9eb0-88842f60633e.png)  
-# **She selects tennis, the skill level she wants to play with and time information.**
+![android-search-map-location](https://user-images.githubusercontent.com/56564683/115158973-84008880-a099-11eb-8834-440ebb612c67.png)
 
-# **Search results appear and she decides to sort based on distance. She clicks the sort button..**  
-![android-filter](https://user-images.githubusercontent.com/19885359/115068130-87114280-9efa-11eb-92f9-3fcf29f1e16e.png)  
+# **Detailed search results appear.**
+![android-search-detailed](https://user-images.githubusercontent.com/56564683/115159436-c1feac00-a09b-11eb-9b03-2bf4d1dc1f09.png)
+# **She filters tennis, the skill level she wants to play with and time information..**  
+![android-search-filter](https://user-images.githubusercontent.com/56564683/115159485-fa9e8580-a09b-11eb-8b87-da6db27cd3b1.png)
 
-# **She sorts the results.**  
-![andoid-sort](https://user-images.githubusercontent.com/19885359/115068160-90021400-9efa-11eb-85d9-f45b24e4d9a7.png)  
+# **She sorts the results based on distance.**  
+![android_search_sort](https://user-images.githubusercontent.com/56564683/115159513-1dc93500-a09c-11eb-98e8-08afe470c8e9.png)
+
 # **She picks an event and clicks.**
+![Android Event Page](https://user-images.githubusercontent.com/56564683/115158116-4bf74680-a095-11eb-8fd8-4878cfcdba3f.png)
