@@ -101,3 +101,10 @@
 **Details:** I made small modifications on user block scenarios and created a new small one.   
 **Duration:** 15 minutes   
 **Type of Work:** Documentation   
+
+
+**Date:** 18.04.2021     
+**Task:** User Block Scenario  
+**Details:** I completed the web mockup part of user block scenario 1,2 and 3.   
+**Duration:** 30 minutes   
+**Type of Work:** Documentation   
