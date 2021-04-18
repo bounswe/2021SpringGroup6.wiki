@@ -46,21 +46,25 @@
    * 1.2.2.4 The system shall send notifications when an event to which the user has approved starts in a week, a day, and 3 hours.
    * 1.2.2.5 The system shall send notifications if an event to which the user has approved has been canceled by the event creator.
 * 1.2.3 Search Engine
-   * 1.2.3.1 The user shall be able to search events based on their name, sport type, location, time.
-   * 1.2.3.2 The user shall be able to search users based on their name and username.
+   * 1.2.3.1 The user shall be able to search events. 
+   * 1.2.3.2 The user shall be able to filter the event results based on sport type, skill level and time.  
    * 1.2.3.3 The user shall be able to sort search results based on their distance if location data is shared, starting time, skill level for events.
-   * 1.2.3.4 The user shall be able to filter the results based on skill level and sport.
+   * 1.2.3.4 The user shall be able to search users based on their name and username.
+   * 1.2.3.5 The user shall be able to search equipment.
+   * 1.2.3.6 The user shall be able to filter equipment based on the sport type.
+   * 1.2.3.7 The user shall be able to search field.
+   * 1.2.3.8 The user shall be able to sort field based on its distance.
+   * 1.2.3.9 The user shall be able to search events on map.
 * 1.2.4 Profile Page
    * 1.2.4.1 Every user shall have a profile page.
    * 1.2.4.2 Every user's profile page is visible to other users.
    * 1.2.4.3 Profile page of a user shall include the username.
-   * 1.2.4.4 Users shall be given the option to show the full name, profile picture, age, user location, skill level for each sport, personal badges, previously attended events, previously created events, if the user is a field owner, field details, previous events that took place in the fields the user has.
-   * 1.2.4.5 Users shall be able to block other users from their profile pages.
-   * 1.2.4.6 Users cannot see the profile of the user who blocks them. 
-   * 1.2.4.7 Users cannot move to the profile page of the user who blocks them when they see him/her on the event attendee list.
+   * 1.2.4.4 Users shall be given the option to show and hide the full name, profile picture, age, user location, skill level for each sport, personal badges, previously attended events, previously created events
+   * 1.2.4.5 If the user is a field owner, field details, previous events that took place in the fields the user has shall be shown on the profile page of the user.
+   * 1.2.4.6 Users shall be able to block other users from their profile pages.
+   * 1.2.4.7 Users cannot see the profile of the user who blocks them. 
+   * 1.2.4.8 Users cannot move to the profile page of the user who blocks them when they see him/her on the event attendee list.
 
-* 1.2.5 Home Page
-   * 1.2.5.1 The home page shall have a search bar for the search engine(1.2.3), a map that shows the events within the borders of it.
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
    * 1.3.1.1 Any user shall be able to create an event. After creating an event, the host is going to get the "Event Creator" status and have privileges merely for that specific event.
@@ -106,10 +110,12 @@
 * 1.4.1 Badge Types
    * 1.4.1.1 There will be certain badges already designed in the system.
    * 1.4.1.2 Users shall be able to request new type of badges from the system.
-   * 1.4.1.3 There will also be badges indicating the lack of engagement to an event, which is a negative badge.
+   * 1.4.1.3 There will also be badges indicating misbehaviour.
 * 1.4.2 Badge Acquirement
-   * 1.4.2.1 Users shall be able to acquire badges.
-   * 1.4.2.2 The badges shall be given by the system, event participators and event creators.
+   * 1.4.2.1 Users shall be able to acquire badges as event participators.
+   * 1.4.2.2 Users shall be able to acquire badges as event creators.
+   * 1.4.2.3 Users shall be able to acquire badges as event creators.
+   * 1.4.2.4 The badges shall be given by the system, event participators and event creators.
 
 ## 2. Non-Functional Requirements 
 ### 2.1 Design
