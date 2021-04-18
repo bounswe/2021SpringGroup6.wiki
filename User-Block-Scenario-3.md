@@ -19,7 +19,7 @@ Oliver loves sport. Hence, he has been using an application to create and join s
 * He wants to attend the event of Alfred.
 
 ## Scenario
-**1)** Firstly, he opens the event page of Alfred
+**1)** Firstly, he opens the event page of Alfred.   
 **2)** Then he looks at the potential attendee list and realizes that he cannot click on Bruce Wayne's profile page.
 
 ## Acceptance Criteria
