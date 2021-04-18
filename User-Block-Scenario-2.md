@@ -21,7 +21,7 @@ Oliver loves sport. Hence, he has been using an application to create and join s
 ## Scenario
 **1)** Firstly, he opens the application and he is on the home page.  
 **2)** Then he searches the user "Bruce Wayne" using the search engine.  
-**3)** Afterward, he cannot see any profile that matches the search query.
+**3)** Afterward, he cannot see any profile that matches the search query.  
 **4)** Lastly, he logs out from the application
 
 ## Acceptance Criteria
