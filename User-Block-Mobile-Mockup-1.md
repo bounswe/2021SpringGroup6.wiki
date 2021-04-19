@@ -10,11 +10,12 @@
 **Then he searches the user "Oliver" using the search engine.**  
 ![oliver_search_android](https://user-images.githubusercontent.com/29717371/115075332-98128180-9f03-11eb-9525-bb1f854d1db4.png)
 
-**Afterward, he clicks the profile of Oliver from the result of his search.**  
+**Afterward, he clicks the profile of Oliver from the result of his search.  
+(These photos are from a single page)**  
 ![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115091910-9061d580-9f21-11eb-9422-02b429f5aa72.jpeg)
 
 **Then he clicks the block button.**  
-![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115093554-66a9ae00-9f23-11eb-8391-aed5c549079f.png)
+![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115242629-bc9c7280-a12a-11eb-939d-156c8c869172.png)
 
 **Lastly, he logs out from the application**  
 ![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115093555-67dadb00-9f23-11eb-8e53-1f66cba0f315.png)
