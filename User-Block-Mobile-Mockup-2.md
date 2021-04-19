@@ -8,4 +8,4 @@
 
 **Lastly, he logs out from the application.**
 
-![oliver_log_out](https://user-images.githubusercontent.com/45875987/115244320-7fd17b00-a12c-11eb-8232-c71698990e81.png)
+![oliver_log_out](https://user-images.githubusercontent.com/45875987/115279451-70aff480-a14f-11eb-9dee-2c4943849e13.png)
