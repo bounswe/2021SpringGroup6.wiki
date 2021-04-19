@@ -18,4 +18,4 @@
 ![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115242629-bc9c7280-a12a-11eb-939d-156c8c869172.png)
 
 **Lastly, he logs out from the application**  
-![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115093555-67dadb00-9f23-11eb-8e53-1f66cba0f315.png)
+![oliver_profile_android](https://user-images.githubusercontent.com/45875987/115279838-def4b700-a14f-11eb-903a-6efdd388f3ca.png)
