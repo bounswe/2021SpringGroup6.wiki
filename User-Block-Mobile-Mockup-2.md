@@ -2,13 +2,9 @@
 
 ![mobile_home](https://user-images.githubusercontent.com/29717371/115076689-977aea80-9f05-11eb-9360-d88f37d5fea4.png)
 
-**Then he searches the user "Bruce Wayne" using the search engine.**  
+**Then he searches the user "Bruce Wayne" using the search engine and he cannot see any profile that matches the search query.**  
 
-![bruce_s_m](https://user-images.githubusercontent.com/29717371/115079195-7c11de80-9f09-11eb-878f-98677207e51d.png)
-
-**Afterward, he clicks the profile of Bruce from the result of his search and cannot see any event.**  
-
-![bruce_s_m](https://user-images.githubusercontent.com/45875987/115243464-a0e59c00-a12b-11eb-9ed8-dbb9c3528b42.png)
+![b_search](https://user-images.githubusercontent.com/29717371/115247094-2585e980-a12f-11eb-9cfd-6b42d9b5f02b.png)
 
 **Lastly, he logs out from the application.**
 
