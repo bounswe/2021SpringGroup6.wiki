@@ -28,4 +28,39 @@
 **Details:** I took a look at the GitHub repositories of the libraries I previously knew and examined their source code. I also searched for some intriguing repositories which I did not know and inspected them. \
 **Duration:** 40 Minutes
 
-**Total time spent on Week 1:** 4 hours and 10 minutes of personal effort and 40 minutes for the group meeting. 
+# 2nd Week
+
+**Date:** 05.04.2021  
+**Type:** Research  
+**Task:** Similar systems research  
+**Details:** I researched and examined some similar software systems and compared the features.  
+**Duration:** 45 minutes   
+
+
+**Date:** 05.04.2021  
+**Type:** Requirements    
+**Task:** Meeting for system requirements  
+**Details:** We specified the [system requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#12-system-requirements) with Elif Sema Balcıoğlu, that were decided on our group meeting.  
+**Duration:** 1 hour 15 minutes   
+
+# 3rd Week
+
+**Date:** 11.04.2021  
+**Type:** Requirements   
+**Task:** Meeting for system requirements     
+**Details:** We have updated and improved the [system requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#12-system-requirements) in accordance with the information given by the customer on the weekly PS hour.    
+**Duration:** 1 hour     
+
+# 4th Week
+
+**Date:** 15.04.2021  
+**Type:** Requirements  
+**Task:** Meeting for scenario   
+**Details:** We have written two scenarios with Elif Sema Balcıoğluthat we have decided at the group meeting.  
+- [Search an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-Event-Scenario)
+- [Send Request to Attend an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Send-Request-to-Attend-an-Event-Scenario)  
+
+**Duration:** 1 hour   
+
+
+
