@@ -35,7 +35,7 @@
 
 ### Review the assigned parts.
 **Date:** 11.04.2021   
-**Task:** Reviewing our assigned parts according to the feedback from our team
+**Task:** Reviewing our assigned parts according to the feedback from our team    
 **Details:** I involved in reviewing the "Event Requirements" and "Badges" parts.   
 **Duration:** 30 minutes
 
@@ -45,20 +45,20 @@
 
 ### Create the scenario and mock-ups
 **Date:** 16.04.2021   
-**Task:** Creating the scenario and mock-ups for our assigned parts.
+**Task:** Creating the scenario and mock-ups for our assigned parts.    
 **Details:** After a discussion with my partner, Ekrem apart from our regular meeting, we found a way to share the job between both of us. My assigned part was "Checking the Event Page and Posting a Discussion Scenario", and I prepared it.   
 **Duration:** 5 Hours
 
 ### Meet TA to get feedback
 **Date:** 17.04.2021   
-**Task:** We had a meeting with our TA to get some feedbacks and change the things accordingly.
+**Task:** We had a meeting with our TA to get some feedbacks and change the things accordingly.    
 **Details:** I joined the meeting and explained my part. Also, we asked the questions that we wanted to ask.   
 **Duration:** 1.5 Hour
 
 ### Reviewing the job done according to the feedback
 **Date:** 18.04.2021   
-**Task:** Reviewing our parts according to the feedback from our TA
-**Details:** I reviewed the the job I have completed on 16th of April according to the feedback that I got at the call with the TA.
+**Task:** Reviewing our parts according to the feedback from our TA    
+**Details:** I reviewed the the job I have completed on 16th of April according to the feedback that I got at the call with the TA.   
 **Duration:** 30 minutes
 
 **Total Time Spent on Week 4:** 7 hours of personal effort and 40 minutes for the group meeting.
