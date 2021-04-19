@@ -38,9 +38,30 @@ Type of Work: Enhancement
 
 ## WEEK 3
 *   Task: Meeting  
-    Duration: 1 Hours  
+    Duration: 1 Hour  
     Type of Work: Meeting
 
 *   Task: Editing profile management section according to answers to the questions.  
     Duration: 30 Minutes  
     Type of Work: Documentation
+
+## WEEK 4
+*   Task: Group Meeting 
+    Duration: 40 Minutes    
+    Type of Work: Meeting  
+
+*   Task: Creating scenario for participant selection  
+    Duration: 2 Hours  
+    Type of Work: Documentation  
+
+*   Task: Creating mock up for mobile participant selection  
+    Duration: 4 Hours  
+    Type of Work: Documentation  
+
+*   Task: Customer Meeting  
+    Duration: 1.5 Hours  
+    Type of Work: Meeting  
+
+*   Task: Small changes on the mockup   
+    Duration: 2 Hours  
+    Type of Work: Documentation  
