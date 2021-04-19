@@ -69,5 +69,27 @@ Resources I Used:
 **Date:** 15.04.2021  
 **Task:** Meeting for Scenario   
 **Details:** With Deniz Arda Budak, we wrote two scenarios that were decided on during the group meeting.  
+- [Search an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-Event-Scenario)
+- [Send Request to Attend an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Send-Request-to-Attend-an-Event-Scenario)  
+
 **Duration:** 1 hour   
+**Type of Work:** Requirements  
+
+**Date:** 16.04.2021  
+**Task:** Meeting for Mock-ups  
+**Details:** With Deniz Arda Budak, we prepared the mock-ups on a Zoom meeting for the scenarios we wrote the day before. 
+- [Search an Event Website Mock-up](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-event--website-mock-up)
+- [Search an Event Mobile Mock-up](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-event-mobile-mock-up)
+- [Send Request to Attend an Event Website Mock-up](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mock-up) 
+
+**Duration:** 2 hours   
+**Type of Work:** Requirements  
+
+**Date:** 18.04.2021  
+**Task:** Meeting for Mock-ups  
+**Details:** With Deniz Arda Budak, we made some changes to our mock-ups based on the information we learned from the customer meeting on 17.04.2021. 
+Some changes are adding a map search feature, removing unnecessary parts from requirements, and adding more clear descriptions to requirements. We also prepared the mobile version of one of the scenarios.
+- [Send Request to Attend an Event Mobile Mock-up](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mobile-mock-up)  
+
+**Duration:** 2.5 hours   
 **Type of Work:** Requirements  
