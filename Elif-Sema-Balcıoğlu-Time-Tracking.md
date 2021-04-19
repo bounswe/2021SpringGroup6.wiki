@@ -74,6 +74,12 @@ Resources I Used:
 
 # Week 4
 **Date:** 13.04.2021  
+**Task:** Group Meeting     
+**Details:** We met as the group and decided on general scenario themes. Notes on this meeting can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-4). My task is to create scenarios and mock-ups with Deniz Arda Budak and get answers to the unanswered questions on [Questions About Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements) page.  
+**Duration:** 40 minutes  
+**Type of Work:** Requirements  
+
+**Date:** 13.04.2021  
 **Task:** Sending Customer Questions   
 **Details:** I sent an e-mail to the customer with the questions that were not answered on the [Questions About Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements) page.  
 **Duration:** 15 minutes  
@@ -82,7 +88,7 @@ Resources I Used:
 
 **Date:** 15.04.2021  
 **Task:** Meeting for Scenario   
-**Details:** With Deniz Arda Budak, we wrote two scenarios that were decided on during the group meeting.  
+**Details:** With Deniz Arda Budak, we wrote two scenarios related to finding and attending an already created event.  
 - [Search an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-Event-Scenario)
 - [Send Request to Attend an Event Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Send-Request-to-Attend-an-Event-Scenario)  
 
@@ -97,6 +103,12 @@ Resources I Used:
 - [Send Request to Attend an Event Website Mock-up](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mock-up) 
 
 **Duration:** 2 hours   
+**Type of Work:** Requirements
+  
+**Date:** 17.04.2021  
+**Task:** Meeting with TA  
+**Details:** We met with our TA as the customer and went through our requirements and mock-ups. He added some comments and I took note of them for my parts to correct after the meeting.  
+**Duration:** 1.5 hours   
 **Type of Work:** Requirements  
 
 **Date:** 18.04.2021  
