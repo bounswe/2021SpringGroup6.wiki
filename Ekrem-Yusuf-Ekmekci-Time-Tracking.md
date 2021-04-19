@@ -48,12 +48,12 @@
    Details: I met with my teammate Atakan and discussed about mockups. Then we share the tasks and started them.   
    Duration: 5 hours   
 
-* **Task 2**: Meet TA for mockups
+* **Task 2**: Meet TA for mockups   
   Type: Requirements   
   Details: We met with TA and showed our work, listen critique, and took notes about it.   
   Duration: 1,5 hours   
 
-* **Task 3**: Update mockup and requirements pages
+* **Task 3**: Update mockup and requirements pages   
   Type: Requirements   
   Details: I updated my mockup page according to what TA said about it. Also updated requirements so that we have a 'field page' feature.   
   Duration: 20 minutes   
