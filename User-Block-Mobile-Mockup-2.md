@@ -10,4 +10,6 @@
 
 ![bruce_s_m](https://user-images.githubusercontent.com/45875987/115243464-a0e59c00-a12b-11eb-9ed8-dbb9c3528b42.png)
 
-**Lastly, he logs out from the application.**  
+**Lastly, he logs out from the application.**
+
+![oliver_log_out](https://user-images.githubusercontent.com/45875987/115244320-7fd17b00-a12c-11eb-8232-c71698990e81.png)
