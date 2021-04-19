@@ -46,8 +46,8 @@ A: There will not be user-specific analytics. More general information will be g
 * **Which information will be shown to the event creator when applying for an event?** \
 A: Users will select the information they want to show to the creator for each event. Users can choose not to show specific information.  
 * **Shall the equipment recommendations be on the event pages or on the event forums?** \
-A: 
-* **Shall the users be able to search equipment recommendations from the search bar. If so, what should the result show?** \
-A:
+A: They will not be related to events. If a user shares them on discussion pages, then they appear there.
+* **Shall the users be able to search equipment recommendations from the search bar?** \
+A: Yes. 
 * **Will there be groups or organizations that users can follow in order to receive notifications for similar events?**  \
 A: If the user permits to be followed, other users may follow that user.
