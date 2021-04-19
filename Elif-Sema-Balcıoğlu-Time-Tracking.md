@@ -61,11 +61,25 @@ Resources I Used:
 
 **Date:** 05.04.2021   
 **Task:** Meeting for System Requirements   
-**Details:** With Deniz Arda Budak, we wrote system requirements formally which were decided on the group meeting.  
+**Details:** With Deniz Arda Budak, we wrote [system requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#12-system-requirements) formally which were decided on the group meeting.  
 **Duration:** 1 hour   
 **Type of Work:** Requirements  
-
 # Week 3
+
+**Date:** 11.04.2021  
+**Task:** Meeting for System Requirements   
+**Details:** With Deniz Arda Budak, we updated the [system requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#12-system-requirements) based on the information we learned from the customer on the PS hour on 06.04.2021.  
+**Duration:** 1 hour   
+**Type of Work:** Requirements 
+
+# Week 4
+**Date:** 13.04.2021  
+**Task:** Sending Customer Questions   
+**Details:** I sent an e-mail to the customer with the questions that were not answered on the [Questions About Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements) page.  
+**Duration:** 15 minutes  
+**Type of Work:** Requirements   
+
+
 **Date:** 15.04.2021  
 **Task:** Meeting for Scenario   
 **Details:** With Deniz Arda Budak, we wrote two scenarios that were decided on during the group meeting.  
