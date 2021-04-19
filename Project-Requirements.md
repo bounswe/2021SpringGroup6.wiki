@@ -117,6 +117,16 @@
    * 1.4.2.3 Users shall be able to acquire badges as event creators.
    * 1.4.2.4 The badges shall be given by the system, event participators and event creators.
 
+### 1.5 Fields
+* 1.5.1 Fields are displayed in map section as points in the field.
+* 1.5.2 Every field has a link in map and the link goes to field page.
+* 1.5.3 Field Page
+  * 1.5.3.1 Photos and comments about a field is stored and displayed in field page.
+  * 1.5.3.2 Every user can upload photos specifying the field via field page.
+  * 1.5.3.3 Every user can comment about the field via field page. 
+
+
+
 ## 2. Non-Functional Requirements 
 ### 2.1 Design
 * 2.1.1 There will be an Android application and a web platform. Both of them will have identical functionalities.
