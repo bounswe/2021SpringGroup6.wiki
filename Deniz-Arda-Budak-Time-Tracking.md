@@ -58,5 +58,24 @@
 
 **Duration:** 1 hour   
 
+**Date:** 16.04.2021  
+**Type of Work:** Requirements  
+**Task:** Meeting for Mock-ups  
+**Details:** We did a Zoom meeting with Elif Sema Balcıoğlu and prepared the mock-ups for which we had written the scenarios.
+- [Search an event mock-up for Mobile](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-event-mobile-mock-up)
+- [Search an event mock-up for Web](https://github.com/bounswe/2021SpringGroup6/wiki/Search-an-event--website-mock-up)
+- [Send request to attend an event mock-up for Web](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mock-up) 
+
+**Duration:** 2 hours   
+
+
+**Date:** 18.04.2021  
+**Type:** Requirements  
+**Task:** Meeting for Mock-ups  
+**Details:** We did a Zoom meeting with Elif Sema Balcıoğlu and made the necessary changes to the mock-ups we have prepared on the previous meeting in accordance with the discussion made in the customer meeting on 17.04.2021. The updates are clarifying and removing some of the requirements and adding the "map" feature to search. We did the "sending request to attend an event" mock-up for the Mobile as well.
+17.04.2021
+- [Send request to attend an event mock-up - Mobile](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mobile-mock-up)  
+
+**Duration:** 2.5 hours   
 
 
