@@ -37,24 +37,24 @@
   Duration: 1 hour
 
 ## Week 4
-* **Task 1**: Discuss about and edit the requirements page
-   Type: Requirements
-   Details: I discussed about the section assigned to us. Then edited some parts accordingly.
-   Duration: 30 minutes
+* **Task 1**: Discuss about and edit the requirements page   
+   Type: Requirements   
+   Details: I discussed about the section assigned to us. Then edited some parts accordingly.   
+   Duration: 30 minutes   
 
 ## Week 5
-* **Task 1**: Create mockup scenarios and pages accordingly
-   Type: Requirements
-   Details: I met with my teammate Atakan and discussed about mockups. Then we share the tasks and started them.
-   Duration: 5 hours
+* **Task 1**: Create mockup scenarios and pages accordingly   
+   Type: Requirements   
+   Details: I met with my teammate Atakan and discussed about mockups. Then we share the tasks and started them.   
+   Duration: 5 hours   
 
 * **Task 2**: Meet TA for mockups
-  Type: Requirements
-  Details: We met with TA and showed our work, listen critique, and took notes about it.
-  Duration: 1,5 hours
+  Type: Requirements   
+  Details: We met with TA and showed our work, listen critique, and took notes about it.   
+  Duration: 1,5 hours   
 
 * **Task 3**: Update mockup and requirements pages
-  Type: Requirements
-  Details: I updated my mockup page according to what TA said about it. Also updated requirements so that we have a 'field page' feature.
-  Duration: 20 minutes
+  Type: Requirements   
+  Details: I updated my mockup page according to what TA said about it. Also updated requirements so that we have a 'field page' feature.   
+  Duration: 20 minutes   
   
