@@ -46,6 +46,9 @@
 * **Task 1**: Create mockup scenarios and pages accordingly   
    Type: Requirements   
    Details: I met with my teammate Atakan and discussed about mockups. Then we share the tasks and started them.   
+   [Event Creation Scenario](https://github.com/bounswe/2021SpringGroup6/wiki/Event-Creation-Scenario)   
+   [Event Creation Mockup (Website)](https://github.com/bounswe/2021SpringGroup6/wiki/Event-Creation-Mockup-(Website))   
+   [Event Creation Mockup (Mobile)](https://github.com/bounswe/2021SpringGroup6/wiki/Event-Creation-Mockup-(Mobile))   
    Duration: 5 hours   
 
 * **Task 2**: Meet TA for mockups   
@@ -56,5 +59,6 @@
 * **Task 3**: Update mockup and requirements pages   
   Type: Requirements   
   Details: I updated my mockup page according to what TA said about it. Also updated requirements so that we have a 'field page' feature.   
+  [Field part in requirements page](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#15-fields)   
   Duration: 20 minutes   
   
