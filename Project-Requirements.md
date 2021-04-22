@@ -6,9 +6,9 @@
 **Event:** A sports activity created by a user for other users to participate. \
 **Field:** Any location that event can take place. \
 **GDPR:** General Data Protection Regulation in European Union and European Economic Area on data protection and privacy. The main goal of this is to provide people with control over their private data/information.\
-**Guest:** Any person without an account\
+**Guest:** Any person who has not logged in\
 **KVKK:** Kişisel Verilerin Korunması Kanunu is a law to protect and regulate private data/information introduced by the Republic of Turkey Government.\
-**User:** Any person with an account\
+**User:** Any person who has logged in\
 **User contact information:** The personal information about the user signed in.\
 **Visible:** Any information that is accessible by other users.   
 
@@ -25,7 +25,7 @@
    * 1.1.1.2 Guests shall be able to provide additional information such as name, surname, location, age and gender about themselves at the registration stage.
    * 1.1.1.3 Users shall be able to delete their accounts whenever they want.
 * 1.1.2 Login
-   * 1.1.2.1 Users shall be able to login using their username and password combination.
+   * 1.1.2.1 Guests shall be able to login using their username and password combination.
    * 1.1.2.2 Users shall be able to log out whenever they want.
 * 1.1.3 Profile Management
    * 1.1.3.1 Users shall update their username, password, location, age, gender, e-mail, skill level, and favorite sport.
