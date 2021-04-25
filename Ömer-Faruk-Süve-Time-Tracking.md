@@ -56,23 +56,23 @@
 # Week 3  
 
 * **Date:** 14.04.2021  
-**Task:** Creating Mockups  
-**Details:** I have created several mockups in draw.io for blocking operations.  
-**Duration:** 1 hour  
+**Task:** Beginning Creating Mockups  
+**Details:** With Berk Atil, we have begun created several mockups in draw.io for blocking operations.  
+**Duration:** 2 hour  
 **Type of Work:** Requirements
 
 # Week 4
 
 * **Date:** 18.04.2021  
 **Task:** Writing Scenarios  
-**Details:** I have written a scenario for blocking a user  
+**Details:** With Berk Atil, we have written 3 scenarios for blocking a user.  
 **Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 19.04.2021  
 **Task:** Making Mockups  
-**Details:** I made Mockups for the scenario of blocking a user in draw.io  
-**Duration:** 1 hour  
+**Details:** I made Mockups for Android part for the scenarios of blocking a user with using draw.io.  
+**Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 22.04.2021  
