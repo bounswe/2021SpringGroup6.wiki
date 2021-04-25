@@ -21,7 +21,7 @@ CAN ATAKAN UĞUR
 - The general schema for the class diagram has prepared
 
 ## Conclusion
-Serious amount of work has been done, yet more should be done together in another meeting.
+Serious amount of work has been done, yet more should be done together in another meeting for completing class diagram.
 
 
 
