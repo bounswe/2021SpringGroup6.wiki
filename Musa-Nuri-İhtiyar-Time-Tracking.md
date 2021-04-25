@@ -93,6 +93,23 @@ At the moment, there isn’t any problem about following the plans.
 **Type of work:** Requirements\
 **Details:** https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-for-an-Event-Scenario and https://github.com/bounswe/2021SpringGroup6/wiki/Person-Selection-Website-Mockup can be examined
 
+# Personal Effort Week 5
+
+
+## Meeting
+- **Task:** Attending the meeting\
+**Duration:** 6 hours in total due to 3 meetings\
+**Type of work:** Communication and requirements\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1 \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2 \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3
+## Sequence diagram
+- **Task:** Preparing sequence diagram for editing event information \
+**Duration:** 1 hour\
+**Type of work:** Requirements\
+**Details:**  It can be found in https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-diagram-for-editing-event-information
+
 
 
 
