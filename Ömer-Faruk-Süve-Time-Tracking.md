@@ -74,3 +74,15 @@
 **Details:** I made Mockups for the scenario of blocking a user in draw.io  
 **Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
+
+* **Date:** 22.04.2021  
+**Task:** Class Diagrams Meeting  
+**Details:**  We have made a meeting for making Class Diagrams in Lucidchart.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 24.04.2021  
+**Task:** Use Cases Meeting  
+**Details:**  We have made a meeting for making Use Cases in Lucidchart.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
