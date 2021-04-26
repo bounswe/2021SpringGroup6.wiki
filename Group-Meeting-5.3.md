@@ -27,9 +27,9 @@ CAN ATAKAN UĞUR
 | 1 | Preparing sequence diagram for blocking user |  BERK ATIL | 26.04.2021, 18.00 |
 | 2 | Preparing sequence diagram for new event |  EKREM YUSUF EKMEKCİ | 26.04.2021, 18.00 |
 | 3 | Preparing sequence diagram for unblocking user |  ÖMER FARUK SÜVE | 26.04.2021, 18.00 |
-| 4 | Preparing sequence diagram for an event's discussion page |  DENİZ ARDA BUDAK | 26.04.2021, 18.00 |
-| 5 | Preparing sequence diagram for  |  CAN ATAKAN UĞUR | 26.04.2021, 18.00 |
-| 6 | Preparing sequence diagram for  |  ELİF SEMA BALCIOĞLU | 26.04.2021, 18.00 |
+| 4 | Preparing sequence diagram for an sending request to attend an event |  DENİZ ARDA BUDAK | 26.04.2021, 18.00 |
+| 5 | Preparing sequence diagram for   |  CAN ATAKAN UĞUR | 26.04.2021, 18.00 |
+| 6 | Preparing sequence diagram for search |  ELİF SEMA BALCIOĞLU | 26.04.2021, 18.00 |
 | 7 | Preparing sequence diagram for selecting participants to an event |  İBRAHİM MELİH AKTAŞ | 26.04.2021, 18.00 |
 | 8 | Preparing sequence diagram for editing event information |  MUSA NURİ İHTİYAR  | 26.04.2021, 18.00 |
 
