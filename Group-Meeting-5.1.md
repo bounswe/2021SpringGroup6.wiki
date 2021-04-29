@@ -18,7 +18,7 @@ CAN ATAKAN UĞUR
 
 
 ## Results
-- The general schema for the class diagram has prepared
+- The general schema for the class diagram has been prepared
 
 ## Conclusion
 Serious amount of work has been done, yet more should be done together in another meeting for completing class diagram.
