@@ -152,15 +152,21 @@
 # Week 6
 
 **Date:** 27.04.2021     
-**Task:** Group Meeting
-**Details:** We made some modifications on use case and class diagram based on the feedback from our customer. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6)    
-**Duration:** 120 minutes    
+**Task:** Group Meeting    
+**Details:** We made some modifications on use case and class diagram based on the feedback from our customer. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6)     
+**Duration:** 120 minutes     
 **Type of Work:** Documentation   
 
-**Date:** 27.04.2021     
-**Task:** Classs diagram
-**Details:** I added some function into our class diagram.
+**Date:** 28.04.2021      
+**Task:** Class diagram   
+**Details:** I added some function into our class diagram.    
 **Duration:** 30 minutes    
 **Type of Work:** Documentation   
+
+**Date:** 29.04.2021     
+**Task:** Class diagram   
+**Details:** I added the relationships between classes   
+**Duration:** 60 minutes    
+**Type of Work:** Documentation  
 
 
