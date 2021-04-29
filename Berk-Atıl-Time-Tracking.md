@@ -79,19 +79,19 @@
 
 **Date:** 15.04.2021    
 **Task:** User Block Scenario   
-**Details:** I finished the acceptance criteria part of the user block scenario and adjusted our requirements.  
+**Details:** I finished the acceptance criteria part of the user block scenario and adjusted our requirements.  It can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario)    
 **Duration:** 20 minutes  
 **Type of Work:** Documentation  
 
 **Date:** 15.04.2021    
 **Task:** User Block Scenario 2  
-**Details:** I created another user block scenario from a perspective of the blocked user  
+**Details:** I created another user block scenario from a perspective of the blocked user. It can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Scenario-2)    
 **Duration:** 20 minutes  
 **Type of Work:** Documentation  
 
 **Date:** 15.04.2021     
 **Task:** Mockup for a user block scenario  
-**Details:** I started creating some mockups for user block scenario   
+**Details:** I started creating some mockups for user block scenario. It can be seen [here](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Website-Mockup-1)      
 **Duration:** 45 minutes   
 **Type of Work:** Documentation   
 
@@ -111,11 +111,29 @@
 
 **Date:** 18.04.2021     
 **Task:** User Block Scenario  
-**Details:** I completed the web mockup part of user block scenario 1,2 and 3.   
+**Details:** I completed the web mockup part of user block scenario 1,2 and 3. [The second one](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Website-Mockup-2) and [The third one](https://github.com/bounswe/2021SpringGroup6/wiki/User-Block-Website-Mockup-3).     
 **Duration:** 30 minutes   
 **Type of Work:** Documentation   
 
 # Week 5
+
+**Date:** 20.04.2021     
+**Task:** Group Meeting
+**Details:** We discussed about our class diagram. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1)    
+**Duration:** 120 minutes    
+**Type of Work:** Documentation    
+
+**Date:** 22.04.2021     
+**Task:** Group Meeting
+**Details:** We finished the class diagram and discussed about the use case diagram. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2)    
+**Duration:** 120 minutes    
+**Type of Work:** Documentation   
+
+**Date:** 24.04.2021     
+**Task:** Group Meeting
+**Details:** We finished the use case diagram and assigned the tasks related to sequence diagrams. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3)    
+**Duration:** 120 minutes    
+**Type of Work:** Documentation  
 
 
 **Date:** 25.04.2021     
@@ -129,3 +147,20 @@
 **Details:** We met with our customer and went over our UML class diagram, use case diagrams, and also some sequence diagrams. We got some feedbacks to improve our work and will implement these this week.     
 **Duration:** 60 minutes   
 **Type of Work:** Learning and Getting Feedback
+
+
+# Week 6
+
+**Date:** 27.04.2021     
+**Task:** Group Meeting
+**Details:** We made some modifications on use case and class diagram based on the feedback from our customer. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6)    
+**Duration:** 120 minutes    
+**Type of Work:** Documentation   
+
+**Date:** 27.04.2021     
+**Task:** Classs diagram
+**Details:** I added some function into our class diagram.
+**Duration:** 30 minutes    
+**Type of Work:** Documentation   
+
+
