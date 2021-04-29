@@ -14,7 +14,9 @@
 
 ### **4. Searching an Event**  
 ![search](https://user-images.githubusercontent.com/19885359/116531277-ac815180-a8e7-11eb-8823-841b3444b7eb.png)
-### **5.**  
+### **4. Adding Participants** 
+![image](https://user-images.githubusercontent.com/29127873/116555200-c5e4c680-a904-11eb-8db9-206943d9a4ad.png)
+
 ### **6.**  
 ### **7.**  
 ### **8.**  
