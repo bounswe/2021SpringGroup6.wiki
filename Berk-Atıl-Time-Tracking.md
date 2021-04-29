@@ -103,8 +103,8 @@
 **Type of Work:** Documentation   
 
 **Date:** 17.04.2021     
-**Task:** Customer Meeting
-**Details:** We met with our customer and went over our requirements, scenarios, and mockups. Also, we got some feedback to improve our work.  
+**Task:** Customer Meeting   
+**Details:** We met with our customer and went over our requirements, scenarios, and mockups. Also, we got some feedback to improve our work.    
 **Duration:** 120 minutes   
 **Type of Work:** Learning and Getting Feedback
 
@@ -123,3 +123,9 @@
 **Details:** I created a sequence diagram for blocking a user based on our class diagram and use case diagram. The issue can be found [here](https://github.com/bounswe/2021SpringGroup6/issues/38)     
 **Duration:** 30 minutes    
 **Type of Work:** Documentation    
+
+**Date:** 26.04.2021     
+**Task:** Customer Meeting   
+**Details:** We met with our customer and went over our UML class diagram, use case diagrams, and also some sequence diagrams. We got some feedbacks to improve our work and will implement these this week.     
+**Duration:** 60 minutes   
+**Type of Work:** Learning and Getting Feedback
