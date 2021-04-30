@@ -69,6 +69,7 @@
    Type: Requirements   
    Details: We met via zoom, could not finish the task. Agreed on another meeting.   
    * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1)   
+
    Duration: 2 hours  
 
 * **Task 2**: Study on class diagram so that you can contribute effectively.   
@@ -80,12 +81,14 @@
    Type: Requirements   
    Details: We met via zoom. We shared next step's tasks and agreed on next meeting.   
    * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2)   
+
    Duration: 2 hours   
 
 * **Task 4**: Meet with teammates to create Use Case Diagram   
    Type: Requirements   
    Details: We met via zoom. Barely finished the use case and assigned related tasks to each other.   
    * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3)   
+
    Duration: 2 hours   
 
 ## Week 6
@@ -99,6 +102,7 @@
    Type: Requirements   
    Details: We met via zoom. Made changes over diagrams. We assigned last tasks to each other. This was the last meeting for diagrams.   
    * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6)   
+
    Duration: 2 hours   
 
 * **Task 3**: Study on diagrams so that make effective last touches   
@@ -111,5 +115,6 @@
    Details: I did the tasks via lucidchart platform. Uploaded them to github.  
    * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup6/wiki/Use-case-diagrams)   
    * [Sequence Diagram for Creating an Event](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#9-creating-an-event)   
+
    Duration: 2,5 hours
    
