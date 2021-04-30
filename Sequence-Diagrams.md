@@ -25,6 +25,5 @@
 ### **8.**  Sending request to attend an event
 ![send_request](https://user-images.githubusercontent.com/56564683/116751256-6d98ec00-aa0c-11eb-8125-b7c9a86f0e6f.PNG)
 
-
-
-
+### **9. Creating an Event**  
+![Sequence diagram for event creation](images/diagrams/Sequence-diagram-for-event-creation.png)
