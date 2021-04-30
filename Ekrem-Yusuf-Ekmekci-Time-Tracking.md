@@ -36,13 +36,13 @@
   Details: I looked at app stores and did a search on google.   
   Duration: 1 hour
 
-## Week 4
+## Week 3
 * **Task 1**: Discuss about and edit the requirements page   
    Type: Requirements   
    Details: I discussed about the section assigned to us. Then edited some parts accordingly.   
    Duration: 30 minutes   
 
-## Week 5
+## Week 4
 * **Task 1**: Create mockup scenarios and pages accordingly   
    Type: Requirements   
    Details: I met with my teammate Atakan and discussed about mockups. Then we share the tasks and started them.   
@@ -63,4 +63,47 @@
   * [Field part in requirements page](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#15-fields)  
  
   Duration: 20 minutes   
-  
+
+## Week 5
+* **Task 1**: Meet with teammates to discuss about Class Diagram   
+   Type: Requirements   
+   Details: We met via zoom, could not finish the task. Agreed on another meeting.   
+   Duration: 2 hours  
+
+* **Task 2**: Study on class diagram so that you can contribute effectively.   
+   Type: Requirements   
+   Details: I read course slides and made some search. After that, I understand the issue more clearly.   
+   Duration: 1 hour   
+
+* **Task 3**: Meet with teammates to finalize Class Diagram   
+   Type: Requirements   
+   Details: We met via zoom. We shared next step's tasks and agreed on next meeting.   
+   Duration: 2 hours   
+
+* **Task 4**: Meet with teammates to create Use Case Diagram   
+   Type: Requirements   
+   Details: We met via zoom. Barely finished the use case and assigned related tasks to each other.   
+   Duration: 2 hours   
+
+## Week 6
+
+* **Task 1**: Meet with T.A. to agree on Diagrams   
+   Type: Requirements   
+   Details: We met via google meets. Discussed about use cases primarily. We get feedback and planned changes accordingly.   
+   Duration: 1 hour   
+
+* **Task 2**: Meet with teammates to make last changes over diagrams   
+   Type: Requirements   
+   Details: We met via zoom. Made changes over diagrams. We assigned last tasks to each other. This was the last meeting for diagrams.   
+   Duration: 2 hours   
+
+* **Task 3**: Study on diagrams so that make effective last touches   
+   Type: Requirements   
+   Details: I watched lucidchart's tutorials, read extra material also.   
+   Duration: 1,5 hours
+
+* **Task 4**: Finalize Use Case Diagram and Create Sequence Diagram for Creating an Event   
+   Type: Requirements   
+   Details: I did the tasks via lucidchart platform. Uploaded them to github.   
+   Duration: 2,5 hours
+   
