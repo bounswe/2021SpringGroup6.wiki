@@ -62,3 +62,36 @@
 **Duration:** 30 minutes
 
 **Total Time Spent on Week 4:** 7 hours of personal effort and 40 minutes for the group meeting.
+
+# 5th Week
+
+**Date:** 20.04.2021     
+**Task:** Group Meeting    
+**Details:** Discussions about the class diagram are made. The meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1).    
+**Duration:** 2 hours       
+
+**Date:** 22.04.2021     
+**Task:** Group Meeting    
+**Details:** Discussions about the use case diagram are made. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2).    
+**Duration:** 2 hours       
+
+**Date:** 24.04.2021     
+**Task:** Group Meeting    
+**Details:** Use case diagrams are completed and the tasks for the sequence diagrams are assigned to everyone. The meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3).    
+**Duration:** 2 hours   
+
+**Date:** 26.04.2021     
+**Task:** Call with TA   
+**Details:** We had a meeting with our TA and reviewed our class, use case, and some sequence diagrams.    
+**Duration:** 1 hour   
+
+
+**Total Time Spent on Week 5:** 7 hours for the meetings.
+
+
+# 6th Week
+
+**Date:** 30.04.2021     
+**Task:** Create 2 sequence diagrams that are assigned to me   
+**Details:** I was assigned for creating sequence diagrams for "Creating a New Discussion Post" and "Posting Comments in the Discussion Page". The issue for this task can be found [here](https://github.com/bounswe/2021SpringGroup6/issues/36).    
+**Duration:** 1.5 hour   
