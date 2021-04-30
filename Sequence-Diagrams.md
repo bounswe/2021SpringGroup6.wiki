@@ -22,4 +22,5 @@
 ![newpost](https://user-images.githubusercontent.com/56476673/116725194-4d583580-a9ea-11eb-90ab-1c8dafa10754.png) 
 ### **7.**  Posting Comments in the Discussion Page
 ![comment](https://user-images.githubusercontent.com/56476673/116725168-45989100-a9ea-11eb-9534-a440134a063f.png)
-### **8.**  
+### **8.**  Sending request to attend an event
+![seq_for_request](https://user-images.githubusercontent.com/56564683/116749137-2826ef80-aa09-11eb-9728-f101ef76950c.PNG)
