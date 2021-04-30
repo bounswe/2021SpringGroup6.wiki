@@ -17,6 +17,8 @@
 ### **5. Adding Participants** 
 ![image](https://user-images.githubusercontent.com/29127873/116555200-c5e4c680-a904-11eb-8db9-206943d9a4ad.png)
 
-### **6.**  
-### **7.**  
+### **6.**  Creating a New Discussion Post  
+![newpost](https://user-images.githubusercontent.com/56476673/116725194-4d583580-a9ea-11eb-90ab-1c8dafa10754.png) 
+### **7.**  Posting Comments in the Discussion Page
+![comment](https://user-images.githubusercontent.com/56476673/116725168-45989100-a9ea-11eb-9534-a440134a063f.png)
 ### **8.**  
