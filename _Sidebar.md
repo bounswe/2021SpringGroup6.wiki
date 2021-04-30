@@ -46,6 +46,8 @@
     * [Website Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Checking-the-Event-Page-and-Posting-a-Discussion-Mock-Up-(Website))
     * [Mobile Mockup](https://github.com/bounswe/2021SpringGroup6/wiki/Checking-the-Event-Page-and-Posting-a-Discussion-Mock-Up-(Mobile))
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams)
+* [Use case diagrams](https://github.com/bounswe/2021SpringGroup6/wiki/Use-case-diagrams)
+* [Class diagrams](https://github.com/bounswe/2021SpringGroup6/wiki/Class-diagrams)
 ## Meeting Notes
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 * [Group Meeting 2 - 02.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2)
