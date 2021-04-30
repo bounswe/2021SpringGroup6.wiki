@@ -10,7 +10,7 @@
 
 ### **3. Unblocking a User**  
 
-![seq_for_unblock](https://user-images.githubusercontent.com/45875987/116467528-75278c00-a878-11eb-8b20-389684b3ecb4.png)
+![seq_for_unblock](https://user-images.githubusercontent.com/45875987/116738783-92389800-a9fb-11eb-8bd4-670c145d5604.png)
 
 ### **4. Searching an Event**  
 ![search](https://user-images.githubusercontent.com/19885359/116731430-58af5f00-a9f2-11eb-8165-825a343015ed.png)
