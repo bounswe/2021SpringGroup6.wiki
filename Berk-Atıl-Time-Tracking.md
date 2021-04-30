@@ -118,7 +118,7 @@
 # Week 5
 
 **Date:** 20.04.2021     
-**Task:** Group Meeting
+**Task:** Group Meeting    
 **Details:** We discussed about our class diagram. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1)    
 **Duration:** 120 minutes    
 **Type of Work:** Documentation    
