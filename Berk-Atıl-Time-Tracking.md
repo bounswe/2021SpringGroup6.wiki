@@ -159,7 +159,7 @@
 
 **Date:** 28.04.2021      
 **Task:** Class diagram   
-**Details:** I added some function into our class diagram.    
+**Details:** I added some functions into our class diagram.    
 **Duration:** 30 minutes    
 **Type of Work:** Documentation   
 
