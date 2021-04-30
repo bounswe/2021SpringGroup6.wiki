@@ -124,13 +124,13 @@
 **Type of Work:** Documentation    
 
 **Date:** 22.04.2021     
-**Task:** Group Meeting
+**Task:** Group Meeting    
 **Details:** We finished the class diagram and discussed about the use case diagram. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2)    
 **Duration:** 120 minutes    
 **Type of Work:** Documentation   
 
 **Date:** 24.04.2021     
-**Task:** Group Meeting
+**Task:** Group Meeting     
 **Details:** We finished the use case diagram and assigned the tasks related to sequence diagrams. Meeting note can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3)    
 **Duration:** 120 minutes    
 **Type of Work:** Documentation  
