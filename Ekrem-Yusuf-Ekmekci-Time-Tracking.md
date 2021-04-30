@@ -68,6 +68,7 @@
 * **Task 1**: Meet with teammates to discuss about Class Diagram   
    Type: Requirements   
    Details: We met via zoom, could not finish the task. Agreed on another meeting.   
+   * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1)   
    Duration: 2 hours  
 
 * **Task 2**: Study on class diagram so that you can contribute effectively.   
@@ -78,23 +79,26 @@
 * **Task 3**: Meet with teammates to finalize Class Diagram   
    Type: Requirements   
    Details: We met via zoom. We shared next step's tasks and agreed on next meeting.   
+   * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2)   
    Duration: 2 hours   
 
 * **Task 4**: Meet with teammates to create Use Case Diagram   
    Type: Requirements   
    Details: We met via zoom. Barely finished the use case and assigned related tasks to each other.   
+   * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3)   
    Duration: 2 hours   
 
 ## Week 6
 
 * **Task 1**: Meet with T.A. to agree on Diagrams   
    Type: Requirements   
-   Details: We met via google meets. Discussed about use cases primarily. We get feedback and planned changes accordingly.   
+   Details: We met via google meets. Discussed about use cases primarily. We get feedback and planned changes accordingly.  
    Duration: 1 hour   
 
 * **Task 2**: Meet with teammates to make last changes over diagrams   
    Type: Requirements   
    Details: We met via zoom. Made changes over diagrams. We assigned last tasks to each other. This was the last meeting for diagrams.   
+   * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6)   
    Duration: 2 hours   
 
 * **Task 3**: Study on diagrams so that make effective last touches   
@@ -104,6 +108,8 @@
 
 * **Task 4**: Finalize Use Case Diagram and Create Sequence Diagram for Creating an Event   
    Type: Requirements   
-   Details: I did the tasks via lucidchart platform. Uploaded them to github.   
+   Details: I did the tasks via lucidchart platform. Uploaded them to github.  
+   * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup6/wiki/Use-case-diagrams)   
+   * [Sequence Diagram for Creating an Event](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#9-creating-an-event)   
    Duration: 2,5 hours
    
