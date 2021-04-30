@@ -119,3 +119,43 @@ Some changes are adding a map search feature, removing unnecessary parts from re
 
 **Duration:** 2.5 hours   
 **Type of Work:** Requirements  
+
+# Week 5
+
+**Date:** 20.04.2021   
+**Task:** [Group Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1)    
+**Details:** Use Case and Class Diagrams are designed and created on group meetings. Since they are related to the general structure of the project, we decided that discussing and creating them together was a better idea. At this meeting general structure of the class diagram was created.  
+**Duration:** 2 hours    
+**Type of Work:** UML Design  
+
+**Date:** 22.04.2021   
+**Task:** Research on UML Documents   
+**Details:** I researched for the general idea of the documents and tried to learn how to create them.   
+**Duration:** 0.5 hours    
+**Type of Work:** Research  
+
+**Date:** 22.04.2021    
+**Task:** [Group Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2)    
+**Details:** On this meeting we finished the final version of the class diagram before the customer meeting and started creating the use case diagram.    
+**Duration:** 2 hours     
+**Type of Work:** UML Design  
+
+**Date:** 24.04.2021   
+**Task:** [Group Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3)    
+**Details:** On this meeting we finished the final version of the use case diagram before the customer meeting and distributed the sequence diagrams.   
+**Duration:** 2 hours     
+**Type of Work:** UML Design  
+
+# Week 6
+
+**Date:** 28.04.2021    
+**Task:** Create Search Sequence Diagram   
+**Details:** I created the sequence diagram based on the class diagram and use case diagram.   
+**Duration:** 1 hour   
+**Type of Work:** UML Design  
+
+**Date:** 29.04.2021  
+**Task:** Create Search Sequence Diagram   
+**Details:** I updated the sequence diagram with database symbol and uploaded to [wiki page](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#4-searching-an-event).  
+**Duration:** 45 minutes  
+**Type of Work:** UML Design  
