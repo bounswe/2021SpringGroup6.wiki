@@ -13,7 +13,8 @@
 ![seq_for_unblock](https://user-images.githubusercontent.com/45875987/116738783-92389800-a9fb-11eb-8bd4-670c145d5604.png)
 
 ### **4. Searching an Event**  
-![search](https://user-images.githubusercontent.com/19885359/116731430-58af5f00-a9f2-11eb-8165-825a343015ed.png)
+![search](https://user-images.githubusercontent.com/19885359/116784058-ba2b0880-aa9a-11eb-9aef-77e96767d53e.png)
+
 
 ### **5. Adding Participants** 
 ![image](https://user-images.githubusercontent.com/29127873/116555200-c5e4c680-a904-11eb-8db9-206943d9a4ad.png)
