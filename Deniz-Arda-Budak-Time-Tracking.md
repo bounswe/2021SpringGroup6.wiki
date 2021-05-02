@@ -79,3 +79,41 @@
 **Duration:** 2.5 hours   
 
 
+# 5th Week
+
+**Date:** 20.04.2021   
+**Type:** UML Design  
+**Task:** [Group Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.1)    
+**Details:** We designed the outline of the Class Diagram together as group.  
+**Duration:** 2 hours    
+
+**Date:** 21.04.2021    
+**Type:** Research   
+**Task:** Research for UML diagrams   
+**Details:** I did a brief research about UML documents, how to design and prepare them and their usefulness.  
+**Duration:** 1 hour 
+ 
+
+**Date:** 22.04.2021   
+**Type:** UML Design   
+**Task:** [Group Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.2)    
+**Details:** We finished the design of the Class Diagram before the customer meeting. We started preparing the Use Case diagram as group.  
+**Duration:** 2 hours     
+
+**Date:** 24.04.2021  
+**Type:** UML Design  
+**Task:** [Group Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3)    
+**Details:** We finished the Use Case diagram and allocated the Sequence Diagram tasks to the members of the group.  
+**Duration:** 2 hours    
+
+# 6th Week
+
+**Date:** 30.04.2021    
+**Type:** UML Design    
+**Task:** Design Sequence Diagram for "Sending a request to attend an event"   
+**Details:** I created the sequence diagram for "sending a request to attend an event" in accordance with the the Use Case and Class Diagrams we have prepared previously as a group. I uploaded it on the [wiki page for sequence diagrams](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#8--sending-request-to-attend-an-event)   
+**Duration:** 1.5 hours
+
+
+
+ 
