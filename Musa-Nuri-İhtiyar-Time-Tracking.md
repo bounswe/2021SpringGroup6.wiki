@@ -110,7 +110,25 @@ https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3
 **Type of work:** Requirements\
 **Details:**  It can be found in https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-diagram-for-editing-event-information
 
+# Personal Effort Week 6
 
+
+## Meeting
+- **Task:** Attending the meeting\
+**Duration:** 2 hours\
+**Type of work:** Communication and requirements\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6 
+## Executive summary
+- **Task:** Prepare executive summary for the milestone 1 document\
+**Duration:** 1 hour\
+**Type of work:** Requirements\
+**Details:**  It hasn't been put into the github repo, but it'll be in the milestone 1 document.
+## Personal work done document
+- **Task:** Prepare summary of the work done by me until milestone 1\
+**Duration:** 1 hour\
+**Type of work:** Requirements\
+**Details:**  It hasn't been put into the github repo, yet it'll be in the milestone 1 document.
 
 
 # Template
