@@ -170,3 +170,10 @@
 **Type of Work:** Documentation  
 
 
+# Week 7
+
+**Date:** 06.05.2021     
+**Task:** Tools Evaluation   
+**Details:** I created a document to express the tools that we use and their evaluation   
+**Duration:** 30 minutes    
+**Type of Work:** Documentation 
