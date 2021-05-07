@@ -1,5 +1,5 @@
 ## General Information
-**Date:** 04.04.2021\
+**Date:** 04.05.2021\
 **Time:** 18.00-19.20\
 **Note:** It was done by using Zoom
 
