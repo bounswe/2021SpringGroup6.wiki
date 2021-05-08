@@ -123,11 +123,11 @@
 * 1.5.2 Equipment Page
    * 1.5.2.1 General Information
       * 1.5.2.1.1 Users can access information and comments/discussions about the specific equipment and place via the equipment page.
-   * 1.3.2.2 "About" Tab
-      * 1.3.2.2.1 There will be some basic information about the equipment on this page like "Location", "Related Sports" and "Description".
-   * 1.3.2.3 "Discussion" Tab
-      * 1.3.2.3.1 The equipment page will also include a "Discussion Page" for people to post their questions, talk about where to find the equipment.
-      * 1.3.2.3.2 Participants shall be able to share photos and videos about the equipment.
+   * 1.5.2.2 "About" Tab
+      * 1.5.2.2.1 There will be some basic information about the equipment on this page like "Location", "Related Sports" and "Description".
+   * 1.5.2.3 "Discussion" Tab
+      * 1.5.2.3.1 The equipment page will also include a "Discussion Page" for people to post their questions, talk about where to find the equipment.
+      * 1.5.2.3.2 Participants shall be able to share photos and videos about the equipment.
 
 
 
