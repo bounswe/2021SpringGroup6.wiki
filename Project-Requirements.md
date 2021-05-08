@@ -76,7 +76,7 @@
    * 1.3.2.1 General Information
       * 1.3.2.1.1 Users can send registration request via event page.
       * 1.3.2.1.2 Users can declare themselves as spectator via event page.
-      * 1.3.2.1.3 Users can access information and comments/discussions about the spesific event and place via the event page.
+      * 1.3.2.1.3 Users can access information and comments/discussions about the specific event and place via the event page.
 
    * 1.3.2.2 "About" Tab
       * 1.3.2.2.1 There will be some basic information about the event on this page like "Time", "Location", "Min and max number of participants" and "Description".
@@ -116,13 +116,18 @@
    * 1.4.2.3 Users shall be able to acquire badges as event creators.
    * 1.4.2.4 The badges shall be given by the system, event participators and event creators.
 
-### 1.5 Fields
-* 1.5.1 Fields are displayed in map section as points in the field.
-* 1.5.2 Every field has a link in map and the link goes to field page.
-* 1.5.3 Field Page
-  * 1.5.3.1 Photos and comments about a field is stored and displayed in field page.
-  * 1.5.3.2 Every user can upload photos specifying the field via field page.
-  * 1.5.3.3 Every user can comment about the field via field page. 
+### 1.5 Equipment
+* 1.5.1 Creation and Deletion
+   * 1.5.1.1 Any user shall be able to provide any equipment. 
+   * 1.5.1.2 The provider for equipment shall be able to delete the equipment from the system.  
+* 1.5.2 Equipment Page
+   * 1.5.2.1 General Information
+      * 1.5.2.1.1 Users can access information and comments/discussions about the specific equipment and place via the equipment page.
+   * 1.3.2.2 "About" Tab
+      * 1.3.2.2.1 There will be some basic information about the equipment on this page like "Location", "Related Sports" and "Description".
+   * 1.3.2.3 "Discussion" Tab
+      * 1.3.2.3.1 The equipment page will also include a "Discussion Page" for people to post their questions, talk about where to find the equipment.
+      * 1.3.2.3.2 Participants shall be able to share photos and videos about the equipment.
 
 
 
