@@ -13,7 +13,7 @@
 
 ![seq_for_unblock](https://user-images.githubusercontent.com/45875987/116738783-92389800-a9fb-11eb-8bd4-670c145d5604.png)
 
-### **4. Searching, Filtering and Sorting Events**  
+### **4. Searching and Filtering Events**  
 User searches events and after seeing the results, decides to filter and sort these items.  
 ![search](https://user-images.githubusercontent.com/19885359/117570715-24affa00-b0d4-11eb-8eac-7d059167509d.png)
 
