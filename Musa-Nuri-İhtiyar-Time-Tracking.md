@@ -112,7 +112,6 @@ https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-5.3
 
 # Personal Effort Week 6
 
-
 ## Meeting
 - **Task:** Attending the meeting\
 **Duration:** 2 hours\
@@ -129,6 +128,25 @@ https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-6
 **Duration:** 1 hour\
 **Type of work:** Requirements\
 **Details:**  It hasn't been put into the github repo, yet it'll be in the milestone 1 document.
+
+# Personal Effort Week 7
+
+## Meetings
+- **Task:** Attending the meetings\
+**Duration:** 3 hours in total\
+**Type of work:** Communication and requirements\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.1 and 
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.2
+## List and status of deliverables
+- **Task:** Prepare list and status of deliverables for the milestone 1 document\
+**Duration:** 1 hour\
+**Type of work:** Documentation\
+**Details:**  It hasn't been put into the github repo, but it's in the milestone 1 document.
+
+
+
+
 
 
 # Template
