@@ -114,6 +114,13 @@
 **Details:** I created the sequence diagram for "sending a request to attend an event" in accordance with the the Use Case and Class Diagrams we have prepared previously as a group. I uploaded it on the [wiki page for sequence diagrams](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#8--sending-request-to-attend-an-event)   
 **Duration:** 1.5 hours
 
+# 7th Week
+
+**Date:** 07.05.2021    
+**Type:** Preparing the project plan for the next semester(CMPE 451)   
+**Task:** Planning  
+**Details:** With İbrahim Melih Aktaş, we arranged a Zoom meeting and prepared the project plan of the next semester on Project Libre together.  
+**Duration:** 4 hours  
 
 
  
