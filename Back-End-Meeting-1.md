@@ -1,6 +1,6 @@
 ## General Information
 **Date:** 22.05.2021\
-**Time:** 17.00-hh.mm\
+**Time:** 17.00-17.40\
 **Note:** It was done by using Zoom.
 
 ## People who attended the meeting:
