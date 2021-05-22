@@ -21,8 +21,8 @@ CAN ATAKAN UĞUR
 
 | No  | Task   | To   | Deadline  |
 |----|-------|-----|----|
-| 1 | Front-end part | BERK ATIL, ELİF SEMA BALCIOĞLU, ÖMER FARUK SÜVE and DENİZ ARDA BUDAK  | 05.06.2021, 23.59 |
-| 2 | Back-end part |  İBRAHİM MELİH AKTAŞ, CAN ATAKAN UĞUR, MUSA NURİ İHTİYAR and EKREM YUSUF EKMEKCİ | 08.06.2021, 23.59 | 
+| 1 | Back-end part | BERK ATIL, ELİF SEMA BALCIOĞLU, ÖMER FARUK SÜVE and DENİZ ARDA BUDAK  | 05.06.2021, 23.59 |
+| 2 | Front-end part |  İBRAHİM MELİH AKTAŞ, CAN ATAKAN UĞUR, MUSA NURİ İHTİYAR and EKREM YUSUF EKMEKCİ | 08.06.2021, 23.59 | 
 | 3 | Determining subdeadlines for both front-end and back-end | Every team | 23.05.2021, 23.59 |
 
 ## Conclusion
