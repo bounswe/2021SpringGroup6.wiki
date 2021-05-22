@@ -159,3 +159,42 @@ Some changes are adding a map search feature, removing unnecessary parts from re
 **Details:** I updated the sequence diagram with database symbol and uploaded to [wiki page](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#4-searching-an-event).  
 **Duration:** 45 minutes  
 **Type of Work:** UML Design  
+
+**Date:** 30.04.2021    
+**Task:** Start Working On RAM    
+**Details:** I created the RAM template and created the [issue](https://github.com/bounswe/2021SpringGroup6/issues/45#issue-872931930).    
+**Duration:** 45 minutes    
+**Type of Work:** Milestone Document Preparation      
+
+**Date:** 1.05.2021    
+**Task:** Update RAM   
+**Details:** I went through old issues and found out the tasks everyone handled and added them to the RAM.     
+**Duration:** 1.30 hours   
+**Type of Work:** Milestone Document Preparation     
+
+# Week 7
+
+**Date:** 4.05.2021    
+**Task:** Update RAM   
+**Details:** Added future plans tasks to the RAM diagram. Assigned reviewers and approvers for each task.     
+**Duration:** 2 hours   
+**Type of Work:** Milestone Document Preparation    
+
+**Date:** 7.05.2021    
+**Task:** Combine Milestone Document    
+**Details:** Added the deliverables from Wiki pages and pdfs to the final documentation. [Related issue](https://github.com/bounswe/2021SpringGroup6/issues/51)      
+**Duration:** 1.5 hours   
+**Type of Work:** Milestone Document Preparation    
+
+
+**Date:** 8.05.2021    
+**Task:** Update RAM   
+**Details:** Finalized the RAM.        
+**Duration:** 1 hour   
+**Type of Work:** Milestone Document Preparation    
+
+**Date:** 9.05.2021    
+**Task:** Update RAM   
+**Details:** Added remaining documents such as project plan, created table of contents and arranged the layout of the document. Then the pdf version is sent to the communicator for submission.       
+**Duration:** 2.5 hours    
+**Type of Work:** Milestone Document Preparation    
