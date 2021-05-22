@@ -13,11 +13,11 @@
 - Plan for the practice app.
 - The APIs that will be used. [Weather API](https://openweathermap.org/api)
 - The endpoints needed.
-- Schema for the database.
+- Tables needed for the database.
 
 ## Results
 - Flask will be used.
-- Database schemas are decided.
+- Database tables are decided.
 - Endpoints are decided.
 - Docker and AWS will be discussed later.
 - There will be back-end meetings after the group meeting.
