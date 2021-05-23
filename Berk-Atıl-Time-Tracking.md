@@ -177,3 +177,12 @@
 **Details:** I created a document to express the tools that we use and their evaluation   
 **Duration:** 30 minutes    
 **Type of Work:** Documentation 
+
+
+# Week 9
+
+**Date:** 23.05.2021     
+**Task:** Flask Learning  
+**Details:** I started learning Flask framework from [here](https://www.tutorialspoint.com/flask/index.htm) and wrote some code in order to practice and understand it better.   
+**Duration:** 1.5 hours    
+**Type of Work:** Learning 
