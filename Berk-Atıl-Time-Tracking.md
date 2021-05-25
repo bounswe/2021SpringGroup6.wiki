@@ -186,3 +186,9 @@
 **Details:** I started learning Flask framework from [here](https://www.tutorialspoint.com/flask/index.htm) and wrote some code in order to practice and understand it better.   
 **Duration:** 1.5 hours    
 **Type of Work:** Learning 
+
+**Date:** 24.05.2021     
+**Task:** Flask Learning  
+**Details:** I continued learning Flask framework from [here](https://www.tutorialspoint.com/flask/index.htm).
+**Duration:** 1.5 hours    
+**Type of Work:** Learning 
