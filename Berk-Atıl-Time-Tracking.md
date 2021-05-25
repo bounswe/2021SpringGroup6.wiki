@@ -189,6 +189,6 @@
 
 **Date:** 24.05.2021     
 **Task:** Flask Learning  
-**Details:** I continued learning Flask framework from [here](https://www.tutorialspoint.com/flask/index.htm).
+**Details:** I continued learning Flask framework from [here](https://www.tutorialspoint.com/flask/index.htm).   
 **Duration:** 1.5 hours    
 **Type of Work:** Learning 
