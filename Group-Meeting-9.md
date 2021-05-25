@@ -15,7 +15,7 @@ MUSA NURİ İHTİYAR
 - Some unclear points about the assignment like which frameworks to use and which endpoints to implement has been discussed.
 
 ## Results
-- We shared the point that each person will implement an API which internally uses a third part API. This work includes both back-end and front-end effort of the corresponding API. Also related unit testing and documentation will be done.
+- We shared the point that each person will implement an API which internally uses a third party API. This work includes both back-end and front-end effort of the corresponding API. Also related unit testing and documentation will be done.
 - Flask has been selected as the framework to be used for back-end.
 - HTML will be used without any specific framework for front-end part.
 - Database to be used has been chosen as Mongo
