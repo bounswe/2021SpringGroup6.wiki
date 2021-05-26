@@ -86,3 +86,55 @@
 **Details:**  We have made a meeting for making Use Cases in Lucidchart.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
+
+# Week 5
+
+* **Date:** 18.04.2021  
+**Task:** Writing Scenarios  
+**Details:** With Berk Atil, we have written 3 scenarios for blocking a user.  
+**Duration:** 1 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 19.04.2021  
+**Task:** Making Mockups  
+**Details:** I made Mockups for Android part for the scenarios of blocking a user with using draw.io.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 22.04.2021  
+**Task:** Class Diagrams Meeting  
+**Details:**  We have made a meeting for making Class Diagrams in Lucidchart.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 24.04.2021  
+**Task:** Use Cases Meeting  
+**Details:**  We have made a meeting for making Use Cases in Lucidchart.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+# Week 6
+
+* **Date:** 18.04.2021  
+**Task:** Writing Scenarios  
+**Details:** With Berk Atil, we have written 3 scenarios for blocking a user.  
+**Duration:** 1 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 19.04.2021  
+**Task:** Making Mockups  
+**Details:** I made Mockups for Android part for the scenarios of blocking a user with using draw.io.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 22.04.2021  
+**Task:** Class Diagrams Meeting  
+**Details:**  We have made a meeting for making Class Diagrams in Lucidchart.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 24.04.2021  
+**Task:** Use Cases Meeting  
+**Details:**  We have made a meeting for making Use Cases in Lucidchart.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
