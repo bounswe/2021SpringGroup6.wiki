@@ -77,64 +77,58 @@
 
 * **Date:** 22.04.2021  
 **Task:** Class Diagrams Meeting  
-**Details:**  We have made a meeting for making Class Diagrams in Lucidchart.  
-**Duration:** 2 hour  
+**Details:**  We have made a meeting for making Class Diagrams in Lucidchart and made progress.   
+**Duration:** 3 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 24.04.2021  
 **Task:** Use Cases Meeting  
-**Details:**  We have made a meeting for making Use Cases in Lucidchart.  
-**Duration:** 2 hour  
+**Details:**  We have made a meeting for making Use Cases in Lucidchart and made progress.  
+**Duration:** 3 hour  
 **Type of Work:** Requirements and Documentation  
 
 # Week 5
 
-* **Date:** 18.04.2021  
-**Task:** Writing Scenarios  
-**Details:** With Berk Atil, we have written 3 scenarios for blocking a user.  
-**Duration:** 1 hour  
-**Type of Work:** Requirements and Documentation  
-
-* **Date:** 19.04.2021  
-**Task:** Making Mockups  
-**Details:** I made Mockups for Android part for the scenarios of blocking a user with using draw.io.  
-**Duration:** 2 hour  
-**Type of Work:** Requirements and Documentation  
-
 * **Date:** 22.04.2021  
-**Task:** Class Diagrams Meeting  
-**Details:**  We have made a meeting for making Class Diagrams in Lucidchart.  
+**Task:** Class Diagrams 
+**Details:**  I have checked the Class Diagrams with other friends.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 24.04.2021  
-**Task:** Use Cases Meeting  
-**Details:**  We have made a meeting for making Use Cases in Lucidchart.  
+**Task:** Use Cases
+**Details:**  I have checked the Use Cases with other friends.  
 **Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 18.04.2021  
+**Task:** Sequence Diagrams
+**Details:** I have made the unblocking part of the sequence diagrams.  
+**Duration:** 2 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 19.04.2021  
+**Task:** Sequence Diagrams
+**Details:** I have checked and updated the sequence diagram.  
+**Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
 
 # Week 6
 
 * **Date:** 18.04.2021  
-**Task:** Writing Scenarios  
-**Details:** With Berk Atil, we have written 3 scenarios for blocking a user.  
-**Duration:** 1 hour  
+**Task:** Project Plan
+**Details:** We have made a group meeting about how to do the Project Plan.  
+**Duration:** 3 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 19.04.2021  
-**Task:** Making Mockups  
-**Details:** I made Mockups for Android part for the scenarios of blocking a user with using draw.io.  
-**Duration:** 2 hour  
-**Type of Work:** Requirements and Documentation  
-
-* **Date:** 22.04.2021  
-**Task:** Class Diagrams Meeting  
-**Details:**  We have made a meeting for making Class Diagrams in Lucidchart.  
-**Duration:** 2 hour  
+**Task:** Project Plan 
+**Details:** I have done the Project Plans part that from the beginning of the repo until now.  
+**Duration:** 4 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 24.04.2021  
-**Task:** Use Cases Meeting  
-**Details:**  We have made a meeting for making Use Cases in Lucidchart.  
+**Task:** Back-end Meeting for Practice App
+**Details:**  We have made a meeting for deciding what we should do about the Back-end part of the Practice App.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
