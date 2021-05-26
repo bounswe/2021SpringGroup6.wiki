@@ -95,39 +95,44 @@
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-* **Date:** 24.04.2021  
+* **Date:** 23.04.2021  
 **Task:** Use Cases  
 **Details:**  I have checked the Use Cases with other friends.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-* **Date:** 18.04.2021  
+* **Date:** 24.04.2021  
 **Task:** Sequence Diagrams  
 **Details:** I have made the unblocking part of the sequence diagrams.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-* **Date:** 19.04.2021  
+# Week 6
+
+* **Date:** 25.04.2021  
 **Task:** Sequence Diagrams  
 **Details:** I have checked and updated the sequence diagram.  
 **Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 6
 
-* **Date:** 18.04.2021  
+* **Date:** 28.05.2021  
 **Task:** Project Plan  
 **Details:** We have made a group meeting about how to do the Project Plan.  
 **Duration:** 3 hour  
 **Type of Work:** Requirements and Documentation  
 
-* **Date:** 19.04.2021  
+# Week 7  
+
+* **Date:** 8.05.2021  
 **Task:** Project Plan  
 **Details:** I have done the Project Plans part that from the beginning of the repo until now.  
 **Duration:** 4 hour  
 **Type of Work:** Requirements and Documentation  
 
-* **Date:** 24.04.2021  
+# Week 8
+
+* **Date:** 20.05.2021  
 **Task:** Back-end Meeting for Practice App  
 **Details:**  We have made a meeting for deciding what we should do about the Back-end part of the Practice App.  
 **Duration:** 2 hour  
