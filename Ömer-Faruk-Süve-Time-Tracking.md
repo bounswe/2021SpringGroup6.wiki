@@ -101,22 +101,21 @@
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-* **Date:** 24.04.2021  
+# Week 6
+
+* **Date:** 28.04.2021  
 **Task:** Sequence Diagrams  
 **Details:** I have made the unblocking part of the sequence diagrams.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 6
-
-* **Date:** 25.04.2021  
+* **Date:** 30.04.2021  
 **Task:** Sequence Diagrams  
 **Details:** I have checked and updated the sequence diagram.  
 **Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
 
-
-* **Date:** 28.05.2021  
+* **Date:** 3.05.2021  
 **Task:** Project Plan  
 **Details:** We have made a group meeting about how to do the Project Plan.  
 **Duration:** 3 hour  
@@ -128,6 +127,12 @@
 **Task:** Project Plan  
 **Details:** I have done the Project Plans part that from the beginning of the repo until now.  
 **Duration:** 4 hour  
+**Type of Work:** Requirements and Documentation  
+
+* **Date:** 9.05.2021  
+**Task:** Project Plan  
+**Details:** I have updated several things for the Project Plans.  
+**Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
 
 # Week 8
