@@ -30,14 +30,9 @@ MUSA NURİ İHTİYAR
 | 3 | Defining a new event (Getting the coordinate using an API) | ELİF SEMA BALCIOĞLU | 04.06.2021 23.59 | 
 | 4 | Showing an event with the given ID (weather condition will be taken using an API.  https://openweathermap.org/api/one-call-api can be used) | DENİZ ARDA BUDAK | 04.06.2021 23.59 | 
 | 5 | Changing the location of an event (A photo related to the new coordinate will be shown using an API) | MUSA NURİ İHTİYAR | 04.06.2021 23.59 | 
-| 6 | Not determined | EKREM YUSUF EKMEKCİ | 04.06.2021 23.59 | 
-| 7 | Not determined | ÖMER FARUK SÜVE | 04.06.2021 23.59 | 
-| 8 | Not determined | CAN ATAKAN UĞUR | 04.06.2021 23.59 | 
-
-- Not selected ones are like the following:
-1. Adding an equipment (Pseudo cost value will be found using an API)
-2. Adding a comment to an event. (A username will be found automatically to keep the user anonymous using an API.  https://namefake.com/api can be used)
-3. Searching an event using a keyword. (A sports photo related with the keyword will be shown using an API. https://unsplash.com/documentation#get-a-photo can be used)
+| 6 | Searching an event using a keyword. (A sports photo related with the keyword will be shown using an API. https://unsplash.com/documentation#get-a-photo can be used) | EKREM YUSUF EKMEKCİ | 04.06.2021 23.59 | 
+| 7 | Adding an equipment (Pseudo cost value will be found using an API) | ÖMER FARUK SÜVE | 04.06.2021 23.59 | 
+| 8 | Adding a comment to an event. (A username will be found automatically to keep the user anonymous using an API.  https://namefake.com/api can be used) | CAN ATAKAN UĞUR | 04.06.2021 23.59 | 
 
 ## Conclusion
 The intended actions were taken.
