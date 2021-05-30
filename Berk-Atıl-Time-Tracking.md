@@ -192,3 +192,9 @@
 **Details:** I continued learning Flask framework from [here](https://www.tutorialspoint.com/flask/index.htm).   
 **Duration:** 1.5 hours    
 **Type of Work:** Learning 
+
+**Date:** 29.05.2021     
+**Task:** Research on Bitcoin Price API   
+**Details:** I searched for an API that provides a way to get the current Bitcoin Price and I found [this](https://www.coinapi.io/). I read their API documentation and wrote code to get the Bitcoin Price to use in our API.    
+**Duration:** 1.5 hours    
+**Type of Work:** Research 
