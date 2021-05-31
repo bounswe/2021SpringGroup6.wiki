@@ -144,6 +144,33 @@ https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.2
 **Type of work:** Documentation\
 **Details:**  It hasn't been put into the github repo, but it's in the milestone 1 document.
 
+# Personal Effort Week 8
+
+## Meetings
+- **Task:** Attending the meetings\
+**Duration:** 1 hour in total\
+**Type of work:** Communication and requirements\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-8 
+## HTML and CSS
+- **Task:** Studying HTML and CSS from the internet\
+**Duration:** 3 hours\
+**Type of work:** Research\
+**Details:**  https://www.codecademy.com/learn/learn-html and https://www.codecademy.com/learn/learn-css websites have been used
+
+# Personal Effort Week 9
+
+## Meetings
+- **Task:** Attending the meetings\
+**Duration:** 2.5 hours in total\
+**Type of work:** Communication and requirements\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1 and https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.2
+## Implementation assignment
+- **Task:** Getting familiar with back-end, RESTful API and working on implementation assignment. \
+**Duration:** 4 hours\
+**Type of work:** Research and implementation\
+
 
 
 
