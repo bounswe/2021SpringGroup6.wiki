@@ -62,7 +62,8 @@
 * [Group Meeting 8 - 21.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-8)
 * [Back-End Meeting 1 - 22.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Back-End-Meeting-1)
 * [Front-End Meeting 1 - 22.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Front-End-Meeting-1)
-* [Group Meeting 9 - 25.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9)
+* [Group Meeting 9.1 - 25.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1)
+* [Group Meeting 9.2 - 30.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.2)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
 * [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
