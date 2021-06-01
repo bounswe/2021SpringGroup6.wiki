@@ -65,3 +65,69 @@ Type of Work: Enhancement
 *   Task: Small changes on the mockup   
     Duration: 2 Hours  
     Type of Work: Documentation  
+
+## WEEK 5
+*   Task: Starting to Work On Case and Class Diagrams together.  
+    Duration: 2 hours  
+    Type of Work: Meeting
+
+*   Task: Finishing Class Diagram together
+    Duration: 2 Hour  
+    Type of Work: Meeting
+
+*   Task: Finishing Case Diagram together  
+    Duration: 2 Hour  
+    Type of Work: Meeting
+
+## WEEK 6
+*   Task: Created Adding Participants Sequence Diagram  
+    Duration: 5 Hour  
+    Type of Work: Documantation
+
+
+## WEEK 7
+*   Task: [Meeting 7.1](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.1) 
+    Duration: 1.5 Hours  
+    Type of Work: Meeting
+
+*   Task: Created Project Plan For Next Semester With Deniz Arda Budak.
+    Duration: 4 Hours  
+    Type of Work: Milestone Report 1
+
+*   Task: [Meeting 7.2](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.2) 
+    Duration: 1.5 Hours  
+    Type of Work: Meeting
+
+## WEEK 8
+*   **SPRING BREAK**
+
+## WEEK 9
+*   Task: [Meeting 8](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-8)  
+    Duration: 35 Minutes  
+    Type of Work: Meeting
+
+*   Task: [Front End Meeting](https://github.com/bounswe/2021SpringGroup6/wiki/Front-End-Meeting-1)  
+    Duration: 35 Minutes  
+    Type of Work: Meeting
+
+*   Task: [Meeting 9.1](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1)  
+    Duration: 1 Hour
+    Type of Work: Meeting
+
+*   Task: Studied Flask
+    Duration: 1 Hour
+    Type of Work: Flask
+
+
+## WEEK 10
+*   Task: Studied Flask
+    Duration: 2 Hours  
+    Type of Work: Study
+
+*   Task: [Meeting 9.1](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1)  
+    Duration: 1 Hour
+    Type of Work: Meeting
+
+*   Task: [Meeting 9.2](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.2)  
+    Duration: 1.5 Hours
+    Type of Work: Meeting
