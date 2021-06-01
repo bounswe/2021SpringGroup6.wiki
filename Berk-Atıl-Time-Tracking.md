@@ -193,8 +193,22 @@
 **Duration:** 1.5 hours    
 **Type of Work:** Learning 
 
+**Date:** 26.05.2021     
+**Task:** REST API 
+**Details:** I searched for REST API and understood what it actually means.    
+**Duration:** 1 hour    
+**Type of Work:** Learning 
+
 **Date:** 29.05.2021     
 **Task:** Research on Bitcoin Price API   
 **Details:** I searched for an API that provides a way to get the current Bitcoin Price and I found [this](https://www.coinapi.io/). I read their API documentation and wrote code to get the Bitcoin Price to use in our API.    
 **Duration:** 1.5 hours    
 **Type of Work:** Research 
+
+
+# Week 10
+**Date:** 01.06.2021     
+**Task:** Creating Post Endpoint for Badge     
+**Details:** I start coding about the post endpoint for Badge. I created the model, view, and endpoint itself.   
+**Duration:** 2 hours    
+**Type of Work:** Development 
