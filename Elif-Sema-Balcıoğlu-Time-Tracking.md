@@ -198,3 +198,64 @@ Some changes are adding a map search feature, removing unnecessary parts from re
 **Details:** Added remaining documents such as project plan, created table of contents and arranged the layout of the document. Then the pdf version is sent to the communicator for submission.       
 **Duration:** 2.5 hours    
 **Type of Work:** Milestone Document Preparation    
+
+# Week 8
+Spring Break
+# Week 9
+
+**Date:** 22.05.2021    
+**Task:** Study Flask   
+**Details:** Started watching youtube videos to learn Flask.  
+**Duration:** 2 hours    
+**Type of Work:** Study    
+
+**Date:** 22.05.2021    
+**Task:** Study Flask   
+**Details:** Started watching [youtube videos](https://www.youtube.com/watch?v=dam0GPOAvVI&t=4404s) to learn Flask. And coded that project.  
+**Duration:** 2 hours    
+**Type of Work:** Study    
+
+**Date:** 23.05.2021    
+**Task:** Study Flask   
+**Details:** Continued watching youtube videos and implementing.  
+**Duration:** 1 hours    
+**Type of Work:** Study   
+
+# Week 10
+
+**Date:** 25.05.2021    
+**Task:** Study REST Api   
+**Details:** Studied and learned the fundamentals of rest apis.  
+**Duration:** 1 hours    
+**Type of Work:** Study   
+
+**Date:** 27.05.2021  
+**Task:** Experiment with Experimental APIs  
+**Details:** Used Postman and Python Requests to see how to use external APIs   
+**Duration:** 1 hours    
+**Type of Work:** Study   
+
+**Date:** 29.05.2021  
+**Task:** Create Similar Endpoint to the one Assigned to me  
+**Details:** I tried to create a create event form and related functionality on a local app. I used this as a way to learn but also make my job easier on the practice-app since I created a similar app.     
+**Duration:** 1 hours    
+**Type of Work:** Study
+
+**Date:** 30.05.2021  
+**Task:** Initialize Folder Structure  
+**Details:** Created the folder structure, to have a modular project Flask blueprints are used. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/57)  
+**Duration:** 1 hours    
+**Type of Work:** Study   
+
+# Week 11
+**Date:** 1.06.2021  
+**Task:** Start Implementing API functionality  
+**Details:** Event model for database is created. 
+**Duration:** 30 minutes      
+**Type of Work:** Implementation 
+
+**Date:** 3.06.2021  
+**Task:** Initial Version of the API with front end for create event is created.  
+**Details:** Added the initial functionality. Used the similar application I created and added more features.[Related Issue] (https://github.com/bounswe/2021SpringGroup6/issues/56)   
+**Duration:** 3 hours   
+**Type of Work:** Implementation  
