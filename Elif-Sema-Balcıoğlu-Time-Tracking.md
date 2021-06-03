@@ -259,3 +259,9 @@ Spring Break
 **Details:** Added the initial functionality. Used the similar application I created and added more features.[Related Issue] (https://github.com/bounswe/2021SpringGroup6/issues/56)   
 **Duration:** 3 hours   
 **Type of Work:** Implementation  
+
+**Date:** 3.06.2021  
+**Task:** Study Unit Testing  
+**Details:** Studied unit testing using examples from the lectures and searching internet.     
+**Duration:** 1 hour   
+**Type of Work:** Study  
