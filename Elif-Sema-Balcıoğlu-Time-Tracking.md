@@ -265,3 +265,9 @@ Spring Break
 **Details:** Studied unit testing using examples from the lectures and searching internet.     
 **Duration:** 1 hour   
 **Type of Work:** Study  
+
+**Date:** 4.06.2021   
+**Task:** Create Documentation Template   
+**Details:** After trying a few alternatives, I found that the [flasgger](https://github.com/flasgger/flasgger) was easiest to use for generating documentation. I created the documentation folder structure. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/69)      
+**Duration:** 1.5 hours   
+**Type of Work:** Documentation    
