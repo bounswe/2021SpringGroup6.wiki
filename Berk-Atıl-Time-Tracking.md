@@ -212,3 +212,9 @@
 **Details:** I start coding about the post endpoint for Badge. I created the model, view, and endpoint itself.   
 **Duration:** 2 hours    
 **Type of Work:** Development 
+
+**Date:** 05.06.2021     
+**Task:** Post Endpoint for Badge    
+**Details:** I finished this endpoint with its front-end part. Only unit test is remaining.    
+**Duration:** 2 hours    
+**Type of Work:** Development 
