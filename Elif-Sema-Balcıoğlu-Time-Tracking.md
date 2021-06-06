@@ -271,3 +271,21 @@ Spring Break
 **Details:** After trying a few alternatives, I found that the [flasgger](https://github.com/flasgger/flasgger) was easiest to use for generating documentation. I created the documentation folder structure. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/69)      
 **Duration:** 1.5 hours   
 **Type of Work:** Documentation    
+
+**Date:** 5.06.2021   
+**Task:** Create Pull Request   
+**Details:** After finishing my part on the project, I created a (pull request)[https://github.com/bounswe/2021SpringGroup6/pull/66] and asked for review.      
+**Duration:** 3 hours   
+**Type of Work:** Implementation  
+
+**Date:** 6.06.2021   
+**Task:** Handle Unit Test  
+**Details:** Unittest is the topic that confuses me the most so I read some tutorials. Created the initial version of the unit test for my part.   
+**Duration:** 2 hours   
+**Type of Work:** Implementation  
+
+**Date:** 6.06.2021   
+**Task:** Create Sport  
+**Details:** After discussing with my teammates, we decided that adding a Sport table to the database would be useful and I created it. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/80)   
+**Duration:** 30 minutes   
+**Type of Work:** Implementation 
