@@ -16,7 +16,7 @@
 
 * **Date:** 29.03.2021  
 **Task:** Creating a Personal Wiki Page  
-**Details:** I have created my personal Wiki Page. 
+**Details:** I have created my personal Wiki Page.  
 **Duration:** 30 minutes  
 **Type of Work:** Documents  
 
