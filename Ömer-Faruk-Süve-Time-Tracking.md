@@ -16,7 +16,7 @@
 
 * **Date:** 29.03.2021  
 **Task:** Creating a Personal Wiki Page  
-**Details:** I have created a new repository for writing my personal Wiki Page. [Personal Wiki](https://github.com/omersuve/352-Weekly/wiki)  
+**Details:** I have created my personal Wiki Page. 
 **Duration:** 30 minutes  
 **Type of Work:** Documents  
 
