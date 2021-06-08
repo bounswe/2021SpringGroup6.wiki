@@ -218,3 +218,22 @@
 **Details:** I finished this endpoint with its front-end part. Only unit test is remaining.    
 **Duration:** 2 hours    
 **Type of Work:** Development 
+
+**Date:** 06.06.2021     
+**Task:** Docker Study    
+**Details:** I watched the PS videos related to Docker and made some trials      
+**Duration:** 2.5 hours    
+**Type of Work:** Learning 
+
+**Date:** 07.06.2021     
+**Task:** Post Endpoint unit-test    
+**Details:** I wrote unit-tests for posting a badge. Also, I added some comments to the code.    
+**Duration:** 2.5 hours    
+**Type of Work:** Development 
+
+# Week 11
+**Date:** 08.06.2021     
+**Task:** Get Endpoint for point of a badge   
+**Details:** I wrote an endpoint to get point of a badge given its name. Additionally, I fixed some bugs on my previous endpoints(Response code was wrong). Additionally, I added swagger docs for both endpoints. Also, I added a front-end page for get endpoint.
+**Duration:** 3 hours    
+**Type of Work:** Development 
