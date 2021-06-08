@@ -237,3 +237,21 @@
 **Details:** I wrote an endpoint to get point of a badge given its name. Additionally, I fixed some bugs on my previous endpoints(Response code was wrong). Additionally, I added swagger docs for both endpoints. Also, I added a front-end page for get endpoint.
 **Duration:** 3 hours    
 **Type of Work:** Development 
+
+**Date:** 08.06.2021     
+**Task:** Merging Codes and Dockerization 
+**Details:** We merged some codes to master branch. Then, we tested current final version of our program.Afterwards, we dockerize our program.
+**Duration:** 2 hours    
+**Type of Work:** Development 
+
+**Date:** 08.06.2021     
+**Task:** Code Documentation
+**Details:** I wrote the documentations for the codes that I wrote(post badge and get badge point by name)    
+**Duration:** 2 hours     
+**Type of Work:** Documentation 
+
+**Date:** 08.06.2021     
+**Task:** AWS Research
+**Details:** I researched about how to deploy an application into AWS servers.   
+**Duration:** 1 hour    
+**Type of Work:** Learning 
