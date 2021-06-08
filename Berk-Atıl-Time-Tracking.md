@@ -252,6 +252,6 @@
 
 **Date:** 08.06.2021     
 **Task:** AWS Research
-**Details:** I researched about how to deploy an application into AWS servers.   
-**Duration:** 1 hour    
+**Details:** I researched about how to deploy an application into AWS servers and tried to deploy it. Resources :https://www.youtube.com/watch?v=zs3tyVgiBQQ, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html   
+**Duration:** 2 hours    
 **Type of Work:** Learning 
