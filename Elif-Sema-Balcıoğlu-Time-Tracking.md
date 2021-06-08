@@ -288,4 +288,30 @@ Spring Break
 **Task:** Create Sport  
 **Details:** After discussing with my teammates, we decided that adding a Sport table to the database would be useful and I created it. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/80)   
 **Duration:** 30 minutes   
-**Type of Work:** Implementation 
+**Type of Work:** Implementation   
+
+**Date:** 7.06.2021   
+**Task:** Unit Tests  
+**Details:** After discussing with the assistant, I learned the correct way to write the unit tests. Unit tests should not include requests to endpoints or database connections. So our endpoints need to be divided into functions where the logic is separated from the requests and database. After learning, I started to write correct unit tests.      
+**Duration:** 1 hour      
+**Type of Work:** Testing   
+
+**Date:** 7.06.2021   
+**Task:** Sports GET     
+**Details:** Since I did not implement a GET request, I decided to create one fore sports. Sports are already stored on the database, and I created an enpoint "api/v1.0/sports?keyword=" where given a keyword, returns the id-sport name pairs which contain the keyword in their names. [Related Pull Request](https://github.com/bounswe/2021SpringGroup6/pull/81)       
+**Duration:** 1 hour      
+**Type of Work:** Implementation   
+
+**Date:** 7.06.2021   
+**Task:** Sports Unit Test, Documentation     
+**Details:** For the above endpoint, unit tests where different keywords are tested are created. A Swagger documentation file is also created. [Related Pull Request](https://github.com/bounswe/2021SpringGroup6/pull/81)      
+**Duration:** 1 hour      
+**Type of Work:** Implementation   
+
+# Week 12
+
+**Date:** 7.06.2021   
+**Task:** Event POST Unit Test, Documentation     
+**Details:** My unit tests were wrong and after diving my endpoint into functions I created unit tests for them. I created two functions to check the date format and sport id. [Related Pull Request](https://github.com/bounswe/2021SpringGroup6/pull/91)      
+**Duration:** 1 hour      
+**Type of Work:** Implementation   
