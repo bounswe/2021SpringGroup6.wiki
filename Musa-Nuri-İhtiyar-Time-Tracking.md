@@ -171,6 +171,37 @@ https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1 and https://g
 **Duration:** 4 hours\
 **Type of work:** Research and implementation\
 
+# Personal Effort Week 10
+
+## Meetings
+- **Task:** Attending the meeting which was about the implementation assignment\
+**Duration:** 1 hour in total\
+**Type of work:** Communication and requirements\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-10
+## Implementation assignment part
+- **Task:** Writing the API for getting the discussions for an event, commenting it and preparing documentation. Also preparing both the back-end and front-end part related with that  \
+**Duration:** 10 hours\
+**Type of work:** Implementation\
+
+# Personal Effort Week 11
+
+## Meetings
+- **Task:** Attending the meeting in which parts of the implementation assignment which ought to be done collectively such as pull requests have been carried out.\
+**Duration:** 2.5 hour in total\
+**Type of work:** Implementation as a group\
+**Details:**  For more detail, \
+https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-11
+## Implementation assignment part
+- **Task:** Making necessary changes in my code for being able to merge with the master branch of the GitHub.  \
+**Duration:** 4 hours\
+**Type of work:** Implementation\
+## Milestone 2 Report
+- **Task:** Adding what personally done and my code with the related documentation. Also writing half of the challenges met part. Lastly, preparing my personal report\
+**Duration:** 4 hours in total\
+**Type of work:** Documentation\
+**Details:**  For more detail, \
+both group report and personal report for Milestone 2 can be checked.
 
 
 
