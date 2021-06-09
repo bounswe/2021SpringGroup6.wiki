@@ -244,14 +244,32 @@
 **Duration:** 2 hours    
 **Type of Work:** Development 
 
-**Date:** 08.06.2021     
-**Task:** Code Documentation
-**Details:** I wrote the documentations for the codes that I wrote(post badge and get badge point by name)    
-**Duration:** 2 hours     
-**Type of Work:** Documentation 
+**Date:** 08.06.2021       
+**Task:** Code Documentation   
+**Details:** I wrote the documentations for the codes that I wrote(post badge and get badge point by name)     
+**Duration:** 2 hours      
+**Type of Work:** Documentation  
 
 **Date:** 08.06.2021     
-**Task:** AWS Research
-**Details:** I researched about how to deploy an application into AWS servers and tried to deploy it. Resources :https://www.youtube.com/watch?v=zs3tyVgiBQQ, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html   
-**Duration:** 2 hours    
+**Task:** AWS Research   
+**Details:** I researched about how to deploy an application into AWS servers and tried to deploy it. Resources :https://www.youtube.com/watch?v=zs3tyVgiBQQ, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html     
+**Duration:** 2 hours     
 **Type of Work:** Learning 
+
+**Date:** 09.06.2021       
+**Task:** Milestone Report Contribution  
+**Details:** I continued writing the documentations and their explanations. Also, I added the Screenshots of my screens. Additionally, I wrote evaluation of tools part of the milestone. Also, I added my contributions part for the milestone report
+**Duration:** 4 hours      
+**Type of Work:** Documentation
+
+**Date:** 09.06.2021       
+**Task:** Individual Milestone Report  
+**Details:** I wrote the API part of my individual report.   
+**Duration:** 2 hours      
+**Type of Work:** Documentation
+
+**Date:** 09.06.2021       
+**Task:** Merging codes and fixing small bugs. Deployment to AWS 
+**Details:** We merge all of the PRs, afterwards we fixed the small bugs and deployed our application to AWS.
+**Duration:** 2 hours      
+**Type of Work:** Development  
