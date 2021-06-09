@@ -142,3 +142,23 @@
 **Details:**  We have made a meeting for deciding what we should do about the Back-end part of the Practice App.  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
+
+# Week 9
+
+* **Date:** 29.05.2021  
+**Task:** Practice-app Authentication  
+**Details:**  I have implemented the authentication for the app.  
+**Duration:** 3 hour  
+**Type of Work:** Task   
+
+* **Date:** 2.06.2021  
+**Task:** Practice-app Equipment Post  
+**Details:**  I have implemented the endpoint for equipment posting for the app.  
+**Duration:** 4 hour  
+**Type of Work:** Task   
+
+* **Date:** 5.06.2021  
+**Task:** Practice-app Equipment Post Unittest  
+**Details:**  I have implemented the tests for equipment posting.  
+**Duration:** 3 hour  
+**Type of Work:** Task  
