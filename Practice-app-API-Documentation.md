@@ -1,14 +1,14 @@
 # API Documentation
 
 * [Event Related Endpoints](#event-related-endpoints)
-  + [/api/v1.0/events POST - Create an Event](#-api-v10-events-post---create-an-event)
+  + [/api/v1.0/events POST - Create an Event](#apiv10events-post---create-an-event)
 * [Sport Related Endpoints](#sport-related-endpoints)
-  + [/api/v1.0/sports GET - Basic Filtering Of Sports](#-api-v10-sports-get---basic-filtering-of-sports)
+  + [/api/v1.0/sports GET - Basic Filtering Of Sports](#apiv10sports-get---basic-filtering-of-sports)
 * [Badge Related Endpoints](#badge-related-endpoints)
-  + [api/v1.0/badges POST - Create a Badge](#-api-v10-badges-post---create-a-badge)
-  + [api/v1.0/badges/point GET - Getting a Badge Point by Name](#-api-v10-badges-points-get---getting-badge-point-by-name)
+  + [api/v1.0/badges POST - Create a Badge](#apiv10badges-post---create-a-badge)
+  + [api/v1.0/badges/point GET - Getting a Badge Point by Name](#apiv10badgespoint-get---getting-badge-point-by-name)
 * [Discussion Related Endpoints](#discussion-related-endpoints)
-  + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#-api-v10-events-<event_id>-discussions---viewing-discussions-for-an-event)
+  + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#apiv10events<event_id>discussions---viewing-discussions-for-an-event)
 ## Event Related Endpoints
 
 ### /api/v1.0/events POST - Create an Event
