@@ -8,7 +8,7 @@
   + [/api/v1.0/badges POST - Create a Badge](#apiv10badges-post---create-a-badge)
   + [/api/v1.0/badges/point GET - Getting a Badge Point by Name](#apiv10badgespoint-get---getting-a-badge-point-by-name)
 * [Discussion Related Endpoints](#discussion-related-endpoints)
-  + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#apiv10events<event_id>discussions---viewing-discussions-for-an-event)
+  + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#apiv10eventsevent_iddiscussions-get---viewing-discussions-for-an-event)
 ## Event Related Endpoints
 
 ### /api/v1.0/events POST - Create an Event
