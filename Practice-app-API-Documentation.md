@@ -6,7 +6,7 @@
   + [/api/v1.0/sports GET - Basic Filtering Of Sports](#-api-v10-sports-get---basic-filtering-of-sports)
 * [Badge Related Endpoints](#badge-related-endpoints)
   + [/api/v1.0/badges POST - Create a Badge](#-api-v10-badges-post---create-a-badge)
-  + [/api/v1.0/badges/point GET - Getting a Badge Point](#-api-v10-badges-points-get---getting-badge-point)
+  + [/api/v1.0/badges/point GET - Getting a Badge Point by Name](#-api-v10-badges-points-get---getting-badge-point-by-name)
 
 ## Event Related Endpoints
 
@@ -142,3 +142,28 @@ Example Response:
 }
 ```
 **503:**"Try Later"   
+
+
+### /api/v1.0/badges/point GET - Getting a Badge Point by Name
+**Endpoint:** api/v1.0/badges/point?name=\<name\>     
+**Method:** GET   
+**Authorization:** Not Needed   
+**Author:** Berk Atıl   
+**Expected Response When No Error:**
+```
+{
+             "name": Name of the badge.
+             "point": Point of the badge extracted from a bitcoin price.
+}
+```
+**Responses:**   
+**200:** "Badge point is retrieved."   
+Example Response:
+```
+{
+             "name": "Name
+             "point": 7
+}
+```
+**400:**"No badge with this name."  
+**503:**"Error Occured, Try Again Later"   
