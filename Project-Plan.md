@@ -1,1 +1,1 @@
-[link text](project_plan.pdf)
+[Project Plan](https://raw.githubusercontent.com/wiki/bounswe/2021SpringGroup6/project_plan.pdf)
