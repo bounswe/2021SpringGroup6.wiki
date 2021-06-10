@@ -72,6 +72,7 @@ Example Response:
 **Method:** GET  
 **Authorization:** Not Needed  
 **Author:** Elif Sema Balcıoğlu  
+**Notes:** Please note that exact match between the keyword is needed. “Basketball” will not match the keyword “basket”.  
 **Expected Response When No Error:**  
 ```
 {
