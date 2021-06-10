@@ -2,6 +2,8 @@
 
 * [Event Related Endpoints](#event-related-endpoints)
   + [/api/v1.0/events POST - Create an Event](#apiv10events-post---create-an-event)
+  + [/api/v1.0/events/<event_id> GET - Get an event with its id](#apiv10events-post---create-an-event)
+  + [/api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event](#apiv10events-post---create-an-event)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/api/v1.0/sports GET - Basic Filtering Of Sports](#apiv10sports-get---basic-filtering-of-sports)
 * [Badge Related Endpoints](#badge-related-endpoints)
@@ -68,7 +70,96 @@ Example Response:
 {
               "error": "Service Unavailable"
 }
+```
+### /api/v1.0/events GET - Get an event by its id
+**Endpoint:** api/v1.0/events/<event_id> 
+**Method:**  GET   
+**Authorization:** Not Needed   
+**Author:** Deniz Arda Budak  
+**Parameters:**    
+Path parameter:    
+event_id (required)
+
+**Expected Response When No Error:**
 ``` 
+{
+                 "event_id": Id of the user creating the event, obtained from the path
+		 "id": oId of the user creating the event, obtained from database
+                 "name": Latitude of the location.
+                 "date": Date of the event.
+                 "entered_address":  Address of the event, given using basic English. Same as location on parameters.
+                 “Formatted_address”: Address of the event, taken using Google Maps API
+                 "latitude": Latitude of the address
+                 "longitude": Id of the event.
+		 “creator_user”: ID of the user creating the event.                         
+                 "sport": Longitude of the location.
+                 "hour": The hour at which the event will take place.
+                 "weather": The description of the weather, taken using OpenWeatherMap API.
+                 "weather_icon": The weather icon id, taken using OpenWeatherMap API.
+}
+``` 
+
+**Responses:**  
+**200**:  "Event with the corresponding ID is fetched."  
+Example Response:  
+``` 
+{ 
+          "event_id”: 56
+          "id": 56
+          "name": “Football Match at 9”
+          "date": “2021-06-16”
+          "entered_address": “Ankara”                          
+          “formatted_address”: “Ankara, Turkey”
+          "latitude":  39.9333365                        
+          "Longitude": 32.885654
+          “creator_user”:  160                      
+          "sport": “Soccer”
+          "hour":  “19:00”
+          "weather": “scattered clouds”
+          "weather_icon": “03d”        
+ }
+``` 
+
+**400**: "Event ID is not correct."
+``` 
+        {
+                 "error": “Event ID is not correct”
+        }
+``` 
+
+### /api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event
+**Endpoint:** api/v1.0/events/<event_id>/spectators   
+**Method:** POST     
+**Description:** API for adding a new Spectator to an event. The path parameter is required to be an integer. Body parameter is described below. Both parameters are required.    
+**Authorization:** Not Needed   
+**Author:** Deniz Arda Budak  
+**Parameters:**  
+	Path Parameter:   
+<event_id>: (integer) Id of the event that the user that wants to be a spectator of the event.   
+	Body Parameter:   
+``` 
+{ 
+        “user_id” : (integer) Id of the user that wants to be a spectator of the event
+}
+``` 
+
+Responses:
+	201: “Spectator user is inserted into database.”   
+	Returns the pair that was inserted into the database.
+``` 
+{
+	“event_id” : (integer) Id of the event that the user wants to spectate.   
+	“user_id” : (integer) Id of the user that the user wants to spectate.
+}
+``` 
+**400**: "Bad request"  
+``` 
+{
+        'error': "user id is not given"
+} 
+``` 
+**503**: "There is a server problem, try again later."
+
 ## Sport Related Endpoints
 
 ### /api/v1.0/sports GET - Basic Filtering of Sports  
