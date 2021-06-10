@@ -278,6 +278,12 @@ Spring Break
 **Duration:** 3 hours   
 **Type of Work:** Implementation  
 
+**Date:** 5.06.2021   
+**Task:** Watch Docker PS Session       
+**Details:** I tried to attend all sessions but since I was on the road I was not able to for a session. I watched the recordings for this Docker sessions.              
+**Duration:** 2 hours      
+**Type of Work:** Study   
+
 **Date:** 6.06.2021   
 **Task:** Handle Unit Test  
 **Details:** Unittest is the topic that confuses me the most so I read some tutorials. Created the initial version of the unit test for my part.   
@@ -289,6 +295,7 @@ Spring Break
 **Details:** After discussing with my teammates, we decided that adding a Sport table to the database would be useful and I created it. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/80)   
 **Duration:** 30 minutes   
 **Type of Work:** Implementation   
+# Week 12
 
 **Date:** 7.06.2021   
 **Task:** Unit Tests  
@@ -302,16 +309,48 @@ Spring Break
 **Duration:** 1 hour      
 **Type of Work:** Implementation   
 
-**Date:** 7.06.2021   
+
+
+
+**Date:** 8.06.2021   
 **Task:** Sports Unit Test, Documentation     
 **Details:** For the above endpoint, unit tests where different keywords are tested are created. A Swagger documentation file is also created. [Related Pull Request](https://github.com/bounswe/2021SpringGroup6/pull/81)      
 **Duration:** 1 hour      
 **Type of Work:** Implementation   
 
-# Week 12
+**Date:** 8.06.2021   
+**Task:** More Study On Docker       
+**Details:** PS material was useful but I think I needed more detaişl, therefore I went through [Docker Curriculum](https://docker-curriculum.com/) to learn better.         
+**Duration:** 2 hours      
+**Type of Work:** Study   
 
-**Date:** 7.06.2021   
+
+**Date:** 8.06.2021   
 **Task:** Event POST Unit Test, Documentation     
 **Details:** My unit tests were wrong and after diving my endpoint into functions I created unit tests for them. I created two functions to check the date format and sport id. [Related Pull Request](https://github.com/bounswe/2021SpringGroup6/pull/91)      
 **Duration:** 1 hour      
 **Type of Work:** Implementation   
+
+**Date:** 8.06.2021   
+**Task:** Start Individual M2 Report     
+**Details:** I started writing the personal report. I started by writing the new tools and technologies I learned. Then I started writing about the external APIs I used. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/68)           
+**Duration:** 2 hours      
+**Type of Work:** Documentation      
+
+**Date:** 9.06.2021   
+**Task:** Learn Docker Volumes     
+**Details:** We wanted to use Docker volumes to make our application persistent, I learned the way volumes are represented. I think it was a bit complicated to find the correct paths.               
+**Duration:** 1 Hour      
+**Type of Work:** Study   
+
+**Date:** 9.06.2021   
+**Task:** Contribute to M2 Group Report     
+**Details:** I contributed to the group report. I added Bootstrap and Google Docs to tools used and improved basic functionality. I also wrote the documentation and code explanations for my API functionality. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/100)           
+**Duration:** 2 hours      
+**Type of Work:** Documentation      
+
+**Date:** 9.06.2021   
+**Task:** Deploy To Docker     
+**Details:** With Berk, we deployed our application to AWS. He researched how to deploy and created an AWS account before the meeting, after making changes to make database volume which I searched before, we deployed our application.          
+**Duration:** 2 hours      
+**Type of Work:** Deployment     
