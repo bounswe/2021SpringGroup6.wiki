@@ -67,12 +67,12 @@ Example Response:
 ``` 
 ## Sport Related Endpoints
 
-### /api/v1.0/sports GET - Basic Filtering of Sports
-**Endpoint:** api/v1.0/sports?keyword=<keyword>
-**Method:** GET
-**Authorization:** Not Needed
-**Author:** Elif Sema Balcıoğlu
-**Expected Response When No Error:**
+### /api/v1.0/sports GET - Basic Filtering of Sports  
+**Endpoint:** api/v1.0/sports?keyword=<keyword>  
+**Method:** GET  
+**Authorization:** Not Needed  
+**Author:** Elif Sema Balcıoğlu  
+**Expected Response When No Error:**  
 ```
 {
                "sports": List of sports which contain the keyword in their names.
