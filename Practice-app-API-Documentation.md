@@ -8,7 +8,7 @@
   + [/api/v1.0/badges POST - Create a Badge](#-api-v10-badges-post---create-a-badge)
   + [/api/v1.0/badges/point GET - Getting a Badge Point by Name](#-api-v10-badges-points-get---getting-badge-point-by-name)
 * [Discussion Related Endpoints](#discussion-related-endpoints)
-  + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#-api-v10-events-<event_id>-discussions---view-discussions)
+  + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#-api-v10-events-<event_id>-discussions---viewing-discussions-for-an-event)
 ## Event Related Endpoints
 
 ### /api/v1.0/events POST - Create an Event
@@ -170,7 +170,7 @@ Example Response:
 **503:**"Error Occured, Try Again Later" 
 
 ## Discussion Related Endpoints
-### api/v1.0/events/<event_id>/discussions GET
+### api/v1.0/events/<event_id>/discussions GET - Viewing Discussions For An Event
 **Endpoint:** api/v1.0/events/<event_id>/discussions \
 **Method:** GET   
 **Authorization:** Not Needed   
