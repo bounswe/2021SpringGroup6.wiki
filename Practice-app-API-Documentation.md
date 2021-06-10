@@ -1,5 +1,4 @@
 # API Documentation
-
 * [Event Related Endpoints](#event-related-endpoints)
   + [/api/v1.0/events POST - Create an Event](#apiv10events-post---create-an-event)
   + [/api/v1.0/events/<event_id> GET - Get an event with its id](#apiv10eventsevent_id-get---get-an-event-by-its-id)
@@ -295,5 +294,4 @@ Example Response:
 
     400: "A problem related with database has occured." 
     401: "Given event_id is wrong"
-
 
