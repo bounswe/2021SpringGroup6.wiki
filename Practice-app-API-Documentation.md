@@ -4,6 +4,9 @@
   + [/api/v1.0/events POST - Create an Event](#-api-v10-events-post---create-an-event)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/api/v1.0/sports GET - Basic Filtering Of Sports](#-api-v10-sports-get---basic-filtering-of-sports)
+* [Badge Related Endpoints](#badge-related-endpoints)
+  + [/api/v1.0/badges POST - Create a Badge](#-api-v10-badges-post---create-a-badge)
+  + [/api/v1.0/badges/point GET - Getting a Badge Point](#-api-v10-badges-points-get---getting-badge-point)
 
 ## Event Related Endpoints
 
@@ -72,7 +75,6 @@ Example Response:
 **Method:** GET  
 **Authorization:** Not Needed  
 **Author:** Elif Sema Balcıoğlu  
-**Notes:** Please note that exact match between the keyword is needed. “Basketball” will not match the keyword “basket”.  
 **Expected Response When No Error:**  
 ```
 {
@@ -104,3 +106,39 @@ Example Response for \<keyword\> = sp:
               "error": “Service unavailable”
 }
 ```
+
+## Badge Related Endpoints
+
+### /api/v1.0/badges POST - Create a Badge
+**Endpoint:** api/v1.0/badges   
+**Method:** POST   
+**Authorization:** Not Needed   
+**Author:** Berk Atıl   
+**Body Parameters:** 
+```
+ {
+             “name” : Name of the badge.
+             “symbol” : Symbol URL of the badge.
+}
+```
+**Expected Response When No Error:**
+```
+{
+             "badgeId": Id of the badge.
+             "name": Name of the badge.
+             "symbol": Symbol URL of the badge
+             "point": Point of the badge extracted from a bitcoin price.
+}
+```
+**Responses:**   
+**201:** "Badge added."   
+Example Response:
+```
+{
+              "badgeId": 1,
+              "name": "Name",
+              "symbol": "picture.com",
+              "point": 7
+}
+```
+**503:**"Try Later"   
