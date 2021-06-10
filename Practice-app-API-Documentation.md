@@ -2,8 +2,9 @@
 
 * [Event Related Endpoints](#event-related-endpoints)
   + [/api/v1.0/events POST - Create an Event](#apiv10events-post---create-an-event)
-  + [/api/v1.0/events/<event_id> GET - Get an event with its id](#apiv10events-post---create-an-event)
-  + [/api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event](#apiv10events-post---create-an-event)
+  + [/api/v1.0/events/<event_id> GET - Get an event with its id](#apiv10eventsevent_id-get---get-an-event-by-its-id)
+  + [/api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event](#apiv10eventsevent_idspectators-post---add-a-spectator-to-an-event)
+/api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/api/v1.0/sports GET - Basic Filtering Of Sports](#apiv10sports-get---basic-filtering-of-sports)
 * [Badge Related Endpoints](#badge-related-endpoints)
@@ -71,7 +72,7 @@ Example Response:
               "error": "Service Unavailable"
 }
 ```
-### /api/v1.0/events GET - Get an event by its id
+### /api/v1.0/events/<event_id> GET - Get an event by its id
 **Endpoint:** api/v1.0/events/<event_id> 
 **Method:**  GET   
 **Authorization:** Not Needed   
@@ -99,7 +100,7 @@ event_id (required)
 }
 ``` 
 
-**Responses:**  
+**Responses:**    
 **200**:  "Event with the corresponding ID is fetched."  
 Example Response:  
 ``` 
@@ -143,7 +144,7 @@ Example Response:
 }
 ``` 
 
-Responses:
+Responses:   
 	201: “Spectator user is inserted into database.”   
 	Returns the pair that was inserted into the database.
 ``` 
