@@ -273,3 +273,22 @@
 **Details:** We merge all of the PRs, afterwards we fixed the small bugs and deployed our application to AWS.
 **Duration:** 2 hours      
 **Type of Work:** Development  
+
+**Date:** 10.06.2021       
+**Task:** Individual Milestone Report  
+**Details:** I finished my individual report.   
+**Duration:** 2 hours      
+**Type of Work:** Documentation
+
+
+**Date:** 10.06.2021       
+**Task:** Group Milestone Report  
+**Details:** I finished my part of the group report   
+**Duration:** 1 hour        
+**Type of Work:** Documentation
+
+**Date:** 10.06.2021       
+**Task:** Deployment and Bug Fixing     
+**Details:** I helped my teammates to fix some bugs and also deployed our code when the code changes several times   
+**Duration:** 1 hour        
+**Type of Work:** Development   
