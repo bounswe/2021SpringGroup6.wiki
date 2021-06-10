@@ -166,4 +166,42 @@ Example Response:
 }
 ```
 **400:**"No badge with this name."  
-**503:**"Error Occured, Try Again Later"   
+**503:**"Error Occured, Try Again Later" 
+
+## Discussion Related Endpoints
+### api/v1.0/events/<event_id>/discussions GET
+**Endpoint:** api/v1.0/events/<event_id>/discussions \
+**Method:** GET   
+**Authorization:** Not Needed   
+**Author:** Musa Nuri İhtiyar
+
+ Parameters: {
+      “event_id”: ID of the event
+ }
+	
+**Expected Response When No Error:**
+
+    {
+      “id”:  ID of the event
+      “description”: Description of the sport type of the event
+      “text”: Discussions of the event
+                                       }
+                 
+**Responses:**
+
+    201:  "Discussion has been found and returned in the proper format"
+**Example Response:**
+
+
+	{
+                         "id": 1,
+                         "description": "Competitive and recreative sport opposing two teams, basketball is played on a court where two hoops are suspended in height at each extremity. With your team, your goal is to score points by throwing the ball into the basket. You will have to do some feints and dribble the ball to progress on the court and get as close as possible to the basket before throwing the ball. Can you jump high enough to make a dunker?",
+                         "text": "Hello how are you?",
+                        }
+     
+**Error responses**
+
+    400: "A problem related with database has occured." 
+    401: "Given event_id is wrong"
+
+
