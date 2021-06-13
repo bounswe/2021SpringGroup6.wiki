@@ -134,8 +134,9 @@ Spring Break
 * **Task 1**: Research on Frameworks, APIs etc. [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/54)   
    Type: Preperation   
    Details: We were expected to decide on which API endpoints we implement. Before that, we are expected to understand REST API architecture. So, I researhed REST API and collected some videos about it. I also had guess that we will use the most simple framework that we can use. So, I studied on flask and read the following contents:
-* [Create APIs with Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)   
-* [Python REST APIs With Flask, Connexion, and SQLAlchemy (Part 1)](https://realpython.com/flask-connexion-rest-api/)   
+   * [Create APIs with Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)   
+   * [Python REST APIs With Flask, Connexion, and SQLAlchemy (Part 1)](https://realpython.com/flask-connexion-rest-api/)   
+
    Duration: 3 hours   
 
 ## Week 10
@@ -143,10 +144,11 @@ Spring Break
 * **Task 1**: Study on Flask, APIs, and Database Systems   
    Type: Preperation   
    Details: We decided to use Flask. So, I should study on it. I also thougth that we will need to interact with databases. So, I decided to study on it also. Also I should finish my study on REST API. Here are the resources I used:
-* [Python REST APIs With Flask, Connexion, and SQLAlchemy (Part 2)](https://realpython.com/flask-connexion-rest-api-part-2/)
-* [REST API - 1](https://www.youtube.com/watch?v=HeXQ98sogs8)
-* [REST API - 2](https://www.youtube.com/watch?v=JYNYv8jJQTE)
-* [Flask](https://www.youtube.com/watch?v=PTZiDnuC86g&t=986s)
+   * [Python REST APIs With Flask, Connexion, and SQLAlchemy (Part 2)](https://realpython.com/flask-connexion-rest-api-part-2/)
+   * [REST API - 1](https://www.youtube.com/watch?v=HeXQ98sogs8)
+   * [REST API - 2](https://www.youtube.com/watch?v=JYNYv8jJQTE)
+   * [Flask](https://www.youtube.com/watch?v=PTZiDnuC86g&t=986s)   
+
    Duration: 3 hours   
 
 * **Task 2**: Review [Meeting 9](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1), [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/123)   
