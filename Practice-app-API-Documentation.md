@@ -1,8 +1,8 @@
 # API Documentation
 * [Event Related Endpoints](#event-related-endpoints)
   + [/api/v1.0/events POST - Create an Event](#apiv10events-post---create-an-event)
-  + [??](??)
-  + [??](??)
+  + [/api/v1.0/events GET - Display Events](#apiv10events-get---display-events)
+  + [/api/v1.0/events/<event_id>/interesteds POST - Post New Interested Into System](#apiv10eventsevent_idinterested-post---post-new-interested-into-system)
   + [/api/v1.0/events/<event_id> GET - Get an event with its id](#apiv10eventsevent_id-get---get-an-event-by-its-id)
   + [/api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event](#apiv10eventsevent_idspectators-post---add-a-spectator-to-an-event)
 * [Sport Related Endpoints](#sport-related-endpoints)
@@ -76,7 +76,7 @@ Example Response:
 }
 ```
 
-### /api/v1.0/events/ GET - Display Events
+### /api/v1.0/events GET - Display Events
 **Endpoint:** api/v1.0/events   
 **Method:** POST   
 **Authorization:** Not Needed   
@@ -87,7 +87,7 @@ Example Response:
 	“date_from”: Date string. Filters events before the given date. Format: YYYY-MM-DDTHH:HH   
 	“date_to”: Date string. Filters events after the given date. Format: YYYY-MM-DDTHH:HH   
 ```
-**Responses**   
+**Responses:**   
 **200**: “Events are fetched from database”   
 Returns an array of json objects.   
 ```
@@ -113,8 +113,8 @@ Returns an array of json objects.
 	“There is an error. Try later.”
 ```   
 
-### /api/v1.0/events/<event_id>/interested POST - Post New Interested Into System
-**Endpoint:** api/v1.0/events/<event_id>/interested   
+### /api/v1.0/events/<event_id>/interesteds POST - Post New Interested Into System
+**Endpoint:** api/v1.0/events/<event_id>/interesteds   
 **Method:** POST   
 **Authorization:** Not Needed   
 **Author:** Ekrem Yusuf Ekmekci     
@@ -127,7 +127,7 @@ Returns an array of json objects.
 ```
 { “user_id” : (integer) Id of the user that declares their interest }
 ```
-**Responses**   
+**Responses:**   
 **201**: “Interested user is inserted into database”   
 Returns the pair that was inserted into the database.   
 ```
