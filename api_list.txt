@@ -1,0 +1,51 @@
+initial
+
+badge: view / define new
+event: view / 
+event: define new / search by id / search by name / patch by location / add comment
+equipment: define new
+
+/api/v1.0/badges: get / post
+/api/v1.0/events/search: get / post
+/api/v1.0/events/<event id>: get
+/api/v1.0/equipments: post
+/api/v1.0/events/<event id>/comments: get / post
+_____________________________________________________________
+
+we should provide a functionality. our API should support get and post methods.
+this means that we should decide on simple functionalities and expect people to build their APIs accordingly.
+e.g. provide functionality of badges when a manager manages them. then the developer shoul build an API that fetches all (or some specific) badges from db, and also that inserts new badge into db
+an functionality when we view a person's profile is different. we should search person's gained badges. when we post a new badge to the person, badges in general is not changed. we will just put a new entry into our db.
+so, we should decide on the functionality first. then we should think about the structure of the db.
+
+my suggestion
+
+badge management system: view all / define new / patch by name or desc / delete by id or name
+
+
+events from home page (/events): view all / define new / search by (sth from use case diagram)
+
+
+equipment from home page (/equipments): view all / define new / search by (sth from use case diagram)
+
+
+*user from home page (/users): search by name / follow or unfollow (or block or unblock, you are more familiar with them)
+
+
+discussions from event page (events/?eventid/discussions): view all / post new / get a specfic one's content (this redirects us to 'events/?eventid/discussions/?discussionid')
+
+
+interesteds from event page (/events/?eventid/interesteds): view all (include max and other info) / declare interest
+
+
+person selection of event (/events/?eventid/interesteds): view all interesteds (or selecteds, not sure) / add a new participant
+
+
+specific discussion page (/events/?eventid/discussions/?discussionid): get all dialogue / send a message
+
+
+*this one is not appropriate. we should change it or find a new one. e.g. blocked users from a user's own profile page or a user's profile page (view all info / block or unblock)
+
+
+notes: if supporting get and post methods include not interacting with db, we can also build sign-in and sign-up pages. they would redirect sign-in/sign-up page when get method is called, they do not perform a fetch operation. post method interacts with db, on the other hand.
+
