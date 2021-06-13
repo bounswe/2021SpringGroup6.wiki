@@ -10,6 +10,8 @@
   + [/api/v1.0/badges/point GET - Getting a Badge Point by Name](#apiv10badgespoint-get---getting-a-badge-point-by-name)
 * [Discussion Related Endpoints](#discussion-related-endpoints)
   + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#apiv10eventsevent_iddiscussions-get---viewing-discussions-for-an-event)
+* [Equipment Related Endpoints](#equipment-related-endpoint)
+  + [/api/v1.0/equipments/ POST - Adding an Equipment](#apiv10equipments-post---adding-an-equipment)
 ## Event Related Endpoints
 
 ### /api/v1.0/events POST - Create an Event
@@ -294,4 +296,40 @@ Example Response:
 
     400: "A problem related with database has occured." 
     401: "Given event_id is wrong"
+
+## Equipment Related Endpoint
+### api/v1.0/equipments/ POST - Adding an Equipment
+**Endpoint:** api/v1.0/equipments/  
+**Method:** POST  
+**Authorization:** Not Needed   
+**Author:** Ömer Faruk Süve  
+
+ Parameters: {
+      “name”: Name of the equipment
+ }
+	
+**Expected Response When No Error:**
+
+    {
+      “id”:  ID of the equipment
+      “name”: Name of the equipment
+      “price”: Price of the equipment
+                                       }
+                 
+**Responses:**
+
+    201:  "Successfully added!"
+**Example Response:**
+
+
+{
+          "id": 1,
+          "name": "Ball",
+          "price": "10.0",
+}
+     
+**Error responses**
+
+    400: "A problem has occured." 
+    409: "Equipment already exists."
 
