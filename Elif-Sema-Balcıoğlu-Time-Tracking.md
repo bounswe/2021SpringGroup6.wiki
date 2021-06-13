@@ -354,3 +354,28 @@ Spring Break
 **Details:** With Berk, we deployed our application to AWS. He researched how to deploy and created an AWS account before the meeting, after making changes to make database volume which I searched before, we deployed our application.          
 **Duration:** 2 hours      
 **Type of Work:** Deployment     
+
+**Date:** 10.06.2021   
+**Task:** Wiki Documentation      
+**Details:** I created the Wiki page for API documentation and wrote the documentation for my endpoints. It can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Practice-app-API-Documentation).            
+**Duration:** 1 hour      
+**Type of Work:** Documentation   
+
+**Date:** 10.06.2021   
+**Task:** Group Report Submission      
+**Details:** It was the submission date for the group report. We met as a group and made changes to our report and made its final changes. Before the meeting I made sure that my documentation was correct.            
+**Duration:** 1 hour      
+**Type of Work:** Documentation   
+
+
+**Date:** 12.06.2021   
+**Task:** Individual M2 Report          
+**Details:** I added the code reviews I made for this project and API documentation parts to my individual report. I also wrote the code explanations for all code I wrote.              
+**Duration:** 2 hours      
+**Type of Work:** Documentation   
+
+**Date:** 13.06.2021   
+**Task:** Individual M2 Report          
+**Details:** I added the pull requests, screenshots and made final changes on my report.                 
+**Duration:** 2 hours      
+**Type of Work:** Documentation   
