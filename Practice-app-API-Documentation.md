@@ -7,7 +7,8 @@
   + [/api/v1.0/sports GET - Basic Filtering Of Sports](#apiv10sports-get---basic-filtering-of-sports)
 * [Badge Related Endpoints](#badge-related-endpoints)
   + [/api/v1.0/badges POST - Create a Badge](#apiv10badges-post---create-a-badge)
-  + [/api/v1.0/badges/point GET - Getting a Badge Point by Name](#apiv10badgespoint-get---getting-a-badge-point-by-name)
+  + [/api/v1.0/badges/point GET - Getting a Badge Point by Name](#apiv10badgespoint-get---getting-a-badge-point-by-name)  
+  + [/api/v1.0/show_badges GET - Show All Badges](#apiv10show_badge-get---showing-all-badges)
 * [Discussion Related Endpoints](#discussion-related-endpoints)
   + [/api/v1.0/events/<event_id>/discussions GET - View Discussions For An Event](#apiv10eventsevent_iddiscussions-get---viewing-discussions-for-an-event)
 * [Equipment Related Endpoints](#equipment-related-endpoint)
@@ -259,7 +260,41 @@ Example Response:
 }
 ```
 **400:**"No badge with this name."  
-**503:**"Error Occured, Try Again Later" 
+**503:**"Error Occured, Try Again Later"  
+
+
+### api/v1.0/show_badge GET - Showing All Badges  
+**Endpoint:** /show_badge  
+         **Method:** Get  
+         **Authorization:** Not Needed  
+         **Author:** İbrahim Melih Aktaş  
+         **Parameters:** -  
+                   Expected Response When No Error: 
+```
+{
+               "badgeID": Name of the badge.,  
+               "control": Decides whether HTML should show badges or not,  
+               "dog_photos": Cat photo from the RandomCat API,  
+               "name": Name of the badge.,  
+               "point": Point of the badge,  
+               "symbol": It is a URL for the symbol picture of the badge. 
+} 
+```
+  
+**Responses:**    
+**200:**  "All badges are retrieved."  
+Example Response:
+```  
+{
+               "badgeID": 5,  
+               "control": true,  
+               "dog_photos": "https://i.thatcopy.pw/cat/H20brn4.jpg",  
+               "name": "Best Scorer",  
+               "point": 3,  
+               "Symbol": "https://www.wikihow.com/images_en/thumb/d/db/Get-the-URL-for-Pictures-Step-2-Version-6.jpg/v4-460px-Get-the-URL-for-Pictures-Step-2-Version-6.jpg.webp"
+} 
+```
+
 
 ## Discussion Related Endpoints
 ### api/v1.0/events/<event_id>/discussions GET - Viewing Discussions For An Event
