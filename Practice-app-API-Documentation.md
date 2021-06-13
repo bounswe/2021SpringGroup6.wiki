@@ -1,6 +1,8 @@
 # API Documentation
 * [Event Related Endpoints](#event-related-endpoints)
   + [/api/v1.0/events POST - Create an Event](#apiv10events-post---create-an-event)
+  + [??](??)
+  + [??](??)
   + [/api/v1.0/events/<event_id> GET - Get an event with its id](#apiv10eventsevent_id-get---get-an-event-by-its-id)
   + [/api/v1.0/events/<event_id>/spectators POST - Add a spectator to an event](#apiv10eventsevent_idspectators-post---add-a-spectator-to-an-event)
 * [Sport Related Endpoints](#sport-related-endpoints)
@@ -73,6 +75,76 @@ Example Response:
               "error": "Service Unavailable"
 }
 ```
+
+### /api/v1.0/events/ GET - Display Events
+**Endpoint:** api/v1.0/events   
+**Method:** POST   
+**Authorization:** Not Needed   
+**Author:** Ekrem Yusuf Ekmekci     
+**Query Parameters:**   
+```        “name”: String that is searched in the event title   
+        “sport”: Sport id that represents sport type. Between 102-120   
+	“date_from”: Date string. Filters events before the given date. Format: YYYY-MM-DDTHH:HH   
+	“date_to”: Date string. Filters events after the given date. Format: YYYY-MM-DDTHH:HH   
+```
+**Responses**   
+**200**: “Events are fetched from database”   
+Returns an array of json objects.   
+```
+	[{
+		“Creator_name”: (string) Full name of the creator. Random value for every call.
+		"creator_user”: (integer) User id of the creator.
+		“date”: (string) Date of the event. Format is YYYY-MM-DDTH:HH
+		“Entered_address”: (string) Address entered by the creator.
+		“formatted_address”: (string) Formatted address returned by google api. Takes entered address as input.
+		“id” : (integer) Id of the event
+		“latitude” : (number) Latitude of the event. Based on the formatted address.
+		“longitude” : (number) Longitude of the event. Based on the formatted address.
+		“name” : (string) Event description entered by the creator.
+		“sport” : (integer) Sport type represented as a number. Corresponds to a string in another table.
+	}]
+```   
+**400**: Error. Single generic message    
+```
+	“Properties can not be fetched from database.”
+```   
+**503**: Unexpected. Single generıc message   
+```
+	“There is an error. Try later.”
+```   
+
+### /api/v1.0/events/<event_id>/interested POST - Post New Interested Into System
+**Endpoint:** api/v1.0/events/<event_id>/interested   
+**Method:** POST   
+**Authorization:** Not Needed   
+**Author:** Ekrem Yusuf Ekmekci     
+**Paremeters:**  
+- Path Parameter
+```
+<event_id>: (integer) Id of the event that the user is interested in.
+```
+- Body Parameter
+```
+{ “user_id” : (integer) Id of the user that declares their interest }
+```
+**Responses**   
+**201**: “Interested user is inserted into database”   
+Returns the pair that was inserted into the database.   
+```
+	{
+		“event_id” : (integer) Id of the event that the user is interested in.
+		“user_id” : (integer) Id of the user that declares their interest.
+	}
+```   
+**400**: Error. Single generic message    
+```
+	“Properties can not be inserted into database.”
+```   
+**503**: Unexpected. Single generıc message   
+```
+	“There is an error. Try later.”
+``` 
+
 ### /api/v1.0/events/<event_id> GET - Get an event by its id
 **Endpoint:** api/v1.0/events/<event_id> 
 **Method:**  GET   
