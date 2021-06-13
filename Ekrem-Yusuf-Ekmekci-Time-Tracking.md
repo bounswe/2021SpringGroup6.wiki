@@ -118,3 +118,56 @@
 
    Duration: 2,5 hours
    
+## Week 7
+
+* **Task 1**: Lorem ipsum   
+   Type:    
+   Details:   
+   Duration: 
+
+## Week 8
+
+Spring Break
+
+## Week 9
+
+* **Task 1**: Research on Frameworks, APIs etc. [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/54)   
+   Type: Preperation   
+   Details: We were expected to decide on which API endpoints we implement. Before that, we are expected to understand REST API architecture. So, I researhed REST API and collected some videos about it. I also had guess that we will use the most simple framework that we can use. So, I studied on flask and read the following contents:
+- [Create APIs with Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)   
+- [Python REST APIs With Flask, Connexion, and SQLAlchemy (Part 1)](https://realpython.com/flask-connexion-rest-api/)
+
+   Duration: 3 hours   
+
+## Week 10
+
+* **Task 1**: Study on Flask, APIs, and Database Systems   
+   Type: Preperation   
+   Details: We decided to use Flask. So, I should study on it. I also thougth that we will need to interact with databases. So, I decided to study on it also. Also I should finish my study on REST API. Here are the resources I used:
+- [Python REST APIs With Flask, Connexion, and SQLAlchemy (Part 2)](https://realpython.com/flask-connexion-rest-api-part-2/)
+- [REST API - 1](https://www.youtube.com/watch?v=HeXQ98sogs8)
+- [REST API - 2](https://www.youtube.com/watch?v=JYNYv8jJQTE)
+- [Flask](https://www.youtube.com/watch?v=PTZiDnuC86g&t=986s)
+   Duration: 3 hours   
+
+* **Task 2**: Review [Meeting 9](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1), [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/123)   
+   Type: Meeting   
+   Details: I could not attend meeting 9. So, I should review the meeting notes and provide some feedback to my teammates. I did it and it turns out that some of my friends did not understand REST API architecture. So, I gave my feedback on the initial structure and we decided to meet again. Then we discussed and converted the structure into a more RESTful one. I also suggested a list of endpoints. Here is my [feedback](api_list.txt).  
+   Duration: 1 hour
+
+* **Task 3**: Attend meeting to decide on new API structure   
+   Type: Meeting   
+   Details: As mentioned in task 2, we decided to meet again and discuss about API structure. I used my previous experience and my [feedback file](api_list.txt) in that meeting. I convinced my friends about the proper usege of REST API. We also decided to use relational database for that project. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.2)    
+   Duration: 80 minutes
+
+## Week 11
+
+* **Task 1**: Watch Git PS recordings   
+   Type: Preperation   
+   Details: I watched git ps recordings before I used git and pull requests.   
+   Duration: 2 hours   
+
+* **Task 2**: Lorem ipsum   
+   Type:    
+   Details:    
+   Duration:     
