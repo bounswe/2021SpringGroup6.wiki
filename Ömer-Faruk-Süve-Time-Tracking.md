@@ -214,7 +214,7 @@ Spring Break
 
 * **Date:** 10.06.2021  
 **Task:** Project Plan  
-**Details:** I prepared the Project Plan of Practice-app and updated it properly.  
+**Details:** I prepared the Project Plan of the app which is mentioned in [this issue](https://github.com/bounswe/2021SpringGroup6/issues/117). I updated it properly.  
 **Duration:** 4 hour  
 **Type of Work:** Documentation  
 
