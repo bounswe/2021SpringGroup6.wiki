@@ -72,10 +72,8 @@
 **Date:** 18.04.2021  
 **Type:** Requirements  
 **Task:** Meeting for Mock-ups  
-**Details:** We did a Zoom meeting with Elif Sema Balcıoğlu and made the necessary changes to the mock-ups we have prepared on the previous meeting in accordance with the discussion made in the customer meeting on 17.04.2021. The updates are clarifying and removing some of the requirements and adding the "map" feature to search. We did the "sending request to attend an event" mock-up for the Mobile as well.
-17.04.2021
-- [Send request to attend an event mock-up - Mobile](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mobile-mock-up)  
-
+**Details:** We did a Zoom meeting with Elif Sema Balcıoğlu and made the necessary changes to the mock-ups we have prepared on the previous meeting in accordance with the discussion made in the customer meeting on 17.04.2021. The updates are clarifying and removing some of the requirements and adding the "map" feature to search. We did the "sending request to attend an event" mock-up for the Mobile as well.   
+- [Send request to attend an event mock-up - Mobile](https://github.com/bounswe/2021SpringGroup6/wiki/Send-request-to-attend-an-event-website-mobile-mock-up)    
 **Duration:** 2.5 hours   
 
 
@@ -130,14 +128,90 @@ SPRING BREAK
 **Date:** 23.05.2021      
 **Type:** Research 
 **Task:** Research about web development
-**Details:** I have done a general research about web development and watched this [video](https://www.youtube.com/watch?v=VfGW0Qiy2I0)  
+**Details:** I have done a general research about web and web development, read some articles and watched this [video](https://www.youtube.com/watch?v=VfGW0Qiy2I0)  
 **Duration:** 3 hours 
 
-**Date:** 24.05.2021      
-**Type:** Studying  
-**Task:** Studying Flask 
-**Details:** As have decided that we will be working with Flask for the project, I started studying Flask and watched this [video](https://www.youtube.com/watch?v=Z1RJmh_OqeA)  
-**Duration:** 1 hour     
+**Date:** 24.05.2021        
+**Type:** Studying    
+**Task:** Studying Flask   
+**Details:** As have decided that we will be working with Flask for the project, I started studying Flask and watched this [video](https://www.youtube.com/watch?v=Z1RJmh_OqeA)   
+**Duration:** 1 hour 
+
+**Date:** 24.05.2021          
+**Type:** Studying       
+**Task:** Studying Flask     
+**Details:** I studied Flask from [here](https://www.tutorialspoint.com/flask/index.htm) and read the Flask documentation. Link is https://flask.palletsprojects.com/en/2.0.x/   
+**Duration:** 3 hours 
+
+# 10th Week
+**Date:** 27.05.2021          
+**Type:** Research      
+**Task:** Research about RESTful APIs      
+**Details:** I did a research and learnt about RESTful APIs.    
+**Duration:** 3 hours    
+
+**Date:** 27.05.2021          
+**Type:** Research     
+**Task:** Research about RESTful APIs     
+**Details:** I watched this [video](https://www.youtube.com/watch?v=GMppyAPbLYk) which teaches how to build a RESTful API with Flask.  
+**Duration:** 2 hours 
+
+# 11th Week
+**Date:** 02.06.2021          
+**Type:** Implementation      
+**Task:** Implementing the API functionality    
+**Details:** I started to implement the API functionality assigned to me, which is getting an event by its id. Here is the related issue : https://github.com/bounswe/2021SpringGroup6/issues/65  
+**Duration:** 3 hours 
+
+**Date:** 02.06.2021            
+**Type:** Research        
+**Task:** Research for an external API     
+**Details:** I searched for an API which gives the weather information about a location, whose latitude and longitude(coordinates) are given. I have found OpenWeatherAPI and read its [API documentation](https://openweathermap.org/current). I tested the API on Postman with different parameters.   
+**Duration:** 2 hours        
+
+**Date:** 03.06.2021             
+**Type:** Learning        
+**Task:** Learning Git    
+**Details:** I watched the ps videos about Git, since I was not able to attend them in real time.   
+**Duration:** 2 hours      
+
+**Date:** 04.06.2021            
+**Type:** Implementation        
+**Task:** Implementing the API functionality    
+**Details:** I continued implementing the API functionality of "getting an event by its id". I started to code the front end part of this functionality.   
+**Duration:** 1,5 hours   
+
+**Date:** 07.06.2021            
+**Type:** Learning        
+**Task:** Learning how to document with Swagger     
+**Details:** I have learnt how to use Swagger to document a RESTful API. I read its [documentation](https://swagger.io/docs/specification/about/)   
+**Duration:** 1,5 hours   
+
+**Date:** 07.06.2021             
+**Type:** Implementation, Documentation         
+**Task:** Implementing the API functionality      
+**Details:** I finished implementing the API functionality of "getting an event by its id" and also its front-end part. I added the Swagger documentation of it. I created a [pull request](https://github.com/bounswe/2021SpringGroup6/pull/85/)   
+**Duration:** 3 hours    
+
+# 12th Week  
+**Date:** 08.06.2021               
+**Type:** Learning      
+**Task:** Learning Unit tests  
+**Details:** I have studied what unit testing is and how it is done in Python. I have watched this [video](https://www.youtube.com/watch?v=6tNS--WetLI)   
+**Duration:** 1,5 hours    
+
+**Date:** 08.06.2021              
+**Type:** Implementation      
+**Task:** Writing unit tests   
+**Details:** I wrote the unit tests for the API functionality of "getting an event by its id".Here is the related [issue](https://github.com/bounswe/2021SpringGroup6/issues/88)
+**Duration:** 2 hours    
+
+
+
+
+
+
+      
 
  
 
