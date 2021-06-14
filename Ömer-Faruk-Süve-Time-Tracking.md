@@ -160,17 +160,17 @@ Spring Break
 **Duration:** 1 hour    
 **Type of Work:** Research and Study 
 
-* **Date:** 25.05.2021    
+* **Date:** 26.05.2021    
 **Task:** Research on creating UI  
 **Details:** Studied and learned the fundamentals of HTML and its usage.  
 **Duration:** 2 hours    
 **Type of Work:** Research and Study  
 
-* **Date:** 1.06.2021  
-**Task:** Start Implementing API functionality  
-**Details:** I created the User and Equipment model for database.  
+* **Date:** 30.05.2021  
+**Task:** Start Implementing API  
+**Details:** I thought what models I need and properly created the User and Equipment models.  
 **Duration:** 1 hour  
-**Type of Work:** Implementation  
+**Type of Work:** Study  
 
 # Week 11
 
