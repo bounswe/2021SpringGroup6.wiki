@@ -168,31 +168,31 @@ Spring Break
 
 * **Date:** 1.06.2021  
 **Task:** Start Implementing API functionality  
-**Details:** I created the Equipment model for database.  
+**Details:** I created the User and Equipment model for database.  
 **Duration:** 1 hour  
 **Type of Work:** Implementation  
 
 # Week 11
 
-* **Date:** 29.05.2021  
+* **Date:** 1.06.2021  
+**Task:** Opening a Branch   
+**Details:**  I created a branch for auth and equipments together for doing my tasks seperately.  
+**Duration:** 30 minutes  
+**Type of Work:** Task   
+
+* **Date:** 1.06.2021  
 **Task:** Practice-app Authentication  
 **Details:**  I have implemented the authentication for the app.  
-**Duration:** 3 hour  
+**Duration:** 5 hour  
 **Type of Work:** Task   
 
-* **Date:** 29.05.2021  
+* **Date:** 3.06.2021  
 **Task:** Practice-app Equipment Post  
 **Details:**  I have implemented the endpoint for equipment posting for the app.  
-**Duration:** 4 hour  
+**Duration:** 5 hour  
 **Type of Work:** Task   
 
-* **Date:** 29.05.2021  
-**Task:** Practice-app Equipment Post Unittest  
-**Details:**  I have implemented the tests for equipment posting.  
-**Duration:** 3 hour  
-**Type of Work:** Task  
-
-* **Date:** 5.06.2021   
+* **Date:** 4.06.2021   
 **Task:** Create Pull Request   
 **Details:** After finishing my part, I created a [pull request](https://github.com/bounswe/2021SpringGroup6/pull/71) and asked for review.      
 **Duration:** 3 hours   
@@ -205,6 +205,12 @@ Spring Break
 **Type of Work:** Documentation
 
 # Week 12
+
+* **Date:** 9.06.2021  
+**Task:** Equipment Post Unit test  
+**Details:**  I have implemented the unit tests for equipment posting.  
+**Duration:** 3 hour  
+**Type of Work:** Task  
 
 * **Date:** 10.06.2021  
 **Task:** Project Plan  
