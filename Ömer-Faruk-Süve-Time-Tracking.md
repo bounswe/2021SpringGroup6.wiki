@@ -142,13 +142,13 @@ Spring Break
 
 * **Date:** 20.05.2021  
 **Task:** Back-end Meeting for Practice App  
-**Details:**  We have made a meeting for deciding what we should do about the Back-end part of the Practice App.  
+**Details:**  We have made a meeting for deciding what we should do about the Back-end part of the Practice App. [Meeting Notes](https://github.com/bounswe/2021SpringGroup6/wiki/Back-End-Meeting-1)  
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 20.05.2021  
 **Task:** Research on Restful API and Flask  
-**Details:**  I reserched the Restful API concepts and how to implement it with Flask.  
+**Details:**  I reserched the Restful API concepts and how to implement it with Flask. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/54)  
 **Duration:** 3 hour  
 **Type of Work:** Research  
 
@@ -182,13 +182,13 @@ Spring Break
 
 * **Date:** 1.06.2021  
 **Task:** Practice-app Authentication  
-**Details:**  I have implemented the authentication for the app.  
+**Details:**  I have implemented the authentication for the app. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/61)  
 **Duration:** 5 hour  
 **Type of Work:** Task   
 
 * **Date:** 3.06.2021  
 **Task:** Practice-app Equipment Post  
-**Details:**  I have implemented the endpoint for equipment posting for the app.  
+**Details:**  I have implemented the endpoint for equipment posting for the app.  [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/55)  
 **Duration:** 5 hour  
 **Type of Work:** Task   
 
@@ -208,7 +208,7 @@ Spring Break
 
 * **Date:** 9.06.2021  
 **Task:** Equipment Post Unit test  
-**Details:**  I have implemented the unit tests for equipment posting.  
+**Details:**  I have implemented the unit tests for equipment posting. [Related Issue](https://github.com/bounswe/2021SpringGroup6/issues/89)  
 **Duration:** 3 hour  
 **Type of Work:** Task  
 
