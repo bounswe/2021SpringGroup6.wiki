@@ -147,12 +147,32 @@ Spring Break
 **Type of Work:** Requirements and Documentation  
 
 * **Date:** 20.05.2021  
-**Task:** Research on Restful API and Flask
+**Task:** Research on Restful API and Flask  
 **Details:**  I reserched the Restful API concepts and how to implement it with Flask.  
 **Duration:** 3 hour  
 **Type of Work:** Research  
 
 # Week 10
+
+* **Date:** 25.05.2021    
+**Task:** More Research on Restful API   
+**Details:** Studied and learned the fundamentals of Restful APIs.  
+**Duration:** 1 hour    
+**Type of Work:** Research and Study 
+
+* **Date:** 25.05.2021    
+**Task:** Research on creating UI  
+**Details:** Studied and learned the fundamentals of HTML and its usage.  
+**Duration:** 2 hours    
+**Type of Work:** Research and Study  
+
+* **Date:** 1.06.2021  
+**Task:** Start Implementing API functionality  
+**Details:** I created the Equipment model for database.  
+**Duration:** 1 hour  
+**Type of Work:** Implementation  
+
+# Week 11
 
 * **Date:** 29.05.2021  
 **Task:** Practice-app Authentication  
@@ -172,7 +192,11 @@ Spring Break
 **Duration:** 3 hour  
 **Type of Work:** Task  
 
-# Week 11
+* **Date:** 5.06.2021   
+**Task:** Create Pull Request   
+**Details:** After finishing my part on the project, I created a (pull request)[https://github.com/bounswe/2021SpringGroup6/pull/66] and asked for review.      
+**Duration:** 3 hours   
+**Type of Work:** Implementation  
 
 * **Date:** 5.06.2021  
 **Task:** Practice-app Documentations  
@@ -187,3 +211,21 @@ Spring Break
 **Details:** I prepared the Project Plan of Practice-app and updated it properly.  
 **Duration:** 4 hour  
 **Type of Work:** Documentation  
+
+* **Date:** 10.06.2021  
+**Task:** Group Report  
+**Details:** The submission for the group report. We submitted our final M2 report as a group.  
+**Duration:** 1 hour  
+**Type of Work:** Documentation  
+
+* **Date:** 13.06.2021   
+**Task:** Individual Report  
+**Details:** I added screeshoots of the the code reviews and API documentation parts to my individual report. I wrote the code explanations my code.              
+**Duration:** 2 hours      
+**Type of Work:** Documentation   
+
+* **Date:** 13.06.2021   
+**Task:** Individual Report  
+**Details:** I added the pull requests, screenshots and made final changes on my report.                 
+**Duration:** 2 hours      
+**Type of Work:** Documentation 
