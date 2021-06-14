@@ -153,12 +153,14 @@ Spring Break
 
 * **Task 2**: Review [Meeting 9](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.1), [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/123)   
    Type: Meeting   
-   Details: I could not attend meeting 9. So, I should review the meeting notes and provide some feedback to my teammates. I did it and it turns out that some of my friends did not understand REST API architecture. So, I gave my feedback on the initial structure and we decided to meet again. Then we discussed and converted the structure into a more RESTful one. I also suggested a list of endpoints. Here is my [feedback](api_list.txt).  
+   Details: I could not attend meeting 9. So, I should review the meeting notes and provide some feedback to my teammates. I did it and it turns out that some of my friends did not understand REST API architecture. So, I gave my feedback on the initial structure and we decided to meet again. Then we discussed and converted the structure into a more RESTful one. I also suggested a list of endpoints. Here is my [feedback](api_list.txt).   
+
    Duration: 1 hour
 
 * **Task 3**: Attend meeting to decide on new API structure   
    Type: Meeting   
    Details: As mentioned in task 2, we decided to meet again and discuss about API structure. I used my previous experience and my [feedback file](api_list.txt) in that meeting. I convinced my friends about the proper usege of REST API. We also decided to use relational database for that project. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.2)    
+
    Duration: 80 minutes
 
 ## Week 11
@@ -168,7 +170,93 @@ Spring Break
    Details: I watched git ps recordings before I used git and pull requests.   
    Duration: 2 hours   
 
-* **Task 2**: Lorem ipsum   
-   Type:    
-   Details:    
-   Duration:     
+* **Task 2**: Implement events page and events get endpoint [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/76) and [here](https://github.com/bounswe/2021SpringGroup6/issues/77)   
+   Type: Implementation   
+   Details: We planned to meet on June 5th. Before that, we should study and started implementing the parts assigned earlier. I used Elif Sema's prototype. She implemented db model and initiates the app. So, I built my part on it.   
+   * I started building server part assuming all database aperations are done in API. We used Jinja templates and passed the parameters coming from API call. Server part also handles form posts from frontend. It does it by converting form parameters into query parameters for an API call. It then takes the returned object and renders it via jinja
+   * We met between 10:00-11:00. We talked about what we have done and planned helping program in case of any struggles.
+   * API that I built handles GET requests. It takes optional query parameters and executes sql query accordingly. Then it returns the objects fetched from database.
+   * I had difficulties implementing appropriate sql query with sqlalchemy. It takes a long time. I also had struggle to convert fetched rows into json objects. These glitches made me spent a lot more time than expected.
+   * Corresponding pull request can be found [here](https://github.com/bounswe/2021SpringGroup6/pull/75).    
+
+   Duration: 10 hours    
+
+## Week 12
+
+* **Task 1**: Fix code after code review   
+   Type: Implementation   
+   Details: I got review for my code, which is about events in general. Then I fixed some part of it. Related code and pull request can be found [here](https://github.com/bounswe/2021SpringGroup6/pull/111).   
+   Duration: 2 hours   
+
+* **Task 2**: Research on unit tests and flasgger. Then implement doc and test files   
+   Type: Documentation   
+   Details: I watched [this](https://www.youtube.com/watch?v=6tNS--WetLI) video on youtube, read swagger documentations, and flasgger documentations.   
+   Duration: 2,5 hours    
+
+* **Task 3**: Built API that handles post requests for declaring interest into an event [Issue Here](https://github.com/bounswe/2021SpringGroup6/issues/78)   
+   Type: Implementation   
+   Details: I learnt that I shoul build an API that handles post requests. So, I decided to built an API that serves for users when they want to declare interest into an event.
+   * I decided not to add a frontend page. API is used only by directly requesting it.
+   * I used my previous knowledge on APIs and built this part easily
+   * Code and pull request can be found [here](https://github.com/bounswe/2021SpringGroup6/pull/93).    
+
+   Duration: 1,5 hours    
+
+* **Task 4**: Fix your code and write documentation and test files Issues are [here 1](https://github.com/bounswe/2021SpringGroup6/issues/79), [here 2](https://github.com/bounswe/2021SpringGroup6/issues/78).    
+   Type: Implementation   
+   Details: I used what I had just learnt in this part 
+   * I first reviewed my code and changed some parts
+   * I split my code into functions so that I can test some part of it explicitly
+   * I accidentally built an entire API documentation with swagger online editor. Then I changed it so that it fits flasgger.
+   * I built my tests with the help of video that I just watched. Thinking about cases and writing them was a bit boring.  
+   * Code and pull request can be found [here](https://github.com/bounswe/2021SpringGroup6/pull/93).   
+
+   Duration: 4 hours    
+
+* **Task 5**: Meet with assistant to review the work done    
+   Type: Meeting   
+   Details: We met with our teaching assistant and took feedback. We learnt new things and understand what we are expected to do more deeply. After that, we assigned ourselves new API endpoints and started building them.  
+   Duration: 2 hours    
+
+* **Task 6**: Meet with assistant to review the work done    
+   Type: Meeting   
+   Details: We met with our teaching assistant to get final review and feedback about our project. We were proud of our work and it was a nice meeting.  
+   Duration: 1 hour   
+
+* **Task 7**: Watch Docker PS recordings    
+   Type: Preperation   
+   Details: Before dockerization and deployment, we should gain knowledge about them. So, we should watch them.  
+   Duration: 2 hours   
+
+* **Task 8**: Contribute group report    
+   Type: Documentation   
+   Details: After deployment, we started writing our document. In the meeting that I could not attend, people shared the tasks but not started when I looked at the link ([here](https://docs.google.com/document/d/18h_tSLL-ozRxbWTddxjbscwqDCv9LiqVZV7egKG3mhk/)). I did not read the meeting notes and started writing the parts that are assigned to others. This, next day, returned me as less work assigned. The following part does not represent my initial work. It represents my work as a whole, a two days period.
+   * Added summary of the project. It is deployed neary as it was.
+   * Added code and documentation of my API. Can be found in the document.
+   * Described the functionality of the project. Elif Sema added list of pages, other work belongs to me.
+   * Wrote first half of the part relatad to challenges we faced. Musa wrote the second half.
+   * Wrote evaluations of tools part with Berk and Elif Sema. He initiated and built the srtucture, I improved it and Elif Sema finalized it.
+   * Added personal effort part. More than one page. Wow
+   * Added info about the code to the second document. It was used for specifying our efforts.
+   * Related issues can be found [here](https://github.com/bounswe/2021SpringGroup6/issues/98), and [here](https://github.com/bounswe/2021SpringGroup6/issues/126).   
+
+   Duration: 4 hours   
+
+* **Task 9**: Group report submission    
+   Type: Documentation   
+   Details: We met and prepared the final product for our documentation. Reviewed document and converted it to pdf, zipped code and submitted it. 
+   * You can find our document [here](https://github.com/bounswe/2021SpringGroup6/blob/master/deliverables/M2_Report_Group6.pdf).
+   * There is also another document that represents other content. It was also submitted to moodle. You can find it [here](https://docs.google.com/document/d/1AqHKDrIQRCzZeOZzbXtqy4JQaB8zT4FBD7-xHyIyZXk/edit).  
+
+   Duration: 1 hour   
+
+* **Task 10**: Personal Report    
+   Type: Documentation   
+   Details: We are expected to document our personal efforts. So I wrote the following:
+   * Executive Summary: I summarized our project briefly.
+   * Code documentation: I used the part that I prepared for group report. I also added some part for server because it was not requested in group report.
+   * Code reviews: I commented on each code review I gave and took. It was a nice I think.
+   * Issue: I wrote all issues regarding me. By doing that, I also have the opportunity see my work in an organized format. 
+   * The report can be found via moodle. I did not upload it through internet. You can find related issue [here](https://github.com/bounswe/2021SpringGroup6/issues/97).   
+
+   Duration: 6 hours   
