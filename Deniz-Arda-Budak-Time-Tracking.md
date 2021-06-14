@@ -125,23 +125,23 @@ SPRING BREAK
 
 # 9th Week
 
-**Date:** 23.05.2021      
-**Type:** Research 
-**Task:** Research about web development
-**Details:** I have done a general research about web and web development, read some articles and watched this [video](https://www.youtube.com/watch?v=VfGW0Qiy2I0)  
-**Duration:** 3 hours 
+**Date:** 23.05.2021         
+**Type:** Research    
+**Task:** Research about web development   
+**Details:** I have done a general research about web and web development, read some articles and watched this [video](https://www.youtube.com/watch?v=VfGW0Qiy2I0).      
+**Duration:** 3 hours    
 
-**Date:** 24.05.2021        
-**Type:** Studying    
-**Task:** Studying Flask   
-**Details:** As have decided that we will be working with Flask for the project, I started studying Flask and watched this [video](https://www.youtube.com/watch?v=Z1RJmh_OqeA)   
-**Duration:** 1 hour 
-
-**Date:** 24.05.2021          
+**Date:** 24.05.2021           
 **Type:** Studying       
 **Task:** Studying Flask     
+**Details:** As have decided that we will be working with Flask for the project, I started studying Flask and watched this [video](https://www.youtube.com/watch?v=Z1RJmh_OqeA)      
+**Duration:** 1 hour    
+
+**Date:** 24.05.2021            
+**Type:** Studying          
+**Task:** Studying Flask       
 **Details:** I studied Flask from [here](https://www.tutorialspoint.com/flask/index.htm) and read the Flask documentation. Link is https://flask.palletsprojects.com/en/2.0.x/   
-**Duration:** 3 hours 
+**Duration:** 3 hours    
 
 # 10th Week
 **Date:** 27.05.2021          
