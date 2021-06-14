@@ -176,7 +176,7 @@ Spring Break
 
 * **Date:** 1.06.2021  
 **Task:** Opening a Branch   
-**Details:**  I created a branch for auth and equipments together for doing my tasks seperately.  
+**Details:**  I created a [branch](https://github.com/bounswe/2021SpringGroup6/tree/auth-and-equipments) for auth and equipments together in order to do my tasks seperately.  
 **Duration:** 30 minutes  
 **Type of Work:** Task   
 
