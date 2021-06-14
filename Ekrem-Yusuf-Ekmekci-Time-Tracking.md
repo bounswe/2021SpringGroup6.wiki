@@ -120,10 +120,28 @@
    
 ## Week 7
 
-* **Task 1**: Lorem ipsum   
-   Type:    
-   Details:   
-   Duration: 
+* **Task 1**: Meet with teammates in order to share tasks   
+   Type: Meeting   
+   Details: We discussed on Milestone and shared tasks. We decided to fill a google docs file with our related parts. We would simply copy and paste the work done so far.
+   * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.1)   
+ 
+   Duration: 80 minutes   
+
+* **Task 2**: Prepare summary of work done and contribute project report   
+   Type: Documenatation   
+   Details: I wrote what I had done so far. I also review project plan that was prapared. Then I added some parts related to from the current time to the end of the semester.
+   * [Document](https://docs.google.com/document/d/1g6cSiQ7UHDNslDwgD0DMwbab1fl37HyK5KW6-tjY7CM/edit#heading=h.4w1of9qmfjtg)
+   * [Project Plan](https://github.com/bounswe/2021SpringGroup6/blob/master/deliverables/M1-Group6.pdf)
+
+   Duration: 80 minutes  
+
+
+* **Task 1**: Meet with teammates to finalize the documents   
+   Type: Meeting   
+   Details: We met and finalized the work. Converted doc into pdf, added project plan, and reviewed all of them
+   * [Meeting notes](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-7.2)   
+ 
+   Duration: 1,5 hour   
 
 ## Week 8
 
