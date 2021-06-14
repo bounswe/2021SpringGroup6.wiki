@@ -117,8 +117,8 @@
 # 7th Week
 
 **Date:** 07.05.2021    
-**Type:** Preparing the project plan for the next semester(CMPE 451)   
-**Task:** Planning  
+**Type:** Planning  
+**Task:** Preparing the project plan for the next semester(CMPE 451)  
 **Details:** With İbrahim Melih Aktaş, we arranged a Zoom meeting and prepared the project plan of the next semester on Project Libre together.  
 **Duration:** 4 hours  
 
@@ -127,5 +127,18 @@ SPRING BREAK
 
 # 9th Week
 
+**Date:** 23.05.2021      
+**Type:** Research 
+**Task:** Research about web development
+**Details:** I have done a general research about web development and watched this [video](https://www.youtube.com/watch?v=VfGW0Qiy2I0)  
+**Duration:** 3 hours 
+
+**Date:** 24.05.2021      
+**Type:** Studying  
+**Task:** Studying Flask 
+**Details:** As have decided that we will be working with Flask for the project, I started studying Flask and watched this [video](https://www.youtube.com/watch?v=Z1RJmh_OqeA)  
+**Duration:** 1 hour     
+
+ 
 
  
