@@ -136,6 +136,9 @@
 **Type of Work:** Requirements and Documentation  
 
 # Week 8
+Spring Break
+
+# Week 9
 
 * **Date:** 20.05.2021  
 **Task:** Back-end Meeting for Practice App  
@@ -143,7 +146,13 @@
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 9
+* **Date:** 20.05.2021  
+**Task:** Research on Restful API and Flask
+**Details:**  I reserched the Restful API concepts and how to implement it with Flask.  
+**Duration:** 3 hour  
+**Type of Work:** Research  
+
+# Week 10
 
 * **Date:** 29.05.2021  
 **Task:** Practice-app Authentication  
@@ -151,14 +160,30 @@
 **Duration:** 3 hour  
 **Type of Work:** Task   
 
-* **Date:** 2.06.2021  
+* **Date:** 29.05.2021  
 **Task:** Practice-app Equipment Post  
 **Details:**  I have implemented the endpoint for equipment posting for the app.  
 **Duration:** 4 hour  
 **Type of Work:** Task   
 
-* **Date:** 5.06.2021  
+* **Date:** 29.05.2021  
 **Task:** Practice-app Equipment Post Unittest  
 **Details:**  I have implemented the tests for equipment posting.  
 **Duration:** 3 hour  
 **Type of Work:** Task  
+
+# Week 11
+
+* **Date:** 5.06.2021  
+**Task:** Practice-app Documentations  
+**Details:** I have implemented documentation files for auth and equipment using swagger.  
+**Duration:** 3 hour  
+**Type of Work:** Documentation
+
+# Week 12
+
+* **Date:** 10.06.2021  
+**Task:** Project Plan  
+**Details:** I prepared the Project Plan of Practice-app and updated it properly.  
+**Duration:** 4 hour  
+**Type of Work:** Documentation  
