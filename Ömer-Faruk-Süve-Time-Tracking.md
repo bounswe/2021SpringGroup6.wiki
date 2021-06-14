@@ -220,7 +220,7 @@ Spring Break
 
 * **Date:** 10.06.2021  
 **Task:** Group Report  
-**Details:** The submission for the group report. I contributed it and wrote necessary parts which exists in [this issue](https://github.com/bounswe/2021SpringGroup6/issues/108).  
+**Details:** The submission for the group report. I contributed it and wrote necessary parts which exists in [this issue](https://github.com/bounswe/2021SpringGroup6/issues/119).  
 **Duration:** 1 hour  
 **Type of Work:** Documentation  
 
@@ -232,6 +232,6 @@ Spring Break
 
 * **Date:** 13.06.2021   
 **Task:** Individual Report  
-**Details:** I added the pull requests, screenshots and I reviewed all the report.                 
+**Details:** I reviewed all the report and submitted. I added the pull requests, screenshots and other stuff which exists in [this issue](https://github.com/bounswe/2021SpringGroup6/issues/108).  
 **Duration:** 2 hours      
 **Type of Work:** Documentation 
