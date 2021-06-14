@@ -122,5 +122,10 @@
 **Details:** With İbrahim Melih Aktaş, we arranged a Zoom meeting and prepared the project plan of the next semester on Project Libre together.  
 **Duration:** 4 hours  
 
+# 8th Week
+SPRING BREAK  
+
+# 9th Week
+
 
  
