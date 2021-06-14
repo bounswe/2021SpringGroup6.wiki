@@ -226,7 +226,7 @@ Spring Break
 
 * **Date:** 13.06.2021   
 **Task:** Individual Report  
-**Details:** I added screeshoots of the the code reviews and API documentation parts to my individual report. I wrote the code explanations my code.              
+**Details:** I added screeshoots of the the code reviews and API documentation parts to my individual report. I wrote the explanations of my code.              
 **Duration:** 2 hours      
 **Type of Work:** Documentation   
 
