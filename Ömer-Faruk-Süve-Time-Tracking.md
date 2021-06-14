@@ -226,6 +226,6 @@ Spring Break
 
 * **Date:** 13.06.2021   
 **Task:** Individual Report  
-**Details:** I added the pull requests, screenshots and made final changes on my report.                 
+**Details:** I added the pull requests, screenshots and I reviewed all the report.                 
 **Duration:** 2 hours      
 **Type of Work:** Documentation 
