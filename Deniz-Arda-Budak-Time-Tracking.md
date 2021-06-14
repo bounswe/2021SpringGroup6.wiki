@@ -196,23 +196,50 @@ SPRING BREAK
 # 12th Week  
 **Date:** 08.06.2021               
 **Type:** Learning      
-**Task:** Learning Unit tests  
-**Details:** I have studied what unit testing is and how it is done in Python. I have watched this [video](https://www.youtube.com/watch?v=6tNS--WetLI)   
-**Duration:** 1,5 hours    
+**Task:** Learning Unit tests   
+**Details:** I have studied what unit testing is and how it is done in Python. I have watched this [video](https://www.youtube.com/watch?v=6tNS--WetLI)    
+**Duration:** 1,5 hours      
 
 **Date:** 08.06.2021              
-**Type:** Implementation      
-**Task:** Writing unit tests   
-**Details:** I wrote the unit tests for the API functionality of "getting an event by its id".Here is the related [issue](https://github.com/bounswe/2021SpringGroup6/issues/88)
+**Type:** Implementation       
+**Task:** Writing unit tests      
+**Details:** I wrote the unit tests for the API functionality of "getting an event by its id".Here is the related [issue](https://github.com/bounswe/2021SpringGroup6/issues/88)    
+**Duration:** 2 hours 
+
+**Date:** 08.06.2021                 
+**Type:** Implementation          
+**Task:** Starting implementing the API functionality         
+**Details:** My main task was writing a GET endpoint(getting an event by its id). However, I needed to implement a POST endpoint too. Hence, I started to implement API functionality of "adding a new spectator to an event". Here is the related [issue](https://github.com/bounswe/2021SpringGroup6/issues/113).    
+**Duration:** 2,5 hours     
+
+**Date:** 09.06.2021                  
+**Type:** Research         
+**Task:** Research about AWS       
+**Details:** I did a research about AWS and how to deploy an app to AWS. I watched this [video](https://www.youtube.com/watch?v=wWeyzYzd17o). I read the [documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html) for Docker basics for Amazon ECS.   
 **Duration:** 2 hours    
 
 
+**Date:** 09.06.2021                  
+**Type:** Implementation           
+**Task:** Implementing the API functionality        
+**Details:** I have finished implementing the POST endpoint api/v1.0/events/<event_id>/spectators. I also added the Swagger documentation and comments to my code. I added a new table(Spectators) to the database. I did a [pull request](https://github.com/bounswe/2021SpringGroup6/pull/105).   
+**Duration:** 4 hours  
 
+**Date:** 09.06.2021                    
+**Type:** Deployment         
+**Task:** Deployment of the app to AWS       
+**Details:** After merging all the pull requests and fixing some minor bugs, we deployed our app to AWS with Elif Sema and Berk. The link of our app: http://practiceapp6-env.eba-hx4ciydq.us-east-2.elasticbeanstalk.com    
+**Duration:** 2 hours     
 
+**Date:** 10.06.2021                
+**Type:** Documentation     
+**Task:** Contributing to the Milestone 2 Group Report     
+**Details:** I wrote the "Summary of the Project and Overall Status" part in the Milestone 2 Group Report. The related issue with "Summary of the Project and Overall Status" part is [here](https://github.com/bounswe/2021SpringGroup6/issues/115). I filled the personal work table. I added the API functionalities which I have implemented to the report.     
+Here is the related [issue](https://github.com/bounswe/2021SpringGroup6/issues/116).   
+**Duration:** 6 hours  
 
-
-      
-
- 
-
- 
+**Date:** 13.06.2021                      
+**Type:** Documentation           
+**Task:** Writing the Milestone 2 Individual Report         
+**Details:** I wrote my Milestone 2 Individual Report. I wrote an executive summary and API documentation, added my codes, wrote the code reviews I have done and the pull requests I have opened. Moreover, I wrote the issues I have opened and I have been assigned in tabular format. Finally, I submitted it on moodle with the source code. Here is the related [issue](https://github.com/bounswe/2021SpringGroup6/issues/114).    
+**Duration:** 6 hours 
