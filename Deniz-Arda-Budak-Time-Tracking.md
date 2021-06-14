@@ -181,6 +181,13 @@ SPRING BREAK
 **Details:** I continued implementing the API functionality of "getting an event by its id". I started to code the front end part of this functionality.   
 **Duration:** 1,5 hours   
 
+**Date:** 06.06.2021              
+**Type:** Learning          
+**Task:** Watching the PS records about Docker       
+**Details:** I watched the PS records about Docker to understand Dockerization and deployment.   
+**Duration:** 2 hours     
+
+
 **Date:** 07.06.2021            
 **Type:** Learning        
 **Task:** Learning how to document with Swagger     
