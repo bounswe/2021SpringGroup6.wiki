@@ -194,7 +194,7 @@ Spring Break
 
 * **Date:** 5.06.2021   
 **Task:** Create Pull Request   
-**Details:** After finishing my part on the project, I created a (pull request)[https://github.com/bounswe/2021SpringGroup6/pull/66] and asked for review.      
+**Details:** After finishing my part, I created a (pull request)[https://github.com/bounswe/2021SpringGroup6/pull/71] and asked for review.      
 **Duration:** 3 hours   
 **Type of Work:** Implementation  
 
