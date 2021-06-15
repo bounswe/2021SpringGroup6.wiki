@@ -2,7 +2,7 @@ Personal Pages
 - https://github.com/bounswe/2021SpringGroup6/wiki/Lessons_learned_BerkAtil
 - https://github.com/bounswe/2021SpringGroup6/wiki/Lessons_learned_Elif_Sema_Balc%C4%B1o%C4%9Flu
 - https://github.com/bounswe/2021SpringGroup6/wiki/Lessons_learned_MusaNuri%C4%B0htiyar
-- https://github.com/bounswe/2021SpringGroup6/wiki/Lessons-learned-Ekrem-Yusuf-Ekmekci
+- https://github.com/bounswe/2021SpringGroup6/wiki/Lessons_learned_Ekrem_Yusuf_Ekmekci
 ## What went well?
 - We finished the project on time and met our deadlines. Every member of the group contributed.
 - Each person did their jobs on time.
