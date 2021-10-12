@@ -1,6 +1,6 @@
 | Participants                                   | Aim                                                                                 | Place                       | Time                 |
 |------------------------------------------------|-------------------------------------------------------------------------------------|-----------------------------|----------------------|
-| All Team Members                               | Evaluating the current progress and distribution of the tasks for the next week     | Zoom                        | Every Tuesday @18.00 |
+| All Team Members                               | Evaluating the current progress and distribution of the tasks for the next week     | Zoom                        | Every Tuesday @17.00 |
 | All Team Members                               | Urgent problems/issues                                                              | WhatsApp, Slack, Phone Call | Anytime Needed       |
 | All Team Members                               | Progress and issue tracking                                                         | Github                      | Anytime Needed       |
 | Customer/Instructor and Available Team Members | Discussing the details of the product and clarifying confusing parts of the project | Zoom                        | Anytime Needed       |
