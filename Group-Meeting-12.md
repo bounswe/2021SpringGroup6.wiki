@@ -14,11 +14,19 @@ SALİH CAN ÖZÇELİK\
 EKREM YUSUF EKMEKCİ\
 
 ## Topics Discussed
+- Deciding team member for frontend backend and android
+- Deciding meeting time for all team
+
+## Results
 - Opening revise and update issue for requirements, mockups, design and project plan
 - Updating wiki issue
 - Commenting on our efforts Salih Can Özcelik new member
 - Opening Slack channels for dividing our team into parts
 - Changing comminication plan
-- Deciding team member for frontend backend and android
 
+| Frontend  | Android| Backend |
+|----|-------|-----|
+| Musa | | Ömer | Elif |
+| Ekrem | Arda | Berk | 
+| Salih | Melih | - |
 
