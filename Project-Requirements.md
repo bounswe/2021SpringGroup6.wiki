@@ -28,10 +28,11 @@
    * 1.1.2.1 Guests shall be able to login using their username and password combination.
    * 1.1.2.2 Users shall be able to log out whenever they want.
 * 1.1.3 Profile Management
-   * 1.1.3.1 Users shall update their username, password, location, age, gender, e-mail, skill level, and favorite sport.
+   * 1.1.3.1 Users shall update their username, password, location, age, gender, e-mail, skill level, and favorite sports.
    * 1.1.3.2 Users shall be able to see the users they followed.
    * 1.1.3.3 Users shall be able to see their event history. 
    * 1.1.3.4 Users shall be able to decide which information is visible to others.
+   * 1.1.3.5 Users shall be able to see the events they are interested in.
 
 ### 1.2 System Requirements
 * 1.2.1 Event Recommendations
@@ -45,6 +46,7 @@
    * 1.2.2.3 The system shall send notifications when all the spots in an event to which the user is approved to participate are taken.
    * 1.2.2.4 The system shall send notifications when an event to which the user has approved starts in a week, a day, and 3 hours.
    * 1.2.2.5 The system shall send notifications if an event to which the user has approved has been canceled by the event creator.
+   * 1.2.2.6 The system shall send notifications if details of an event to which the user has been approved has been changed by the event creator.
 * 1.2.3 Search Engine
    * 1.2.3.1 The user shall be able to search events. 
    * 1.2.3.2 The user shall be able to filter the event results based on sport type, skill level and time.  
@@ -59,7 +61,7 @@
    * 1.2.4.1 Every user shall have a profile page.
    * 1.2.4.2 Every user's profile page is visible to other users.
    * 1.2.4.3 Profile page of a user shall include the username.
-   * 1.2.4.4 Users shall be given the option to show and hide the full name, profile picture, age, user location, skill level for each sport, personal badges, previously attended events, previously created events
+   * 1.2.4.4 Users shall be given the option to show and hide the full name, profile picture, age, user location, skill level for each sport, personal badges, previously attended events, previously created events.
    * 1.2.4.5 If the user is a field owner, field details, previous events that took place in the fields the user has shall be shown on the profile page of the user.
    * 1.2.4.6 Users shall be able to block other users from their profile pages.
    * 1.2.4.7 Users cannot see the profile of the user who blocks them. 
@@ -85,7 +87,8 @@
       * 1.3.2.2.4 Badges to be delivered can be changed by the creator. That is, "event owner to players badges" is customizable. See [**badges**](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements#14-badges) section.
 
    * 1.3.2.3 "Discussion" Tab
-      * 1.3.2.3.1 The event page will also include a "Discussion Page" for people to post their questions, talk about where to find the necessary equipment or offer changes in the plan. Who can post or see the posts on this page can be adjusted by the event creator.
+      * 1.3.2.3.1 The event page will also include a "Discussion Page" for people to post their questions, talk about where to find the necessary equipment or offer changes in the plan. 
+      * 1.3.2.3.2 Who can post or see the posts on this page can be adjusted by the event creator.
 
    * 1.3.2.4 Unless otherwise stated, users shall be able to see who is "Coming" to the event, "Interested" in the event, and "Wants to Watch" the event.
 
@@ -108,18 +111,17 @@
 ### 1.4 Badges
 * 1.4.1 Badge Types
    * 1.4.1.1 There will be certain badges already designed in the system.
-   * 1.4.1.2 Users shall be able to request new type of badges from the system.
+   * 1.4.1.2 Users shall be able to request new type of badges from the system. 
    * 1.4.1.3 There will also be badges indicating misbehaviour.
 * 1.4.2 Badge Acquirement
    * 1.4.2.1 Users shall be able to acquire badges as event participators.
    * 1.4.2.2 Users shall be able to acquire badges as event creators.
-   * 1.4.2.3 Users shall be able to acquire badges as event creators.
-   * 1.4.2.4 The badges shall be given by the system, event participators and event creators.
+   * 1.4.2.3 The badges shall be given by the system, event participators and event creators.
 
 ### 1.5 Equipment
 * 1.5.1 Creation and Deletion
-   * 1.5.1.1 Any user shall be able to provide any equipment. 
-   * 1.5.1.2 The provider for equipment shall be able to delete the equipment from the system.  
+   * 1.5.1.1 Any user shall be able to create an equipment post. 
+   * 1.5.1.2 The creator of equipment shall be able to delete the equipment from the system.  
 * 1.5.2 Equipment Page
    * 1.5.2.1 General Information
       * 1.5.2.1.1 Users can access information and comments/discussions about the specific equipment and place via the equipment page.
@@ -128,8 +130,6 @@
    * 1.5.2.3 "Discussion" Tab
       * 1.5.2.3.1 The equipment page will also include a "Discussion Page" for people to post their questions, talk about where to find the equipment.
       * 1.5.2.3.2 Participants shall be able to share photos and videos about the equipment.
-
-
 
 ## 2. Non-Functional Requirements 
 ### 2.1 Design
@@ -145,6 +145,11 @@
 * 2.3.3 The Project will consider the [Ethical Values](https://github.com/bounswe/2021SpringGroup6/wiki/Ethical-Values).
 * 2.3.4 There will be no tolerance for discriminatory speech or content.
 
+### 2.4 Implementation Details
+
+* 2.4.1 Front-end will be created using React.
+* 2.4.2 Back-end will be created using Django.
+* 2.4.3 Android will be created using Kotlin.
 
 
 
