@@ -11,7 +11,7 @@ DENİZ ARDA BUDAK\
 MUSA NURİ İHTİYAR\
 OMER FARUK SUVE\
 SALİH CAN ÖZÇELİK\
-EKREM YUSUF EKMEKCİ\
+EKREM YUSUF EKMEKCİ
 
 ## Topics Discussed
 - Deciding team member for frontend backend and android
