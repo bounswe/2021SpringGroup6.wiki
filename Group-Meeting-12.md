@@ -35,10 +35,11 @@ EKREM YUSUF EKMEKCİ
 | No  | Task   | To   | Deadline  |
 |----|-------|-----|----|
 | 1 | Opening revise and update issue for requirements, mockups, design and project plan | Everyone |  19.10.2021, 18.00 |
-| 2 | Updating wiki issue | Ömer |  19.10.2021, 18.00 | 
-| 3 | Commenting on our efforts to Salih Can Özcelik who is a new member | Everyone | 19.10.2021, 18.00 |
-| 4 | Opening Slack channels for dividing our team into parts | Salih | 19.10.2021, 18.00 |
-| 5 | Deciding comminication plans for each group | Everyone | 19.10.2021, 18.00 |
+| 2 | Taking over the task of keeping Meeting Notes | Ömer - Elif |  - |
+| 3 | Updating wiki issue | Ömer |  19.10.2021, 18.00 | 
+| 4 | Commenting on our efforts to Salih Can Özcelik who is a new member | Everyone | 19.10.2021, 18.00 |
+| 5 | Opening Slack channels for dividing our team into parts | Salih | 19.10.2021, 18.00 |
+| 6 | Deciding comminication plans for each group | Everyone | 19.10.2021, 18.00 |
 
 ## Conclusion
 The intended actions were taken.
