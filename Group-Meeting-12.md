@@ -19,16 +19,27 @@ EKREM YUSUF EKMEKCİ
 - Introducing our efforts to new member Salih Can Özçelik
 
 ## Resulted Tasks
-- Opening revise and update issue for requirements, mockups, design and project plan -> All Team
-- Updating wiki issue -> Ömer
-- Commenting on our efforts to Salih Can Özcelik who is a new member -> All Team
-- Opening Slack channels for dividing our team into parts -> Salih
-- Changing comminication plan -> All Team
-- Deciding comminication plans for each group -> All Team
+- Opening revise and update issue for requirements, mockups, design and project plan
+- Updating wiki issue
+- Commenting on our efforts to Salih Can Özcelik who is a new member
+- Opening Slack channels for dividing our team into parts
+- Changing comminication plan
+- Deciding comminication plans for each group
 
 | Frontend  | Android| Backend |
 |----|-------|-----|
 | Musa | Ömer | Elif |
 | Ekrem | Arda | Berk | 
 | Salih | Melih | - |
+
+| No  | Task   | To   | Deadline  |
+|----|-------|-----|----|
+| 1 | Opening revise and update issue for requirements, mockups, design and project plan | Everyone |  19.10.2021, 18.00 |
+| 2 | Updating wiki issue | Ömer |  19.10.2021, 18.00 | 
+| 3 | Commenting on our efforts to Salih Can Özcelik who is a new member | Everyone | 19.10.2021, 18.00 |
+| 4 | Opening Slack channels for dividing our team into parts | Salih | 19.10.2021, 18.00 |
+| 5 | Deciding comminication plans for each group | Everyone | 19.10.2021, 18.00 |
+
+## Conclusion
+The intended actions were taken.
 
