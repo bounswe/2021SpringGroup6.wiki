@@ -1,6 +1,4 @@
-Opening revise and update issue
-for
-requirements, mockupsi design and project plan
+Opening revise and update issue for requirements, mockups, design and project plan
 
 Updating wiki issue
 
