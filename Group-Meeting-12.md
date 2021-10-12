@@ -26,7 +26,7 @@ EKREM YUSUF EKMEKCİ\
 
 | Frontend  | Android| Backend |
 |----|-------|-----|
-| Musa | | Ömer | Elif |
+| Musa | Ömer | Elif |
 | Ekrem | Arda | Berk | 
 | Salih | Melih | - |
 
