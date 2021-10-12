@@ -18,12 +18,13 @@ EKREM YUSUF EKMEKCİ
 - Deciding meeting time for all team
 - Introducing our efforts to new member Salih Can Özçelik
 
-## Results
+## Resulted Tasks
 - Opening revise and update issue for requirements, mockups, design and project plan -> All Team
 - Updating wiki issue -> Ömer
 - Commenting on our efforts to Salih Can Özcelik who is a new member -> All Team
 - Opening Slack channels for dividing our team into parts -> Salih
 - Changing comminication plan -> All Team
+- Deciding comminication plans for each group -> All Team
 
 | Frontend  | Android| Backend |
 |----|-------|-----|
