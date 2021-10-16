@@ -14,6 +14,8 @@
 * [Deniz Arda Budak](https://github.com/bounswe/2021SpringGroup6/wiki/Deniz-Arda-Budak)
 * [Ekrem Yusuf Ekmekci](https://github.com/bounswe/2021SpringGroup6/wiki/Ekrem-Yusuf-Ekmekci)
 * [Musa Nuri İhtiyar](https://github.com/bounswe/2021SpringGroup6/wiki/Musa-Nuri-%C4%B0htiyar)
+* [Salih Can Özçelik](https://github.com/bounswe/2021SpringGroup6/wiki/Salih-Can-%C3%96z%C3%A7elik)
+
 
 ## Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements)
