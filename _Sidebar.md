@@ -58,6 +58,9 @@ __________
 * [Class Diagrams](https://github.com/bounswe/2021SpringGroup6/wiki/Class-diagrams)
 * [Practice-app API Documentation](https://github.com/bounswe/2021SpringGroup6/wiki/Practice-app-API-Documentation)
 ## Meeting Notes
+<details>
+  <summary>CmpE352 Meetings</summary>
+
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 * [Group Meeting 2 - 02.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-2)
 * [Group Meeting 3 - 06.04.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-3)
@@ -75,6 +78,8 @@ __________
 * [Group Meeting 9.2 - 30.05.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-9.2)
 * [Group Meeting 10 - 05.06.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-10)
 * [Group Meeting 11 - 08.06.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-11)
+</details>
+
 * [Group Meeting 12 - 12.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-12)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
