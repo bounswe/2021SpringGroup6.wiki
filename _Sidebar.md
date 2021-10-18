@@ -18,6 +18,12 @@
 
 
 ## Project
+### Cmpe 451
+* [Reviewing Repository And The Project](https://github.com/bounswe/2021SpringGroup6/wiki/Reviewing-Repository)
+__________
+
+### Cmpe 352
+
 * [Requirements](https://github.com/bounswe/2021SpringGroup6/wiki/Project-Requirements)
 * [Related Software Systems](https://github.com/bounswe/2021SpringGroup6/wiki/Related-Software-Systems)
 * [Requirements Questions](https://github.com/bounswe/2021SpringGroup6/wiki/Questions-About-Requirements)
