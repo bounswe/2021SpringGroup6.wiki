@@ -1,3 +1,6 @@
+<details>
+  <summary>CmpE 352 Efforts</summary>
+
 # Week 1
 
 ### Git Research
@@ -378,4 +381,19 @@ Spring Break
 **Task:** Individual M2 Report          
 **Details:** I added the pull requests, screenshots and made final changes on my report.                 
 **Duration:** 2 hours      
-**Type of Work:** Documentation   
+**Type of Work:** Documentation  
+</details> 
+
+# Week 1
+**Date:** 16.10.2021   
+**Task:** Study Django          
+**Details:** Since with Berk, we decided to use Django as back-end framework, I looked at some tutorials and refresh my memory of last semester.                 
+**Duration:** 2 hours  
+**Type of Work:** Studying  
+
+**Date:** 18.10.2021   
+**Task:** Update of Wiki Page          
+**Details:** I updated the home page and made some changes on the Wiki pages to separate work from CmpE352.                 
+**Duration:** 20 minutes      
+**Type of Work:** Documentation  
+
