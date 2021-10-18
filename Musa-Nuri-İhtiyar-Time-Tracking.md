@@ -5,18 +5,18 @@ ________________
 
 
 ## Closing unnecessary issues that were related with the previous semester
-- **Task:**Some of the issues were totally about the assignments given in Cmpe 352; therefore, it was beneficial to close them in order to keep the repo up to date. \
+- **Task:** Some of the issues were totally about the assignments given in Cmpe 352; therefore, it was beneficial to close them in order to keep the repo up to date. \
 **Duration:** 20 mins\
 **Type of work:** Documentation / Maintenance\
 **Details:**  Only [1 issue](https://github.com/bounswe/2021SpringGroup6/issues/1) has been founded and closed.
 ## Practicing React
 - **Task:** Even though I learned React in the summer, it's better to make more practice about it; consequently, try to develop some example applications using it. \
 **Duration:** 3 hours\
-**Type of work:** Code practice\
+**Type of work:** Code practice
 ## Determining a meeting time for front-end team
 - **Task:** We've selected an appropriate meeting time for front-end team with other members of the team and we've added it to [communication](https://github.com/bounswe/2021SpringGroup6/wiki/Communication-Plan) part in the wiki page \
 **Duration:** 10 mins\
-**Type of work:** Communication\
+**Type of work:** Communication
 
 
 
