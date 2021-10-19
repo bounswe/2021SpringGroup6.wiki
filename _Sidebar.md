@@ -83,9 +83,7 @@ __________
 
 <details>
   <summary>Android Meetings</summary>
-
-* [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
-
+* [Group Meeting 1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 </details>
 
 ## Research
