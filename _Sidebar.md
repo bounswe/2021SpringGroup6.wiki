@@ -84,6 +84,14 @@ __________
 * [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
 * [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
 
+<details>
+  <summary>Android Meetings</summary>
+
+* [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
+
+</details>
+
+
 ## Templates
 * [Group Meeting Template](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-Template)  
 * [Scenario Template](https://github.com/bounswe/2021SpringGroup6/wiki/Scenario-Template)
