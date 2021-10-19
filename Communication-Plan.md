@@ -6,3 +6,4 @@
 | Customer/Instructor and Available Team Members | Discussing the details of the product and clarifying confusing parts of the project | Zoom                        | Anytime Needed       |
 | Back-end Team | Discussing what we have done and what should be done for the next week. New features and bugs are assigned to members | Face-to-face, at the campus | Every Wednesday @19.00 |
 | Front-end Team  | Discussing what has been done and how it was done. Also talking about our plan for the future, especially next week. | Zoom  | Every Tuesday @21.00 |
+| Android Team | Discussing what has been done and how it was done. Also talking about our plan for the future, especially next week. | Zoom  |  |
