@@ -10,7 +10,6 @@
 * [Elif Sema Balcıoğlu](https://github.com/bounswe/2021SpringGroup6/wiki/Elif-Sema-Balc%C4%B1o%C4%9Flu)
 * [İbrahim Melih Aktaş](https://github.com/bounswe/2021SpringGroup6/wiki/%C4%B0brahim-Melih-Akta%C5%9F)
 * [Ömer Faruk Süve](https://github.com/bounswe/2021SpringGroup6/wiki/%C3%96mer-Faruk-S%C3%BCve)
-* [Can Atakan Uğur](https://github.com/bounswe/2021SpringGroup6/wiki/Can-Atakan-U%C4%9Fur)
 * [Deniz Arda Budak](https://github.com/bounswe/2021SpringGroup6/wiki/Deniz-Arda-Budak)
 * [Ekrem Yusuf Ekmekci](https://github.com/bounswe/2021SpringGroup6/wiki/Ekrem-Yusuf-Ekmekci)
 * [Musa Nuri İhtiyar](https://github.com/bounswe/2021SpringGroup6/wiki/Musa-Nuri-%C4%B0htiyar)
