@@ -20,5 +20,5 @@
 * [_CAN ATAKAN UĞUR_ (Former Teammate)](https://github.com/bounswe/2021SpringGroup6/wiki/Can-Atakan-U%C4%9Fur)
 
 ## Photo from our first meeting
-![Screenshot from 2021-03-29 21-39-34](https://user-images.githubusercontent.com/29127873/112883724-5302e880-90d7-11eb-9e55-f07c3cad75a5.png)
+![Screenshot from 2021-03-29 21-39-34](https://user-images.githubusercontent.com/29717371/137918109-b15a3a3a-9942-4c7e-967e-4a8d34358da0.jpg)
 
