@@ -80,9 +80,6 @@ __________
 </details>
 
 * [Group Meeting 12 - 12.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-12)
-## Research
-* [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
-* [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
 
 <details>
   <summary>Android Meetings</summary>
@@ -90,6 +87,10 @@ __________
 * [Group Meeting 1 - 26.03.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-1)
 
 </details>
+
+## Research
+* [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
+* [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
 
 
 ## Templates
