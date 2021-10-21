@@ -91,6 +91,15 @@ __________
 
 * [Back-End Meeting Notes](https://github.com/bounswe/2021SpringGroup6/wiki/Back-End-Meeting-Notes)
 
+
+<details>
+  <summary>Front-End Meetings</summary>
+
+* [Front-End Meeting 1 - 19.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Front-End-Meeting-1-(Cmpe-451))
+
+</details>
+
+
 ## Research
 * [Github Repository Research](https://github.com/bounswe/2021SpringGroup6/wiki/Github-Repository-Research)
 * [A brief explanation of git and GitHub](https://github.com/bounswe/2021SpringGroup6/wiki/A-brief-explanation-of-git-and-GitHub) 
