@@ -9,11 +9,13 @@
 - Musa Nuri İhtiyar
 
 ## Topics Discussed
+- How to learn about front-end
 - Conventions that will be used for front-end team
 - Completing the update operation for project plan
  
 
 ## Results
+- We've talked about beneficial resources for learning React, which will be the framework that will be used. One example was the [this tutorial](https://www.youtube.com/watch?v=DLX62G4lc44).
 - We've decided that using a common OS and IDE isn't a necessity
 - We've talked about which UI framework to use; however, we've noticed that we didn't have enough knowledge about the topic; therefore, we decided to carry about research about possible choices.
 - We've decided that communication between front-end and back-end is crucial; therefore, having knowledge about endpoint documentation would be useful for our team. We'll tell this point to back-end team in the next group meeting.
