@@ -8,3 +8,4 @@
 # 2
 ### Agenda
 - Git branching (https://nvie.com/posts/a-successful-git-branching-model/)
+- REST best practices (https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
