@@ -391,9 +391,32 @@ Spring Break
 **Duration:** 2 hours  
 **Type of Work:** Studying  
 
+
+
 **Date:** 18.10.2021   
 **Task:** Update of Wiki Page          
 **Details:** I updated the home page and made some changes on the Wiki pages to separate work from CmpE352.                 
 **Duration:** 20 minutes      
 **Type of Work:** Documentation  
+
+# Week 2
+
+**Date:** 20.10.2021   
+**Task:** Back-end meeting with Berk          
+**Details:** We talked about project structure and gave tasks to each other.                 
+**Duration:** 2 hours      
+**Type of Work:** Meeting
+
+**Date:** 23.10.2021   
+**Task:** Review Berk's Pull Request          
+**Details:** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/154) and merged it since it was as we discussed on the meeting.                 
+**Duration:** 20 minutes  
+**Type of Work:** Code Review
+
+**Date:** 23.10.2021   
+**Task:** Create A API Plan Documentation Page          
+**Details:** To take notes of the API enpoints plans we make on our meetings, I created a Wiki page and added the enpoints we discussed so far. It can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/API-Plan-Documentation)                   
+**Duration:** 1 hour  
+**Type of Work:** Documentation  
+
 
