@@ -4,3 +4,7 @@
 - Database model fields for users and sports are decided, event-related fields will be added later, model-related information can be found here.
 - We decided to use a data validation library. 
 - Related issues are opened: [#143](https://github.com/bounswe/2021SpringGroup6/issues/143), [#144](https://github.com/bounswe/2021SpringGroup6/issues/144) ,[#145](https://github.com/bounswe/2021SpringGroup6/issues/145), [#146](https://github.com/bounswe/2021SpringGroup6/issues/146)
+
+# 2
+### Agenda
+- Git branching (https://nvie.com/posts/a-successful-git-branching-model/)
