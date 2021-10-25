@@ -29,7 +29,7 @@ ________________
 ## Uploading Meeting Notes To The Repository
 - **Task:** Keeping the archive of the meeting notes is an important point. This week it's my turn\
 **Duration:** 15 mins\
-**Type of work:** Documentation
+**Type of work:** Documentation\
 **Details:** More information can be found in the [corresponding wiki page](https://github.com/bounswe/2021SpringGroup6/wiki/Front-End-Meeting-1-(Cmpe-451))
 
 
