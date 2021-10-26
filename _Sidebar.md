@@ -20,6 +20,7 @@
 ### Cmpe 451
 * [Reviewing Repository And The Project](https://github.com/bounswe/2021SpringGroup6/wiki/Reviewing-Repository)
 * [Database Models](https://github.com/bounswe/2021SpringGroup6/wiki/Database-Models)
+* [API Plan](https://github.com/bounswe/2021SpringGroup6/wiki/API-Plan-Documentation)
 __________
 
 ### Cmpe 352
