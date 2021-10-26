@@ -26,7 +26,7 @@ EKREM YUSUF EKMEKCİ
 | 1 | Finish project plan | Front-end Team | 19.10.2021 |
 
 ## Conclusion
-
+Project plan is updated and remaining work is left as task.
 
 
 
