@@ -1,8 +1,7 @@
 ### **1. Editing Event Information**  
 
-![Screenshot from 2021-04-25 13-44-57](https://user-images.githubusercontent.com/56412256/115998211-d89e8900-a5ee-11eb-9404-c2d3ad4af145.png)
+![Screenshot from 2021-10-27 22-12-37](https://user-images.githubusercontent.com/56412256/139131542-feaae4de-2e31-4988-bc68-8345937bf67e.png)
 
-**Note:** After filter events part, the required one is chosen, yet it isn't shown since it's trivial and not related with any specific function.
 
 ### **2. Blocking a User**  
 
