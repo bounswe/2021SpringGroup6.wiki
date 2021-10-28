@@ -5,7 +5,8 @@
 
 ### **2. Blocking a User**  
 
-![seq](https://user-images.githubusercontent.com/29717371/116619306-f2223680-a948-11eb-9634-3f10610164a9.png)
+![Sequnce diagram)](https://user-images.githubusercontent.com/29717371/139319288-1d386976-83c4-416a-b9c2-f0ee019186ef.png)
+
 
 
 ### **3. Unblocking a User**  
