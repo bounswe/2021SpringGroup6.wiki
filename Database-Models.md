@@ -4,10 +4,10 @@
 | user_id     | No, this is a primary key     |bigint / int8|
 | email     | No |  character varying / varchar |
 | password     | No |  character varying / varchar |
-| username     | No  |  character varying / varchar |
+| identifier     | No  |  character varying / varchar |
 | name     | Yes |  character varying / varchar|
-| surname     | Yes|  character varying / varchar|
-| age     | Yes | smallint / int2 |
+| familyName     | Yes|  character varying / varchar|
+| birthDate     | Yes | date |
 | gender     | Yes |  smallint / int2 |
 
 ### Sport
