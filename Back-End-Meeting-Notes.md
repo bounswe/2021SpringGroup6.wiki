@@ -8,3 +8,9 @@
 ### Agenda
 - Git branching (https://nvie.com/posts/a-successful-git-branching-model/)
 - REST best practices (https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
+### Discussed
+- We will make changes on the development branch.
+- Once a week, the development branch will be merged to master after front-end and mobile team tests it.
+- We will use Heroku to deploy our application for testing.
+- We studied the activity streams and looked for schemas that fit our project.
+- We created issues for endpoints that each of us will implement.
