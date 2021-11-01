@@ -33,6 +33,15 @@ ________________
 **Details:** More information can be found in the [corresponding wiki page](https://github.com/bounswe/2021SpringGroup6/wiki/Front-End-Meeting-1-(Cmpe-451))
 
 
+# Personal Effort Week 3
+________________
+
+## Updating Sequence Diagram 1
+- **Task:** There're some problems in Sequence Diagram 1, so I have made necessary changes and uploaded it again.\
+**Duration:** 45 mins\
+**Type of work:** Documentation\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/160)
+
 ________________
 # Cmpe 352
 # Personal Effort Week 1
