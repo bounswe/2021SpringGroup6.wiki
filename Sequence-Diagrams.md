@@ -15,7 +15,10 @@
 
 ### **4. Searching and Filtering Events**  
 User searches events and after seeing the results, decides to filter and sort these items.  
-![search](https://user-images.githubusercontent.com/19885359/117570715-24affa00-b0d4-11eb-8eac-7d059167509d.png)
+![search](https://user-images.githubusercontent.com/19885359/139727449-d8ac3772-d1a2-4d18-9a82-9ee95db213d9.png)
+
+
+
 
 ### **5. Adding Participants** 
 ![image](https://user-images.githubusercontent.com/29127873/116555200-c5e4c680-a904-11eb-8db9-206943d9a4ad.png)
