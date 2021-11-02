@@ -29,7 +29,7 @@ User searches events and after seeing the results, decides to filter and sort th
 ### **7.**  Posting Comments in the Discussion Page
 ![comment](https://user-images.githubusercontent.com/56476673/116725168-45989100-a9ea-11eb-9534-a440134a063f.png)
 ### **8.**  Sending request to attend an event
-![Sending request to attend an event](https://user-images.githubusercontent.com/56564683/139841948-f88dc92b-9af7-4997-a56b-9d4b72ebfd57.png)
+![Sending request to attend an event](https://user-images.githubusercontent.com/56564683/139842373-42d22c9b-9966-43e9-a7b9-b0b2a4f6f9b4.png)
 
 ### **9. Creating an Event**  
 ![Sequence diagram for event creation](images/diagrams/Sequence-diagram-for-event-creation.png)
