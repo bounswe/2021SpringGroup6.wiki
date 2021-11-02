@@ -22,7 +22,7 @@ User searches events and after seeing the results, decides to filter and sort th
 
 
 ### **5. Adding Participants** 
-![image](https://user-images.githubusercontent.com/29127873/116555200-c5e4c680-a904-11eb-8db9-206943d9a4ad.png)
+![Adding Participant](https://user-images.githubusercontent.com/29127873/139835092-a49d5516-9f94-48b2-8b28-3bfae9711c49.png)
 
 ### **6.**  Creating a New Discussion Post  
 ![newpost](https://user-images.githubusercontent.com/56476673/116725194-4d583580-a9ea-11eb-90ab-1c8dafa10754.png) 
