@@ -5,7 +5,7 @@
 
 ### **2. Blocking a User**  
 
-![Sequnce diagram)](https://user-images.githubusercontent.com/29717371/139319288-1d386976-83c4-416a-b9c2-f0ee019186ef.png)
+![Sequence diagram)](https://user-images.githubusercontent.com/29717371/139319288-1d386976-83c4-416a-b9c2-f0ee019186ef.png)
 
 
 
@@ -29,7 +29,7 @@ User searches events and after seeing the results, decides to filter and sort th
 ### **7.**  Posting Comments in the Discussion Page
 ![comment](https://user-images.githubusercontent.com/56476673/116725168-45989100-a9ea-11eb-9534-a440134a063f.png)
 ### **8.**  Sending request to attend an event
-![send_request](https://user-images.githubusercontent.com/56564683/116751256-6d98ec00-aa0c-11eb-8125-b7c9a86f0e6f.PNG)
+![Sending request to attend an event](https://user-images.githubusercontent.com/56564683/139841948-f88dc92b-9af7-4997-a56b-9d4b72ebfd57.png)
 
 ### **9. Creating an Event**  
 ![Sequence diagram for event creation](images/diagrams/Sequence-diagram-for-event-creation.png)
