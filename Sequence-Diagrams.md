@@ -10,8 +10,9 @@
 
 
 ### **3. Unblocking a User**  
+User unblocks another user.
+![Sequence diagram](https://user-images.githubusercontent.com/45875987/139820217-7bd095c2-28fe-431d-a7b4-b887699ef8b4.jpeg)
 
-![seq_for_unblock](https://user-images.githubusercontent.com/45875987/116738783-92389800-a9fb-11eb-8bd4-670c145d5604.png)
 
 ### **4. Searching and Filtering Events**  
 User searches events and after seeing the results, decides to filter and sort these items.  
