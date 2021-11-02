@@ -84,6 +84,7 @@ __________
 * [Group Meeting 12 - 12.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-12)
 * [Group Meeting 13 - 19.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-13) 
 * [Group Meeting 14 - 26.10.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-14) 
+* [Group Meeting 15 - 02.11.2021](https://github.com/bounswe/2021SpringGroup6/wiki/Group-Meeting-15) 
 
 <details>
   <summary>Android Meetings</summary>
