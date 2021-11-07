@@ -32,6 +32,10 @@
   * [User serializer is added so that we can return the user object easily](https://github.com/bounswe/2021SpringGroup6/commit/74b1af341f1b8e9e6ec157fe9fedaa9ef717a690)
   * [Message Field into the response](https://github.com/bounswe/2021SpringGroup6/commit/d0ddcf982daebbebe5bac79fcd0c9a1742e082d4)
 * I have added a helper function to create a user for tests(Commit is [here](https://github.com/bounswe/2021SpringGroup6/commit/a2e84913385f755535343690319cfcb7a5ce2586), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/209))
+* I have added docker files(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/212))
+  * [Docker files are created and typo in the name of requirements file is fixed](https://github.com/bounswe/2021SpringGroup6/commit/83f16d65cc85f44312fcdd8ef2a9d051c1652df7)
+  * [fix bug in the docker compose file and add environment variables into the app](https://github.com/bounswe/2021SpringGroup6/commit/7409b44843789c458bff1592bb00ac900e85899b)
+* I have added functionality that before application starts, supported sports are added into our database, related commit is [here](https://github.com/bounswe/2021SpringGroup6/commit/c8b5f2c1abfaac277f94986fc05a0648374239b2)
 </details>
 <details>
   <summary>CmpE 352</summary>
