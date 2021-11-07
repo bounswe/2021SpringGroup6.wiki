@@ -5,16 +5,16 @@
 * I discussed our requirements and and sequence diagrams with my team members and also our customer.
 * I changed one of the sequence diagrams ([commit](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams/2ed955bc2511872e338700841f11bc62ea866547))
 * I studied Django, I learn the basics. I understood how to to structure the project.
-* I initialized our back-end API (Related commits are below)
+* I initialized our back-end API (Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/154))
   * [Initialization commit](https://github.com/bounswe/2021SpringGroup6/commit/6c35fd49e96bc41c108c0b208fb735c0f9f57f50): Here I initialized our API with Django
   * [Requierments and conda yml commit](https://github.com/bounswe/2021SpringGroup6/commit/f3d5a5288e1b89047d7c04ddbfea3de6bcd11b74): Here I added a requirements file with specific library versions and also exported my conda environment so that we have a consistency. As a result, the problems related to library versions will be minimized.
   * [Secret key deletion](https://github.com/bounswe/2021SpringGroup6/commit/d9378c14ce4423f2368a6013ab64fad2546872db): I deleted the django secret key which was pushed by mistake.
-  * [Validators and basic models](https://github.com/bounswe/2021SpringGroup6/commit/4ee56b8041c34303988e0567b0ba27c8a5d8d399): I added some validators and some db models.
-  * [Block table model](https://github.com/bounswe/2021SpringGroup6/commit/64bda2a41145afd2a8cddf653189a1e77c06d959) : I added the db model and validator for blocking relationship.
-  * [User model change](https://github.com/bounswe/2021SpringGroup6/commit/326cc8b70b306f17ff38be68e5d333753873b9c5): Since we decided to use authorization system in Django, I changed the definition of User model.
+  * [Validators and basic models](https://github.com/bounswe/2021SpringGroup6/commit/4ee56b8041c34303988e0567b0ba27c8a5d8d399): I added some validators and some db models.( The related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/181))
+  * [Block table model](https://github.com/bounswe/2021SpringGroup6/commit/64bda2a41145afd2a8cddf653189a1e77c06d959) : I added the db model and validator for blocking relationship. (The related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/182))
+  * [User model change](https://github.com/bounswe/2021SpringGroup6/commit/326cc8b70b306f17ff38be68e5d333753873b9c5): Since we decided to use authorization system in Django, I changed the definition of User model. (The related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/187))
 * I studied how to configure postgresql in Django (Related commits are below)
-  * [Postgre](https://github.com/bounswe/2021SpringGroup6/commit/c5d2433cdffd24f459874eea58ac00676336d4ff): I added postgre config into our system.  
-* I started writing Register endpoint (Related commits are below)
+  * [Postgre](https://github.com/bounswe/2021SpringGroup6/commit/c5d2433cdffd24f459874eea58ac00676336d4ff): I added postgre config into our system. (The related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/157))
+* I started writing Register endpoint (Related commits are below and the related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/188))
   * [Beginning of Register Endpoint](https://github.com/bounswe/2021SpringGroup6/commit/d005f6e4ed85834a178751180fb9f430ad1474e2): I started writing an endpoint for register functionality.
 
 # Week starting on 02.11.2021
@@ -24,7 +24,7 @@
   * [Bug fix about user validator and deletion of unnecessary checks in register endpoint.](https://github.com/bounswe/2021SpringGroup6/commit/41cb3019a573ab96bab4731b261ac94e7b1d28eb)
   * [Bug fix about the user validator and adding more meaningful response mssage](https://github.com/bounswe/2021SpringGroup6/commit/0d6ba8373fae18169a6af4cc65d8882e4970ad0c)
   * [Message filed into the response](https://github.com/bounswe/2021SpringGroup6/commit/273eb5d0faccd2eb7518415850b2ec3b2727a61d): As we talked with Elif, I added message field into our response to add response messages. In the future we will also use message codes.
-* I stared working on get user endpoint (Related commits are below):
+* I stared working on get user endpoint (Related commits are below, the related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/200)):
   * [Initial commit for get user endpoint](https://github.com/bounswe/2021SpringGroup6/commit/c04d6b30830c01df371bee9d7309e40a52bca420)
   * [Addition of the url](https://github.com/bounswe/2021SpringGroup6/commit/375733552732f0a38b0d81e3a63e516e048da36c)
   * [User serializer is added so that we can return the user object easily](https://github.com/bounswe/2021SpringGroup6/commit/74b1af341f1b8e9e6ec157fe9fedaa9ef717a690)
