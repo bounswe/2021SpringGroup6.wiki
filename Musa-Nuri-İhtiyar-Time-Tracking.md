@@ -42,6 +42,41 @@ ________________
 **Type of work:** Documentation\
 **Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/160)
 
+
+# Personal Effort Week 4
+________________
+
+## Forming The Project Structure
+- **Task:** Initializing the project for front-end part.\
+**Duration:** 45 mins\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/193) and [pull request](https://github.com/bounswe/2021SpringGroup6/pull/194).
+
+## Preparing Header For Front-End
+- **Task:** Header part will be permanent for all pages and I have written the code for that part.\
+**Duration:** 1 hour\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/193) and [pull request](https://github.com/bounswe/2021SpringGroup6/pull/195).
+
+## Preparing Sidebar For Front-End
+- **Task:** Sidebar part will be permanent for all pages and I have written the code for that part.\
+**Duration:** 1 hour\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/193) and [pull request](https://github.com/bounswe/2021SpringGroup6/pull/197).
+
+## Preparing Footer For Front-End
+- **Task:** Footer part will be permanent for all pages and I have written the code for that part.\
+**Duration:** 1 hour\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/193) and [pull request](https://github.com/bounswe/2021SpringGroup6/pull/198).
+
+## Preparing Reset Password For Front-End
+- **Task:** One of the functionalities that will be available in the application is password reset operation for users I have started to implement it, yet it hasn't finished yet.\
+**Duration:** 1 hour\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/205).
+
+
 ________________
 # Cmpe 352
 # Personal Effort Week 1
