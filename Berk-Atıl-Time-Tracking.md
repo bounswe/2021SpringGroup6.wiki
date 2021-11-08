@@ -26,6 +26,7 @@
   * [Message filed into the response](https://github.com/bounswe/2021SpringGroup6/commit/273eb5d0faccd2eb7518415850b2ec3b2727a61d): As we talked with Elif, I added message field into our response to add response messages. In the future we will also use message codes.
   * [Register test bug fix and adding path field](https://github.com/bounswe/2021SpringGroup6/commit/61f04f28508e572a92ad17940bc4f01b76544643)
   * [Register bug fix](https://github.com/bounswe/2021SpringGroup6/commit/63b4de02fecb94651604577cdbe3bc818f64c912)
+  * [Return user object after it is added to the db. We do that to make our job easier during tests](https://github.com/bounswe/2021SpringGroup6/commit/6e5e8e6a2c5cdcf49dbfa67a4cf39f9602c39cc5)
 * I stared working on get user endpoint (Related commits are below, the related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/200)):
   * [Initial commit for get user endpoint](https://github.com/bounswe/2021SpringGroup6/commit/c04d6b30830c01df371bee9d7309e40a52bca420)
   * [Addition of the url](https://github.com/bounswe/2021SpringGroup6/commit/375733552732f0a38b0d81e3a63e516e048da36c)
