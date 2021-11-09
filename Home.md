@@ -1,4 +1,4 @@
-# 2021SpringGroup6 (Pluto Group Squad Game Project)
+# 2021SpringGroup6 (Pluto Group - Squad Game Project)
 ## Description
   We are computer engineering students from Boğaziçi University. This is the repository for CmpE 352 Fundamentals of Software Engineering and CmpE 451 Project Development in Software. In this course we deal with the software life cycle and the phases in software development. 
 
