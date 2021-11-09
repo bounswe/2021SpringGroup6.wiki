@@ -33,6 +33,7 @@
    * 1.1.3.3 Users shall be able to see their event history. 
    * 1.1.3.4 Users shall be able to decide which information is visible to others.
    * 1.1.3.5 Users shall be able to see the events they are interested in.
+   * 1.1.3.6 Users shall be able to get a new password when they forget their passwords.
 
 ### 1.2 System Requirements
 * 1.2.1 Event Recommendations
