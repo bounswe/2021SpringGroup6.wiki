@@ -39,7 +39,7 @@
   * [Docker files are created and typo in the name of requirements file is fixed](https://github.com/bounswe/2021SpringGroup6/commit/83f16d65cc85f44312fcdd8ef2a9d051c1652df7)
   * [fix bug in the docker compose file and add environment variables into the app](https://github.com/bounswe/2021SpringGroup6/commit/7409b44843789c458bff1592bb00ac900e85899b)
 * I have added functionality that before application starts, supported sports are added into our database, related commit is [here](https://github.com/bounswe/2021SpringGroup6/commit/c8b5f2c1abfaac277f94986fc05a0648374239b2)
-* I have added .env file to get secret keys, passwords etc.(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/212/commits/7409b44843789c458bff1592bb00ac900e85899b))
+* I have added the code to get secret keys, passwords etc. from .env file (related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/212/commits/7409b44843789c458bff1592bb00ac900e85899b))
 </details>
 <details>
   <summary>CmpE 352</summary>
