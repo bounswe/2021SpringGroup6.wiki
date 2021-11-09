@@ -40,6 +40,10 @@
   * [fix bug in the docker compose file and add environment variables into the app](https://github.com/bounswe/2021SpringGroup6/commit/7409b44843789c458bff1592bb00ac900e85899b)
 * I have added functionality that before application starts, supported sports are added into our database, related commit is [here](https://github.com/bounswe/2021SpringGroup6/commit/c8b5f2c1abfaac277f94986fc05a0648374239b2)
 * I have added the code to get secret keys, passwords etc. from .env file (related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/212/commits/7409b44843789c458bff1592bb00ac900e85899b))
+
+# Week Starting on 09.10.2021
+* I continued working on Get user end point(Related commits are below)
+  * [As we talked in the group meeting, get user endpoint should check if the user wants to see own data or not. Based on this, information that should be returned should change. For now, we haven't implemented visibility so I have just added the if condition and todo](https://github.com/bounswe/2021SpringGroup6/commit/c35856fa445dfdb3f854c102f0ebd61899059acc)
 </details>
 <details>
   <summary>CmpE 352</summary>
