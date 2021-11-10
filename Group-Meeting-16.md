@@ -19,9 +19,10 @@ EKREM YUSUF EKMEKCI
 - Weekly Efforts
 
 ## Results
-- We decided the name of app as Squat Game
+- We decided the name of app as Squat Game  
 - We decided the name of team as Pluto  
-- Weekly efforts should be written [Wiki](https://github.com/bounswe/2021SpringGroup6/wiki)  
+- Weekly efforts should be written [Wiki](https://github.com/bounswe/2021SpringGroup6/wiki) 
+- Responses from backend are discussed  
 
 ## Conclusion
 Necessary actions will be taken according to the results of this meeting.  
