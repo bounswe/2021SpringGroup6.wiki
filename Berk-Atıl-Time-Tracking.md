@@ -45,6 +45,7 @@
 * I continued working on Get user end point(Related commits are below)
   * [As we talked in the group meeting, get user endpoint should check if the user wants to see own data or not. Based on this, information that should be returned should change. For now, we haven't implemented visibility so I have just added the if condition and todo](https://github.com/bounswe/2021SpringGroup6/commit/c35856fa445dfdb3f854c102f0ebd61899059acc)
   * [I made the get user endpoint compatible with scheme and activity scream](https://github.com/bounswe/2021SpringGroup6/commit/9cf752a64dc7576a236344023dac2d539a831ea2)
+  * [I fixed the bug stemming from removing authentication](https://github.com/bounswe/2021SpringGroup6/pull/224/commits/e7180331911f7faf2453bb759db9a9688d6ceb42)
 * I implemented get sports endpoint(Related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/220/commits/cfbfa9158a6d1c1f47c17cad083ed1ec689ab233), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/220))
   * [I removed the authentication requirement for this, since it is possible to get them during registration etc.](https://github.com/bounswe/2021SpringGroup6/pull/220/commits/f996d41fb2a86c06419cdc2b59093fa31b1e4810)
 * I started implementing update user endpoint(Related commits are below).
