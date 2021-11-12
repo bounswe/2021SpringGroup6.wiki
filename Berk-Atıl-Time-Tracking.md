@@ -49,6 +49,7 @@
   * [I removed the authentication requirement for this, since it is possible to get them during registration etc.](https://github.com/bounswe/2021SpringGroup6/pull/220/commits/f996d41fb2a86c06419cdc2b59093fa31b1e4810)
 * I started implementing update user endpoint(Related commits are below).
   * [Initial implementation is made, also as we talked before I make the email field unique](https://github.com/bounswe/2021SpringGroup6/commit/23ad5315ff407ed6b574c92272c076dbd54dff87)
+  * [Tests are added](https://github.com/bounswe/2021SpringGroup6/commit/b98c28c7a438c178be5ddd3091dc13f9db5e7b91)
 </details>
 <details>
   <summary>CmpE 352</summary>
