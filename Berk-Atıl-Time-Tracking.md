@@ -51,6 +51,8 @@
 * I started implementing update user endpoint(Related commits are below).
   * [Initial implementation is made, also as we talked before I make the email field unique](https://github.com/bounswe/2021SpringGroup6/commit/23ad5315ff407ed6b574c92272c076dbd54dff87)
   * [Tests are added](https://github.com/bounswe/2021SpringGroup6/commit/b98c28c7a438c178be5ddd3091dc13f9db5e7b91)
+* I changed the response messages of the register based on the integrity error, also made the transaction atomic(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/226/commits/61c211724721397c16a647f5b9024d9714b639e6), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/226))
+* I made the gender field character(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/227/commits/a2b3d05d3ed58444f887d3774ab4a5e13a37041a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/227))
 </details>
 <details>
   <summary>CmpE 352</summary>
