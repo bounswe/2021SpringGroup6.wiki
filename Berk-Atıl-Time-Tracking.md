@@ -48,9 +48,10 @@
   * [I fixed the bug stemming from removing authentication](https://github.com/bounswe/2021SpringGroup6/pull/224/commits/e7180331911f7faf2453bb759db9a9688d6ceb42)
 * I implemented get sports endpoint(Related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/220/commits/cfbfa9158a6d1c1f47c17cad083ed1ec689ab233), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/220))
   * [I removed the authentication requirement for this, since it is possible to get them during registration etc.](https://github.com/bounswe/2021SpringGroup6/pull/220/commits/f996d41fb2a86c06419cdc2b59093fa31b1e4810)
-* I started implementing update user endpoint(Related commits are below).
+* I started implementing update user endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/234)).
   * [Initial implementation is made, also as we talked before I make the email field unique](https://github.com/bounswe/2021SpringGroup6/commit/23ad5315ff407ed6b574c92272c076dbd54dff87)
   * [Tests are added](https://github.com/bounswe/2021SpringGroup6/commit/b98c28c7a438c178be5ddd3091dc13f9db5e7b91)
+  * [I made the transaction atomic so that rollback is possible, also added check if the skill exists](https://github.com/bounswe/2021SpringGroup6/pull/234/commits/5c11ad962bda2527cf67ccc22f0a1b49d17ea66f)
 * I changed the response messages of the register based on the integrity error, also made the transaction atomic(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/226/commits/61c211724721397c16a647f5b9024d9714b639e6), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/226))
 * I made the gender field character(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/227/commits/a2b3d05d3ed58444f887d3774ab4a5e13a37041a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/227))
 </details>
