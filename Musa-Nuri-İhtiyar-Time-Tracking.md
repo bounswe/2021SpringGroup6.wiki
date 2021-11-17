@@ -77,6 +77,20 @@ ________________
 **Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/205).
 
 
+# Personal Effort Week 5
+________________
+
+## Password Reset Page
+- **Task:** The page for password reset part has been prepared.\
+**Duration:** 1.5 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/205) and [pull request](https://github.com/bounswe/2021SpringGroup6/pull/235).
+
+## Dockerization Of Front-End Part
+- **Task:** Dockerization was an important step for the deployment of the front-end part, so I have tried to understand how we can do that, yet I couldn't find a solution which really work for us; therefore, I need to spend more time for that I guess.\
+**Duration:** 30 mins\
+**Type of work:** Research\
+
 ________________
 # Cmpe 352
 # Personal Effort Week 1
