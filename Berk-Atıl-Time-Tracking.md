@@ -54,6 +54,8 @@
   * [I made the transaction atomic so that rollback is possible, also added check if the skill exists](https://github.com/bounswe/2021SpringGroup6/pull/234/commits/5c11ad962bda2527cf67ccc22f0a1b49d17ea66f)
 * I changed the response messages of the register based on the integrity error, also made the transaction atomic(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/226/commits/61c211724721397c16a647f5b9024d9714b639e6), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/226))
 * I made the gender field character(related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/227/commits/a2b3d05d3ed58444f887d3774ab4a5e13a37041a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/227))
+# Week Starting on 16.11.2021
+* I fixed the bug related to first name, I fixed the bug related to external sports api(Related commits are [sports api](https://github.com/bounswe/2021SpringGroup6/pull/249/commits/7909fe5ae7c5579162f6d1b9fb3bdcedf7f369c6), [name bug](https://github.com/bounswe/2021SpringGroup6/pull/249/commits/de43ecf9924f2627bb1444b716bc47d935bc1fd2), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/249))
 </details>
 <details>
   <summary>CmpE 352</summary>
