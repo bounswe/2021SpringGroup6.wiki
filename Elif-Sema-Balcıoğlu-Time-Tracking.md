@@ -415,8 +415,50 @@ Spring Break
 
 **Date:** 23.10.2021   
 **Task:** Create A API Plan Documentation Page          
-**Details:** To take notes of the API enpoints plans we make on our meetings, I created a Wiki page and added the enpoints we discussed so far. It can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/API-Plan-Documentation)                   
+**Details:** To take notes of the API endpoints plans we make on our meetings, I created a Wiki page and added the endpoints we discussed so far. It can be found [here](https://github.com/bounswe/2021SpringGroup6/wiki/API-Plan-Documentation)                   
 **Duration:** 1 hour  
 **Type of Work:** Documentation  
+
+----
+At the end of week 2, we started implementation, from this point I will document the time tracking with a focus on contributions.
+- **24.10.2021** I researched a data validation library, at the end I decided using serializers was the way to go. Resources can be found on related issue [#143](https://github.com/bounswe/2021SpringGroup6/issues/143)
+- **24.10.2021** For the Validation For Sport Email Surname Skill_level #162 pull request I made the following commits:
+  - [Validation for email](https://github.com/bounswe/2021SpringGroup6/pull/162/commits/e84650f9576e6dc879843f3fd586cd4459747d4c): used serializers.EmailField for email validation.
+  - [Validation for Surname](https://github.com/bounswe/2021SpringGroup6/pull/162/commits/3e250dac5a33e5128ce35fafff86c3f1e624f2ab): I wrote a RegexValidator for the surname field with only English characters and dot.
+  - [Validation For Sport-Skill Level](https://github.com/bounswe/2021SpringGroup6/pull/162/commits/9ffd7035f1a5a6f2ea7f392226d6fed8f8236a9e): I created a sport-skill level serializer. 
+
+# Week 3
+- **28.10.2021** I opened the pull request [#162](https://github.com/bounswe/2021SpringGroup6/pull/162) and Berk's review.
+- **30.10.2021** I resolved the review of Berk on pull request [#162](https://github.com/bounswe/2021SpringGroup6/pull/162) with the commit [Change surname field name](https://github.com/bounswe/2021SpringGroup6/pull/162/commits/9ffd7035f1a5a6f2ea7f392226d6fed8f8236a9e). Then Berk merged the pull request.
+- **1.11.2021** I updated my sequence diagram on [searching and filtering events](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#4-searching-and-filtering-events). Details on the issue [#189](https://github.com/bounswe/2021SpringGroup6/issue/189)
+# Week 4
+- **2.11.2021** I started working on the login endpoint RELATED ISSUE. Related commits:
+  - [Add gitignore](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/2eb2fe4893cd08d83ddfd0de0568e090d6e0ff97): I added the gitignore file to make sure unwanted files are not pushed to GitHub.
+  - [Change psycopg2 version ](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/30cdfc6cbf896d86194a124a58e2f5a86578be95): Since the version Berk provided did not work on my environment, we decided to change the version.
+  - [Add urls to application](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/300e88523e55cb6614e4222788f1eef62b7f3202): I added the login url. 
+  - [Update generic regex validators](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/623f08652ea1210dcf03a23756641f84fd708c86): I added RegexValidator for passwords and texts with only English characters, numbers and dot.
+  - [Create guest class](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/1065479580ca0b0f773601c09d6f497a9f3c61d7): I implemented the Guest class with login function as stated in the class diagram.
+  - [Create login validator](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/ec2a5973e4e152d48bd79ad5bfbd498e5f647913): I created the validator for the request body of the login using serializers.
+  - [Create login endpoint](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/14edac3997f357085cbd450e16e52221e2768d64): I implemented the login endpoint with error handling.
+  - [Create login unit tests](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/a5060b02771ec57eda5a097888778579423cecad): I created 7 unit tests for the login functionality.
+
+- **6.11.2021** I added the success test for the login endpoint [Add Success Test](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/3b98240a348ec770a8735c19ebb18a26fd8054aa). On [Make login input required](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/2794aa3d78cc5dc073834ab17e921bcc2c1254c1) and [Add password to user validation](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/f26799840541759991c6e49a6b30720d96ce3a72), I fixed some validation issues and resolved Berk's review. Then the pull request [#201](https://github.com/bounswe/2021SpringGroup6/pull/201) was merged. 
+
+# Week 5
+- **7.11.2021** I started working on the follow related endpoints RELATED ISSUE. Related commits:
+  - [Create follow function on User class](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/cf680f81303ffd45c38e24d8e7e353ff05cd48c9): I created the follow function at User model, which adds the following relationship to the database.
+  - [Create Follow Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/0e29b6f114e2b162131c7f16deefc6c5c15e229f): I implemented the follow endpoint with error handling.
+  - [Create Unfollow User Function](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/682a3844416b59b3f31dd407a3affa0e28996e5f): I created the unfollow function at User model, which removes the following relationship from the database. 
+  - [Create Unfollow Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/34a9820d69ed6df0d7b56b1a3313858b281e82d1): I implemented the unfollow endpoint with error handling.
+
+- **12.11.2021** I added more commits to follow branch RELATED ISSUE. Related commits:
+  - [Add Get_following function](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/59f01c3a306f5715100a0b83f2ec86be50c7aa89): I created the get_following function at User model, which returns a collection of the following activities of a user. For this enpoint Jsonld with Activity Streams is used. 
+  - [Add get_following View](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/ce1876cdc5e83af15b430b022804d4d0ba481ec5): I implemented the get_following  endpoint which uses the above function.
+  - [Add Get_follower Function](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/16eb7b3b1ec4cbdc4c5bdc54de0128f45e1353bf):  I created the get_follower function at User model, which returns a collection of the following activities of a user where user is the object. For this enpoint Jsonld with Activity Streams is used. 
+  - [Add get_follower View](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/1eb72086b420a474a8ee1000945985bc3e0aed95): I implemented the get_follower  endpoint which uses the above function.
+
+# Week 6
+
+- **15.11.2021** I added follow tests RELATED ISSUE. There are in total 10 unit tests. Related commit [Add Follow Test](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/65c526e064eb864f2adeb0f9b64cbb4f50b64286).
 
 
