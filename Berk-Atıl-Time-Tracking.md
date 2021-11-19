@@ -58,6 +58,7 @@
 * I fixed the bug related to first name, I fixed the bug related to external sports api(Related commits are [sports api](https://github.com/bounswe/2021SpringGroup6/pull/249/commits/7909fe5ae7c5579162f6d1b9fb3bdcedf7f369c6), [name bug](https://github.com/bounswe/2021SpringGroup6/pull/249/commits/de43ecf9924f2627bb1444b716bc47d935bc1fd2), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/249))
 * I have started implementing Set visibility endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/250))
   * [add set visibility endpoint, change get user message for unauthorization](https://github.com/bounswe/2021SpringGroup6/pull/250/commits/b0420ec314771c25aadc21f3f17b768ff41043c7)
+  * [bug fix](https://github.com/bounswe/2021SpringGroup6/pull/250/commits/44ac52cd2ed6874730c157b97e82d61591eb3384)
 </details>
 <details>
   <summary>CmpE 352</summary>
