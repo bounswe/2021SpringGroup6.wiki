@@ -63,7 +63,7 @@
   * [add block endpoint](https://github.com/bounswe/2021SpringGroup6/pull/252/commits/acfaae0e4cef0189e523373571380628209d4d78)
 * I have started implementing Delete user endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/253))
   * [add delete endpoint](https://github.com/bounswe/2021SpringGroup6/pull/253/commits/8bcc3644818cf9311f5e88cddf4bd2924c59d4ef)
-* I have made sports compatible with Scheme(Related commit is  [here](https://github.com/bounswe/2021SpringGroup6/pull/251/commits/6d11bbddc527e01dc4e75fbe8243d1cc9ea1620a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/251))
+* I have made get sports endpoint compatible with Scheme(Related commit is  [here](https://github.com/bounswe/2021SpringGroup6/pull/251/commits/6d11bbddc527e01dc4e75fbe8243d1cc9ea1620a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/251))
 </details>
 <details>
   <summary>CmpE 352</summary>
