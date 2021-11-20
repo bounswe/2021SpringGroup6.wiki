@@ -424,7 +424,7 @@ Example Response:
 **Expected Response When No Error:**
 ```
 {
-             ['soccer','basketball',...]
+            "sport_names": ['soccer','basketball',...]
 }
 ```
 **Responses:**   
@@ -432,7 +432,7 @@ Example Response:
 Example Response:
 ```
 {
-              ['soccer','basketball',...]
+            "sport_names": ['soccer','basketball',...]
 }
 ```
 **500:**"There is an internal error, try again later."   
