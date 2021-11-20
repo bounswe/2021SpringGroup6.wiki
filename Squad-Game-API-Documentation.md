@@ -5,6 +5,7 @@
   + [/users/logout POST - Logout](#userslogout-post---logout)
   + [/users/<user_id>/following POST - Follow User](#usersuser_idfollowing-post---follow-user)  
   + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
+  + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
 
 
 ## User Related Endpoints
