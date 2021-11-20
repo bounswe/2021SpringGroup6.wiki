@@ -321,39 +321,40 @@ Authorization: Token <Token of the user>
              "@context": Context of the user based on scheme.
              "@id": Id of the user.
              "knowsAbout": Skill levels of the user for different sports.
-             "@type"
+             "@type":
 }
 ```
 **Responses:**   
-**200:** "User is authenticated."
+**200:** "User is returned."
 Example Response:
 ```
 {
-              "token": "952c07e2afc8fd0307fd3eb5c130526d3d43ac3c",
-              "user_id": 5,
+             "email": "berk@g.com",
+             "user_id": 1,
+             "name": "Berk",
+             "familyName": "",
+             "birthDate": null,
+             "gender": "male",
+             "@context": "https://schema.org/Person",
+             "@id": 1,
+             "knowsAbout": [
+                           {
+                            "@type": "PropertyValue",
+                            "name": "soccer",
+                            "value": 2
+                           }]
+             "@type": "Person"
 }
 ```
-**400:** "Body parameters are not correct."  
+**401:** "User does not exist"  
 Example Response:
 ```
 {
-    "message": {
-        "identifier": [
-            "Ensure this field has at least 3 characters."
-        ]
-    }
+    "message": "User id does not exist"
 }
-``` 
-**403:** "Credentials are not correct."  
-Example Response:
+**500:**"An error occured, please try again later"   
 ```
 {
-    "message": "Check credentials."
-}
-``` 
-**500:**"There is an error, try later."   
-```
-{
-    "message": "Try later."
+    "message": "An error occured, please try again later"
 }
 ```
