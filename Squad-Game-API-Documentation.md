@@ -6,6 +6,8 @@
   + [/users/<user_id>/following POST - Follow User](#usersuser_idfollowing-post---follow-user)  
   + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
+* [Sport Related Endpoints](#sport-related-endpoints)
+  + [/sports GET - Get Sports](#sports-get---get-sports)
 
 
 ## User Related Endpoints
@@ -297,7 +299,7 @@ Example Response:
 ### /users/<user_id> GET - Get User
 **Endpoint:** /users/<user_id>  
 **Method:** GET   
-**Authorization:** Not Needed to see other users but needed to see own data.
+**Authorization:** Not Needed to see other users but needed to see own data.  
 **Author:** Berk Atıl  
 
 **Path Parameters:** 
@@ -353,9 +355,39 @@ Example Response:
 {
     "message": "User id does not exist"
 }
-**500:**"An error occured, please try again later"   
+```
+**500:** "An error occurred, please try again later"   
 ```
 {
-    "message": "An error occured, please try again later"
+    "message": "An error occurred, please try again later"
+}
+```
+
+## Sport Related Endpoints
+
+### /sports GET - Get Sports
+**Endpoint:** /sports  
+**Method:** GET   
+**Authorization:** Not Needed.   
+**Author:** Berk Atıl  
+
+**Expected Response When No Error:**
+```
+{
+             ['soccer','basketball',...]
+}
+```
+**Responses:**   
+**200:** "Sports are returned"
+Example Response:
+```
+{
+              ['soccer','basketball',...]
+}
+```
+**500:**"There is an internal error, try again later."   
+```
+{
+    "message": "There is an internal error, try again later."
 }
 ```
