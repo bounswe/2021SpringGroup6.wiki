@@ -191,7 +191,7 @@ Authorization: Token <Token of the user>
 }
 ```
 **Responses:**   
-**200:** "User successfully followed."
+**200:** "User successfully followed."   
 **401:** "Invalid token."  
 Example Response:
 ```
@@ -261,7 +261,7 @@ Authorization: Token <Token of the user>
 }
 ```
 **Responses:**   
-**200:** "User successfully unfollowed."
+**200:** "User successfully unfollowed."   
 **401:** "Invalid token."  
 Example Response:
 ```
@@ -598,8 +598,8 @@ Example Response:
 {
     "message": "If email provided is correct, a reset password is sent, please check spam."
 }
-``` 
-**401:** "Invalid token."  
+```  
+**401:** "Already logged in."   
 Example Response:
 ```
 {
