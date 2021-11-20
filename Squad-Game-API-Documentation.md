@@ -12,8 +12,8 @@
 
 ## User Related Endpoints
 
-### /users POST - Create a User
-**Endpoint:** /users 
+### /users POST - Create a User   
+**Endpoint:** /users    
 **Method:** POST   
 **Authorization:** Not Needed   
 **Author:** Berk Atıl  
@@ -27,7 +27,7 @@
              “familyName” : Last name of the user.
              “birthDate” : Birth date of the user. It should be YYYY-MM-DD format.
              “gender” : Gender of the user. It can be male, female or decline_to_report.
-             “gender” : Skill levels of the user for different sports. It is a list of dictionaries and each dictionary contain sport name and skill level
+             “sports” : Skill levels of the user for different sports. It is a list of dictionaries and each dictionary contain sport name and skill level
 }
 ```
 **Responses:**   
@@ -354,6 +354,57 @@ Example Response:
 ```
 {
     "message": "User id does not exist"
+}
+```
+**500:** "An error occurred, please try again later"   
+```
+{
+    "message": "An error occurred, please try again later"
+}
+```
+
+### /users/<user_id> PUT - Update User Information
+**Endpoint:** /users/<user_id>  
+**Method:** PUT    
+**Authorization:** Needed  
+**Author:** Berk Atıl  
+
+**Path Parameters:** 
+```
+user_id: user_id of the desired user, integer.
+```
+
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:** 
+```
+ {
+             “email” :Email of the user
+             “name” : First name of the user.
+             “familyName” : Last name of the user.
+             “birthDate” : Birth date of the user. It should be YYYY-MM-DD format.
+             “gender” : Gender of the user. It can be male, female or decline_to_report.
+             “sports” : Skill levels of the user for different sports. It is a list of dictionaries and each dictionary contain sport name and skill level
+}
+```
+**Responses:**   
+**200:** "User information is updated."
+**400:** "Input not correct."   
+```
+{
+    "gender": [
+        "The gender could be male, female or decline_to_report."
+    ]
+}
+```
+```
+**401:** "Login required"  
+Example Response:
+```
+{
+    "message": "Login required."
 }
 ```
 **500:** "An error occurred, please try again later"   
