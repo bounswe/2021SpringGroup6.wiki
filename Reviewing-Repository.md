@@ -3,7 +3,7 @@ For the first week's assignment, we have taken following actions
 * [#104](https://github.com/bounswe/2021SpringGroup6/issues/104)
 * [#1](https://github.com/bounswe/2021SpringGroup6/issues/1)
 ## Reviewing requirements
-**Added Requirements:** 1.1.3.5, 1.2.2.6, 1.3.2.3.2, 2.4   
+**Added Requirements:** 1.1.3.5, 1.2.2.6, 1.2.4.9, 1.3.2.3.2, 2.4   
 **Changed Requirements:** 1.1.3.1, 1.5.1.1, 1.5.1.2
 ## Updating [communication plan](https://github.com/bounswe/2021SpringGroup6/wiki/Communication-Plan) both for general meetings and domain specific meetings
 **Related Issues:**  
