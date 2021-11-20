@@ -6,6 +6,7 @@
   + [/users/<user_id>/following POST - Follow User](#usersuser_idfollowing-post---follow-user)  
   + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
+  + [/users/<user_id> PUT - Update User Information](#usersuser_id-put--update-user-information)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 
