@@ -1,8 +1,12 @@
 # API Documentation
 * [User Related Endpoints](#user-related-endpoints)
   + [/users POST - Create a User](#users-post---create-a-user)
-  + [/users/login/ POST - Login](#users-post---login)
-  
+  + [/users/login POST - Login](#userslogin-post---login)
+  + [/users/logout POST - Logout](#userslogout-post---logout)
+  + [/users/<user_id>/following POST - Follow User](#usersuser_idfollowing-post---follow-user)  
+  + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
+
+
 ## User Related Endpoints
 
 ### /users POST - Create a User
@@ -65,7 +69,7 @@ Example Response:
 ```
 
 
-### /users/login/ POST - Login
+### /users/login POST - Login
 **Endpoint:** /users/login/  
 **Method:** POST   
 **Authorization:** Not Needed   
@@ -118,3 +122,170 @@ Example Response:
 }
 ```
 
+
+### /users/logout POST - Logout
+**Endpoint:** /users/logout/  
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu   
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Expected Response When No Error:**
+```
+{
+    "message": "Successfully logged out."
+}
+```
+**Responses:**   
+**200:** "User successfully logged out."
+Example Response:
+```
+{
+    "message": "Successfully logged out."
+}
+```
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+
+
+### /users/<user_id>/following POST - Follow User
+**Endpoint:** /users/<user_id>/following/  
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu   
+**Path Parameters:** 
+```
+user_id: user_id of the following user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:**  
+```
+{
+             “user_id”: Id of the user to follow. required
+}
+```
+**Responses:**   
+**200:** "User successfully followed."
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**403:** "Not allowed to follow for another user."   
+```
+{
+    "message": "Not allowed to follow for another user."
+}
+```
+**400:** "Input not correct."   
+```
+{
+    "user_id": [
+        "A valid integer is required."
+    ]
+}
+```
+```
+{
+    "message": "User cannot follow itself."
+}
+```
+```
+{
+    "message": "Enter a valid user_id to follow."
+}
+```
+```
+{
+    "message": "User already followed."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+
+
+### /users/<user_id>/following DELETE - Unfollow User
+**Endpoint:** /users/<user_id>/following/  
+**Method:** DELETE 
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu   
+**Path Parameters:** 
+```
+user_id: user_id of the following user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:**  
+```
+{
+             “user_id”: Id of the user to unfollow. required
+}
+```
+**Responses:**   
+**200:** "User successfully unfollowed."
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**403:** "Not allowed to unfollow for another user."   
+```
+{
+    "message": "Not allowed to unfollow for another user."
+}
+```
+**400:** "Input not correct."   
+```
+{
+    "user_id": [
+        "A valid integer is required."
+    ]
+}
+```
+```
+{
+    "message": "Enter a valid user_id to follow."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
