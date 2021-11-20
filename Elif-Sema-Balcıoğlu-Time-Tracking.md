@@ -421,6 +421,7 @@ Spring Break
 
 ----
 At the end of week 2, we started implementation, from this point I will document the time tracking with a focus on contributions.
+- **23.10.2021** I reviewed Berk's pull request [here](https://github.com/bounswe/2021SpringGroup6/pull/154#issuecomment-950160882).
 - **24.10.2021** I researched a data validation library, at the end I decided using serializers was the way to go. Resources can be found on related issue [#143](https://github.com/bounswe/2021SpringGroup6/issues/143)
 - **24.10.2021** For the [Validation For Sport Email Surname Skill_level #162](https://github.com/bounswe/2021SpringGroup6/pull/162) pull request with related issues [#143](https://github.com/bounswe/2021SpringGroup6/issues/143) [#147](https://github.com/bounswe/2021SpringGroup6/issues/147) [#150](https://github.com/bounswe/2021SpringGroup6/issues/150) [#153](https://github.com/bounswe/2021SpringGroup6/issues/153)  I made the following commits:
   - [Validation for email](https://github.com/bounswe/2021SpringGroup6/pull/162/commits/e84650f9576e6dc879843f3fd586cd4459747d4c): used serializers.EmailField for email validation.
@@ -429,9 +430,15 @@ At the end of week 2, we started implementation, from this point I will document
 
 # Week 3
 - **28.10.2021** I opened the pull request [Validation For Sport Email Surname Skill_level #162](https://github.com/bounswe/2021SpringGroup6/pull/162) and Berk's review.
+- **30.10.2021** I reviewed Berk's pull request on [Validators for name, password, birth Date and gender, also db models #181](https://github.com/bounswe/2021SpringGroup6/pull/181). My comments can be found [here](https://github.com/bounswe/2021SpringGroup6/pull/181#issuecomment-955390925) and [here](https://github.com/bounswe/2021SpringGroup6/pull/181#issuecomment-955445037).
 - **30.10.2021** I resolved the review of Berk on pull request [Validation For Sport Email Surname Skill_level #162](https://github.com/bounswe/2021SpringGroup6/pull/162) with the commit [Change surname field name](https://github.com/bounswe/2021SpringGroup6/pull/162/commits/9ffd7035f1a5a6f2ea7f392226d6fed8f8236a9e). Then Berk merged the pull request.
+
+- **1.11.2021** I reviewed Berk's pull request on register. [One of them](https://github.com/bounswe/2021SpringGroup6/pull/188#pullrequestreview-794430117) was related to return message and [the other one](https://github.com/bounswe/2021SpringGroup6/pull/188#pullrequestreview-794439101) was related to the use of Schema.org
+
 - **1.11.2021** I updated my sequence diagram on [searching and filtering events](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams#4-searching-and-filtering-events). Details on the issue [#189](https://github.com/bounswe/2021SpringGroup6/issue/189)
 # Week 4
+
+- **2.11.2021** I reviewed Berk's pull request on register. [One review](https://github.com/bounswe/2021SpringGroup6/pull/188#pullrequestreview-795305943) I had was about using validated data not the incoming data. Berk fixed if afterwards.
 - **2.11.2021** I started working on the login endpoint [#173](https://github.com/bounswe/2021SpringGroup6/issues/173). Related commits:
   - [Add gitignore](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/2eb2fe4893cd08d83ddfd0de0568e090d6e0ff97): I added the gitignore file to make sure unwanted files are not pushed to GitHub.
   - [Change psycopg2 version ](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/30cdfc6cbf896d86194a124a58e2f5a86578be95): Since the version Berk provided did not work on my environment, we decided to change the version.
@@ -441,6 +448,8 @@ At the end of week 2, we started implementation, from this point I will document
   - [Create login validator](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/ec2a5973e4e152d48bd79ad5bfbd498e5f647913): I created the validator for the request body of the login using serializers.
   - [Create login endpoint](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/14edac3997f357085cbd450e16e52221e2768d64): I implemented the login endpoint with error handling.
   - [Create login unit tests](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/a5060b02771ec57eda5a097888778579423cecad): I created 7 unit tests for the login functionality.
+
+- **6.11.2021** I reviewed Berk's pull request on register. [One review](https://github.com/bounswe/2021SpringGroup6/pull/188#pullrequestreview-799468960) I had was about returning an object instead of string.
 
 - **6.11.2021** I added the success test for the login endpoint [Add Success Test](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/3b98240a348ec770a8735c19ebb18a26fd8054aa). On [Make login input required](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/2794aa3d78cc5dc073834ab17e921bcc2c1254c1) and [Add password to user validation](https://github.com/bounswe/2021SpringGroup6/pull/201/commits/f26799840541759991c6e49a6b30720d96ce3a72), I fixed some validation issues and resolved Berk's review. Then the pull request [#201](https://github.com/bounswe/2021SpringGroup6/pull/201) was merged. 
 
@@ -455,6 +464,8 @@ At the end of week 2, we started implementation, from this point I will document
   - [Add Token Authentication To Login](https://github.com/bounswe/2021SpringGroup6/pull/213/commits/6da01e2aab291b224fb7df73c72613f2ea4b4433): I added the token authentication to login endpoint.
   - [Add Already Logged In Test](https://github.com/bounswe/2021SpringGroup6/pull/213/commits/104c5cf5e2bba99c66c21487a8cce8f7a02b4d9a): I added the unit test for already logged in users.
 
+- **8.11.2021** On Berk's pull request on help tester function, I requested for the function to return the user also in [my review](https://github.com/bounswe/2021SpringGroup6/pull/209#pullrequestreview-799781720) since it would be easier to use in the tests.
+
 - **8.11.2021** Since Berk created a helper function for the test, I updated login tests accordingly [#214](https://github.com/bounswe/2021SpringGroup6/issues/214). Then I opened the pull request [Add create_mock_user To Fix Test](https://github.com/bounswe/2021SpringGroup6/pull/216) and wanted Berk's review. 
 
 # Week 5
@@ -466,6 +477,8 @@ At the end of week 2, we started implementation, from this point I will document
 
 
 - **10.11.2021** I resolved the reviews of Berk on pull request [Create Logout Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/218). Related commits: [Delete Unnecessary Import](https://github.com/bounswe/2021SpringGroup6/pull/218/commits/158163556a87b597e5ceab2de634a24751f39323), [Delete Unnecessary Comment](https://github.com/bounswe/2021SpringGroup6/pull/218/commits/a4ea83651f4bea4d0ee5646f7a063a512c1942c9) [Change Response Status From 200 To 401](https://github.com/bounswe/2021SpringGroup6/pull/218/commits/62a4e23cc7c3b9a865a45a5feab11b86b4adf715)
+
+- **11.11.2021** I reviewed Berk's pull request on get user endpoint. [One review](https://github.com/bounswe/2021SpringGroup6/pull/200#pullrequestreview-803722963) I had was about whether to allow unauthorized users to view other users, after discussing with the team, we decided that the should and Berk changed the code accordingly. [Another review](https://github.com/bounswe/2021SpringGroup6/pull/200#pullrequestreview-803732628) was about using Schema.org properties correctly and after discussing with Berk we decided on a convention.
 
 - **12.11.2021** I added more commits to follow branch for get following and follower functionalities [#170](https://github.com/bounswe/2021SpringGroup6/issues/170) [#171](https://github.com/bounswe/2021SpringGroup6/issues/171) . Related commits:
   - [Add Get_following function](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/59f01c3a306f5715100a0b83f2ec86be50c7aa89): I created the get_following function at User model, which returns a collection of the following activities of a user. For this enpoint Jsonld with Activity Streams is used. 
