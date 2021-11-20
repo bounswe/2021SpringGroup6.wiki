@@ -6,7 +6,7 @@
   + [/users/<user_id>/following POST - Follow User](#usersuser_idfollowing-post---follow-user)  
   + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
-  + [/users/<user_id> PUT - Update User Information](#usersuser_id-put--update-user-information)
+  + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 
@@ -374,7 +374,6 @@ Example Response:
 ```
 user_id: user_id of the desired user, integer.
 ```
-
 **Header Parameters:** 
 ```
 Authorization: Token <Token of the user>
@@ -399,7 +398,6 @@ Authorization: Token <Token of the user>
         "The gender could be male, female or decline_to_report."
     ]
 }
-```
 ```
 **401:** "Login required"  
 Example Response:
