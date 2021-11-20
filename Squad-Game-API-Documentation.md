@@ -9,6 +9,7 @@
   + [/users/<user_id>/follower GET - Get Users Follow User](#usersuser_idfollower-get---get-users-follow-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
+  + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 
@@ -577,6 +578,51 @@ Example Response:
     "message": "An error occurred, please try again later"
 }
 ```
+
+
+### /users/recover POST - Recover Password
+**Endpoint:** /users/recover   
+**Method:** POST   
+**Authorization:** Needed     
+**Author:** Elif Sema Balcıoğlu   
+**Body Parameters:**  
+```
+{
+             “email”: email of the user who forgot their password. required
+}
+```
+**Responses:**   
+**200:** "User successfully unfollowed."
+Example Response:
+```
+{
+    "message": "If email provided is correct, a reset password is sent, please check spam."
+}
+``` 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Already logged in use change password on settings instead."
+}
+``` 
+**400:** "Input not correct."   
+```
+{
+    "message": {
+        "email": [
+            "Enter a valid email address."
+        ]
+    }
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+
 
 ## Sport Related Endpoints
 
