@@ -67,6 +67,7 @@
    * 1.2.4.6 Users shall be able to block other users from their profile pages.
    * 1.2.4.7 Users cannot see the profile of the user who blocks them. 
    * 1.2.4.8 Users cannot move to the profile page of the user who blocks them when they see him/her on the event attendee list.
+   * 1.2.4.9 Users shall be able to follow other users from their profile pages.
 
 ### 1.3 Event Requirements
 * 1.3.1 Creation and Cancellation
