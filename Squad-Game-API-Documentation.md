@@ -5,6 +5,8 @@
   + [/users/logout POST - Logout](#userslogout-post---logout)
   + [/users/<user_id>/following POST - Follow User](#usersuser_idfollowing-post---follow-user)  
   + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
+  + [/users/<user_id>/following GET - Get Users Followed By User](#usersuser_idfollowing-get---get-users-followed-by-user) 
+  + [/users/<user_id>/follower GET - Get Users Follow User](#usersuser_idfollower-get---get-users-follow-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
 * [Sport Related Endpoints](#sport-related-endpoints)
@@ -288,6 +290,169 @@ Example Response:
 ```
 {
     "message": "Enter a valid user_id to follow."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+### /users/<user_id>/following GET - Get Users Followed By User
+**Endpoint:** /users/<user_id>/following 
+**Method:** GET  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu   
+**Path Parameters:** 
+```
+user_id: user_id of the following user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Responses:**   
+**200:** 
+Example Response:
+```
+{
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "summary": "lion3's following activities.",
+    "type": "Collection",
+    "total_items": 1,
+    "items": [
+        {
+            "@context": "https://www.w3.org/ns/activitystreams",
+            "summary": "lion3 followed esb",
+            "type": "Follow",
+            "actor": {
+                "type": "https://schema.org/Person",
+                "@id": 16,
+                "identifier": "lion3"
+            },
+            "object": {
+                "type": "https://schema.org/Person",
+                "@id": 3,
+                "identifier": "esb"
+            }
+        }
+    ]
+}
+``` 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**400:** "Input not correct."   
+
+```
+{
+    "message": "User does not exist."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+
+### /users/<user_id>/follower GET - Get Users Follow User
+**Endpoint:** /users/<user_id>/follower 
+**Method:** GET  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu   
+**Path Parameters:** 
+```
+user_id: user_id of the following user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Responses:**   
+**200:** 
+Example Response:
+```
+{
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "summary": "esb's being followed activities.",
+    "type": "Collection",
+    "total_items": 3,
+    "items": [
+        {
+            "@context": "https://www.w3.org/ns/activitystreams",
+            "summary": "lion followed esb",
+            "type": "Follow",
+            "actor": {
+                "type": "https://schema.org/Person",
+                "@id": 8,
+                "identifier": "lion"
+            },
+            "object": {
+                "type": "https://schema.org/Person",
+                "@id": 3,
+                "identifier": "esb"
+            }
+        },
+        {
+            "@context": "https://www.w3.org/ns/activitystreams",
+            "summary": "esb18 followed esb",
+            "type": "Follow",
+            "actor": {
+                "type": "https://schema.org/Person",
+                "@id": 10,
+                "identifier": "esb18"
+            },
+            "object": {
+                "type": "https://schema.org/Person",
+                "@id": 3,
+                "identifier": "esb"
+            }
+        },
+        {
+            "@context": "https://www.w3.org/ns/activitystreams",
+            "summary": "lion3 followed esb",
+            "type": "Follow",
+            "actor": {
+                "type": "https://schema.org/Person",
+                "@id": 16,
+                "identifier": "lion3"
+            },
+            "object": {
+                "type": "https://schema.org/Person",
+                "@id": 3,
+                "identifier": "esb"
+            }
+        }
+    ]
+}
+``` 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**400:** "Input not correct."   
+
+```
+{
+    "message": "User does not exist."
 }
 ```
 **500:**"There is an error, try later."   
