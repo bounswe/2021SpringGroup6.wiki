@@ -1,6 +1,7 @@
 # API Documentation
 * [User Related Endpoints](#user-related-endpoints)
   + [/users POST - Create a User](#users-post---create-a-user)
+  + [/users/login/ POST - Login](#users-post---login)
   
 ## User Related Endpoints
 
@@ -62,3 +63,58 @@ Example Response:
               "error": "Service Unavailable"
 }
 ```
+
+
+### /users/login/ POST - Login
+**Endpoint:** /users/login/  
+**Method:** POST   
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu   
+**Body Parameters:** 
+```
+ {
+             “identifier” : Identifier(username) of the user. required
+             “password” : Password of the user. required
+}
+```
+**Expected Response When No Error:**
+```
+{
+             "token": Authorization token for the user.
+             "user_id": Id of the user.
+}
+```
+**Responses:**   
+**200:** "User is authenticated."
+Example Response:
+```
+{
+              "token": "952c07e2afc8fd0307fd3eb5c130526d3d43ac3c",
+              "user_id": 5,
+}
+```
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+    "message": {
+        "identifier": [
+            "Ensure this field has at least 3 characters."
+        ]
+    }
+}
+``` 
+**403:** "Credentials are not correct."  
+Example Response:
+```
+{
+    "message": "Check credentials."
+}
+``` 
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+
