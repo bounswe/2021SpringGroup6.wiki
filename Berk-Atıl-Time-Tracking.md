@@ -59,6 +59,11 @@
 * I have started implementing Set visibility endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/250))
   * [add set visibility endpoint, change get user message for unauthorization](https://github.com/bounswe/2021SpringGroup6/pull/250/commits/b0420ec314771c25aadc21f3f17b768ff41043c7)
   * [bug fix](https://github.com/bounswe/2021SpringGroup6/pull/250/commits/44ac52cd2ed6874730c157b97e82d61591eb3384)
+* I have started implementing Block endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/252))
+  * [add block endpoint](https://github.com/bounswe/2021SpringGroup6/pull/252/commits/acfaae0e4cef0189e523373571380628209d4d78)
+* I have started implementing Delete user endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/253))
+  * [add delete endpoint](https://github.com/bounswe/2021SpringGroup6/pull/253/commits/8bcc3644818cf9311f5e88cddf4bd2924c59d4ef)
+* I have made sports compatible with Scheme(Related commit is  [here](https://github.com/bounswe/2021SpringGroup6/pull/251/commits/6d11bbddc527e01dc4e75fbe8243d1cc9ea1620a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/251))
 </details>
 <details>
   <summary>CmpE 352</summary>
