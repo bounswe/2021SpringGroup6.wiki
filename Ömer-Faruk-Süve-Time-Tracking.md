@@ -235,3 +235,18 @@ Spring Break
 **Details:** I reviewed all the report and submitted. I added the pull requests, screenshots and other stuff which exists in [an issue](https://github.com/bounswe/2021SpringGroup6/issues/108).  
 **Duration:** 2 hours      
 **Type of Work:** Documentation 
+
+
+# Week 1
+**Date:** 16.10.2021   
+**Task:** Study Android and Kotlin  
+**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
+**Duration:** 2 hours  
+**Type of Work:** Studying  
+
+
+**Date:** 18.10.2021   
+**Task:** Wiki Page Updating    
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Duration:** 30 minutes      
+**Type of Work:** Documentation  
