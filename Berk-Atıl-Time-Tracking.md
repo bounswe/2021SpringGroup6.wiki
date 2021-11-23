@@ -64,6 +64,10 @@
 * I have started implementing Delete user endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/253))
   * [add delete endpoint](https://github.com/bounswe/2021SpringGroup6/pull/253/commits/8bcc3644818cf9311f5e88cddf4bd2924c59d4ef)
 * I have made get sports endpoint compatible with Scheme(Related commit is  [here](https://github.com/bounswe/2021SpringGroup6/pull/251/commits/6d11bbddc527e01dc4e75fbe8243d1cc9ea1620a), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/251))
+
+# Week Starting on 23.11.2021
+* I have started implementing Unblock endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/254)
+  * [unblock is implemented](https://github.com/bounswe/2021SpringGroup6/pull/254/commits/48b5177e30f75057a00fcc48d44124270c125366)
 </details>
 <details>
   <summary>CmpE 352</summary>
