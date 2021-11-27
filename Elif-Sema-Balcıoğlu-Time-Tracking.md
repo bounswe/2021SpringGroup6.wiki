@@ -497,4 +497,6 @@ At the end of week 2, we started implementation, from this point I will document
 
 - **15.11.2021** I added follow tests. There are in total 10 unit tests. Related commit [Add Follow Test](https://github.com/bounswe/2021SpringGroup6/pull/236/commits/65c526e064eb864f2adeb0f9b64cbb4f50b64286). I also resolved the reviews of Berk which were mainly missing print statements. Then this request was merged.
 
+# Week 7
 
+- **27.11.2021** I opened the issues for Berk's tasks. The first one is about getting an event. For this enpoint, I searched the Schema.org website for the correct schema and created additional properties. The issue can be found here: [#260](https://github.com/bounswe/2021SpringGroup6/issues/260). For the second endpoint, filtering an event I created the following issue: [#261](https://github.com/bounswe/2021SpringGroup6/issues/261).
