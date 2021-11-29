@@ -98,7 +98,7 @@ ________________
 ## New Event Page
 - **Task:** The page for new event part has been partially prepared.\
 **Duration:** 1 hour\
-**Type of work:** Coding\
+**Type of work:** Coding
 
 ## Deployment Of Front-End Part
 - **Task:** Deployment is an important part of the project, so I have studied how we can do that by both asking the issue to the people in the class and looking from the internet; nevertheless, I couldn't achieve that despite the fact that I have spent serious amount of time on that part.\
