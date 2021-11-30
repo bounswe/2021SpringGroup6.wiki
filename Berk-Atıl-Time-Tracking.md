@@ -69,6 +69,10 @@
 * I have started implementing Unblock endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/254)
   * [unblock is implemented](https://github.com/bounswe/2021SpringGroup6/pull/254/commits/48b5177e30f75057a00fcc48d44124270c125366)
 </details>
+# Week Starting on 30.11.2021
+* I have started updating get user endpoint so that visibility checks are done(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/264))
+  * [get user is modified, now visibility of attributes are checked.](https://github.com/bounswe/2021SpringGroup6/pull/264/commits/5582e06de1dd7352c4a7ec364a251f9495746427)
+  * [test is added](https://github.com/bounswe/2021SpringGroup6/pull/264/commits/20749e463824e7fa05caf7634115dbf6dbcf4932)
 <details>
   <summary>CmpE 352</summary>
 
