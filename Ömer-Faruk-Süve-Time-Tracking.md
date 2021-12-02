@@ -258,7 +258,7 @@ Spring Break
 # Week 2
 * **Date:** 20.10.2021  
 **Task:** Android App Initizilation. [Link](https://github.com/bounswe/2021SpringGroup6/issues/192)  
-**Details:** Creating the home page for our Android App               
+**Details:** Creating the home page for our Android App.               
 **Duration:** 2 hours  
 **Type of Work:** Implemetation  
 
@@ -279,7 +279,7 @@ Spring Break
 
 * **Date:** 2.11.2021   
 **Task:** Create a layout for Home Page   
-**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Details:** Designing the layout for opening page.                 
 **Duration:** 1 hour      
 **Type of Work:** Implemetation  
 
@@ -292,14 +292,14 @@ Spring Break
 
 
 * **Date:** 13.11.2021   
-**Task:** Andoid Signup layout    
-**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352. [Link](https://github.com/bounswe/2021SpringGroup6/issues/246)          
+**Task:** Andoid Signup functionlaity and layout    
+**Details:** Implementing and designing the Sign up page [Link](https://github.com/bounswe/2021SpringGroup6/issues/246)          
 **Duration:** 2 hours  
 **Type of Work:** Implemetation   
 
 # Week 5
 * **Date:** 20.11.2021  
 **Task:** Android connecting pages  
-**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
+**Details:** Inmplemeting the navigation having users able to go over the pages                     
 **Duration:** 2 hours  
 **Type of Work:** Implemetation  
