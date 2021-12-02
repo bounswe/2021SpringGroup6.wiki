@@ -291,15 +291,24 @@ Spring Break
 **Type of Work:** Implemetation  
 
 
-* **Date:** 13.11.2021   
+* **Date:** 11.11.2021   
 **Task:** Andoid Signup functionlaity and layout    
 **Details:** Implementing and designing the Sign up page [Link](https://github.com/bounswe/2021SpringGroup6/issues/246)          
 **Duration:** 2 hours  
 **Type of Work:** Implemetation   
 
 # Week 5
-* **Date:** 20.11.2021  
+* **Date:** 16.11.2021  
 **Task:** Android connecting pages  
 **Details:** Inmplemeting the navigation having users able to go over the pages                     
 **Duration:** 2 hours  
 **Type of Work:** Implemetation  
+
+# Week 6 - Customer Presentation
+
+# Week 7
+* **Date:** 27.11.2021  
+**Task:**  
+**Details:**                 
+**Duration:**   
+**Type of Work:** 
