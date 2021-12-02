@@ -249,50 +249,57 @@ Spring Break
 **Type of Work:** Studying  
 
 
-* **Date:** 18.10.2021   
+* **Date:** 17.10.2021   
 **Task:** Wiki Page Updating    
-**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352. [Link](https://github.com/bounswe/2021SpringGroup6/issues/128)  
 **Duration:** 30 minutes      
 **Type of Work:** Documentation  
 
 # Week 2
 * **Date:** 20.10.2021  
-**Task:** Study Android and Kotlin  
-**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
+**Task:** Android App Initizilation. [Link](https://github.com/bounswe/2021SpringGroup6/issues/192)  
+**Details:** Creating the home page for our Android App               
 **Duration:** 2 hours  
-**Type of Work:** Studying  
+**Type of Work:** Implemetation  
 
 
-* **Date:** 18.10.2021   
-**Task:** Wiki Page Updating    
-**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
-**Duration:** 30 minutes      
+* **Date:** 23.10.2021   
+**Task:** Comminication Plan Update   
+**Details:** Updating our plan for comminication as a team. [Link](https://github.com/bounswe/2021SpringGroup6/issues/132)     
+**Duration:** 2 hours  
 **Type of Work:** Documentation  
 
 # Week 3
-* **Date:** 28.10.2021
-**Task:** Study Android and Kotlin  
-**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
-**Duration:** 2 hours  
-**Type of Work:** Studying  
-
-
-* **Date:** 18.10.2021   
-**Task:** Wiki Page Updating    
-**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
-**Duration:** 30 minutes      
+* **Date:** 28.10.2021  
+**Task:** Revision fo Sequence Diagram  
+**Details:** Updating the Sequence diagram for Unblocking user opearation. [Link](https://github.com/bounswe/2021SpringGroup6/issues/158)                
+**Duration:** 1 hours  
 **Type of Work:** Documentation  
+
+
+* **Date:** 2.11.2021   
+**Task:** Create a layout for Home Page   
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Duration:** 1 hour      
+**Type of Work:** Implemetation  
 
 # Week 4
-* **Date:** 9.11.2021
-**Task:** Study Android and Kotlin  
+* **Date:** 9.11.2021  
+**Task:** Android Login Functionality  
+**Details:** Implementing the user login functionality. [Link](https://github.com/bounswe/2021SpringGroup6/issues/237)            
+**Duration:** 2 hours  
+**Type of Work:** Implemetation  
+
+
+* **Date:** 13.11.2021   
+**Task:** Andoid Signup layout    
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352. [Link](https://github.com/bounswe/2021SpringGroup6/issues/246)          
+**Duration:** 2 hours  
+**Type of Work:** Implemetation   
+
+# Week 5
+* **Date:** 20.11.2021  
+**Task:** Android connecting pages  
 **Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
 **Duration:** 2 hours  
-**Type of Work:** Studying  
-
-
-* **Date:** 18.10.2021   
-**Task:** Wiki Page Updating    
-**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
-**Duration:** 30 minutes      
-**Type of Work:** Documentation  
+**Type of Work:** Implemetation  
