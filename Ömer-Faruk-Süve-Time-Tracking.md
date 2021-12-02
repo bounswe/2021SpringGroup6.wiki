@@ -1,3 +1,5 @@
+## Cmpe 352
+
 # Week 1
 
 * **Date:** 28.03.2021   
@@ -237,8 +239,52 @@ Spring Break
 **Type of Work:** Documentation 
 
 
+## Cmpe 451
+
 # Week 1
 * **Date:** 16.10.2021   
+**Task:** Study Android and Kotlin  
+**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
+**Duration:** 2 hours  
+**Type of Work:** Studying  
+
+
+* **Date:** 18.10.2021   
+**Task:** Wiki Page Updating    
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Duration:** 30 minutes      
+**Type of Work:** Documentation  
+
+# Week 2
+* **Date:** 20.10.2021  
+**Task:** Study Android and Kotlin  
+**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
+**Duration:** 2 hours  
+**Type of Work:** Studying  
+
+
+* **Date:** 18.10.2021   
+**Task:** Wiki Page Updating    
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Duration:** 30 minutes      
+**Type of Work:** Documentation  
+
+# Week 3
+* **Date:** 28.10.2021
+**Task:** Study Android and Kotlin  
+**Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
+**Duration:** 2 hours  
+**Type of Work:** Studying  
+
+
+* **Date:** 18.10.2021   
+**Task:** Wiki Page Updating    
+**Details:** I updated the Wiki home page and made some changes for separating the work from CmpE352.                 
+**Duration:** 30 minutes      
+**Type of Work:** Documentation  
+
+# Week 4
+* **Date:** 9.11.2021
 **Task:** Study Android and Kotlin  
 **Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
 **Duration:** 2 hours  
