@@ -106,6 +106,16 @@ ________________
 **Type of work:** Logistics of the project
 
 
+# Personal Effort Week 7
+________________
+
+## New Event Page
+- **Task:** I have spent time on how to allow user to select a place from the map since the rest was already prepared.\
+**Duration:** 3 hours\
+**Type of work:** Coding
+
+
+
 ________________
 # Cmpe 352
 # Personal Effort Week 1
