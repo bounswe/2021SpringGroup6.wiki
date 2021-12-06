@@ -74,6 +74,10 @@
   * [test is added](https://github.com/bounswe/2021SpringGroup6/pull/264/commits/20749e463824e7fa05caf7634115dbf6dbcf4932)
 * I have started implementing get blocked users endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/265))
   * [get blocked users is implemented](https://github.com/bounswe/2021SpringGroup6/pull/265/commits/ebe78b56262c351e71cd13eb51776aa3a88f8ec1)
+* I have started implementing get event endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/278))
+  * [get event endpoint and the related serializer are added](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/860c3ca9264d9c8c4e031b5c14028b38a3c000cb)
+  * [get event tests](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/9e1d313a57806f65eb7b05858597a93ad69f3335)
+  * [bug fix](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/b5f5a9441d3c5f4d84a6795d14193b86e84b8f6f)
 </details>
 <details>
   <summary>CmpE 352</summary>
