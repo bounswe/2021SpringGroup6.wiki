@@ -80,6 +80,7 @@
   * [bug fix](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/b5f5a9441d3c5f4d84a6795d14193b86e84b8f6f)
   * [add newly added fields duration and acceptWithoutApproval](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/8b90e3d98802d87929effbc633c7012b162d1d49)
   * [delete spectator from additional property and add it as an audience](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/1a40ecdd33291053b4558f92c85e8b74987aac72)
+  * [add interested users field](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/b51f3b28d291603aa76354e85702565b94a867e3)
 * I have started implementing Activity Stream DB model and addition of data into it in related endpoints.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/279))
   * [db model is created and block, follow and create event adds data into it.](https://github.com/bounswe/2021SpringGroup6/pull/279/commits/295138f4329df64b45c81b56b67272e165c1ec7f)
 * I have started implementing Get Activity Stream Endpoint.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/280))
