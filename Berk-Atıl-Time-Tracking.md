@@ -84,6 +84,7 @@
   * [db model is created and block, follow and create event adds data into it.](https://github.com/bounswe/2021SpringGroup6/pull/279/commits/295138f4329df64b45c81b56b67272e165c1ec7f)
 * I have started implementing Get Activity Stream Endpoint.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/280))
   * [get activity stream endpoint without unittests](https://github.com/bounswe/2021SpringGroup6/pull/280/commits/491207fe79f60c9141c55a7bf6786dd405be8cca)
+  * [tests are added](https://github.com/bounswe/2021SpringGroup6/pull/280/commits/41d90515729880780d1ae9a6c35c9a4d9d23e18e)
 </details>
 <details>
   <summary>CmpE 352</summary>
