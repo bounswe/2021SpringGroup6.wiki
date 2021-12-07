@@ -78,6 +78,7 @@
   * [get event endpoint and the related serializer are added](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/860c3ca9264d9c8c4e031b5c14028b38a3c000cb)
   * [get event tests](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/9e1d313a57806f65eb7b05858597a93ad69f3335)
   * [bug fix](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/b5f5a9441d3c5f4d84a6795d14193b86e84b8f6f)
+  * [add newly added fields duration and acceptWithoutApproval](https://github.com/bounswe/2021SpringGroup6/pull/278/commits/8b90e3d98802d87929effbc633c7012b162d1d49)
 * I have started implementing Activity Stream DB model and addition of data into it in related endpoints.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/279))
   * [db model is created and block, follow and create event adds data into it.](https://github.com/bounswe/2021SpringGroup6/pull/279/commits/295138f4329df64b45c81b56b67272e165c1ec7f)
 * I have started implementing Get Activity Stream Endpoint.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/280))
