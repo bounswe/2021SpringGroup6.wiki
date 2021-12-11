@@ -1141,33 +1141,18 @@ Example Response:
 **Expected Response When No Error:**
 ```
 {
-             "@context": Context of the event based on scheme.
-             "@type": Type of the event.
-             "name": Name of the event.  
-             "location": Information about the location of the event.  
-             "organizer": Information about the organizer of the event.  
-             "attendee": Information about the participants of the event.  
-             "audience": Context of the user based on scheme.
-             "additionalProperty": Additional information about the event.   
-             "knowsAbout": Skill levels of the user for different sports.
-             "event_id": Id of the event.  
-             "name": Name of the event.   
-             "sport": Sport type of the event.    
-             "description": Description of the event.    
-             "startDate": Date of the event.    
-             "maximumAttendeeCapacity": Maximum participants that can attend to the event.    
-             "minSkillLevel": Minimum skill level required for the event.    
-             "maxSkillLevel": Maximum skill level required for the event.    
-             "duration": Duration of the event.  
-             "created_on": Creation date of the event.  
+              "@context":Context of the returned events.,   
+              "type":Type of the returned object,  
+              "total_items":Total number of events that are returned, 
+              "items": List of events
 }
 ```
 **Responses:**   
-**200:** "Event is returned."
+**200:** "Events are returned."
 Example Response:
 ```
 {
- "@contexT":"https://www.w3.org/ns/activitystreams",   
+ "@context":"https://www.w3.org/ns/activitystreams",   
  "type":"OrderedCollection",  
  "total_items":", 
  "items":
