@@ -541,7 +541,7 @@ Example Response:
 ### /users/<user_id>/blocked DELETE - Unblock User
 **Endpoint:** /users/<user_id>/blocked/    
 **Method:** DELETE   
-**Authorization:** Needed     
+**Authorization:** Needed       
 **Author:** Berk Atıl         
 **Path Parameters:**   
 ```
@@ -587,19 +587,20 @@ Example Response:
 ```
 ```
 {
-    "message": "User cannot block itself."
+    "message": "User cannot block itself."   
 }
 ```
 {
-    "message": "Enter a valid user_id to unblock."
+    "message": "Enter a valid user_id to unblock."   
 }
 ```
-**500:**"There is an error, try later."   
+**500:** "There is an error, try later."    
 ```
 {
     "message": "An error occured, please try again later."
 }
 ```
+
 ### /users/<user_id>/blocked GET - Get Users Blocked By User 
 **Endpoint:** /users/<user_id>/blocked    
 **Method:** GET   
