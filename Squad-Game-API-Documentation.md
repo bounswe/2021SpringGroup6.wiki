@@ -1269,3 +1269,29 @@ Example Response:
 ```
 
 ## Activity Stream Related Endpoints
+### /activitystream GET - Get Activity Stream
+**Endpoint:** /activitystream  
+**Method:** GET   
+**Authorization:** Needed.   
+**Author:** Berk Atıl  
+
+**Expected Response When No Error:**
+```
+{
+            "sport_names": ['soccer','basketball',...]
+}
+```
+**Responses:**   
+**200:** "Sports are returned"
+Example Response:
+```
+{
+            "sport_names": ['soccer','basketball',...]
+}
+```
+**500:**"There is an internal error, try again later."   
+```
+{
+    "message": "There is an internal error, try again later."
+}
+```
