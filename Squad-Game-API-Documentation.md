@@ -18,8 +18,8 @@
   + [/sports GET - Get Sports](#sports-get---get-sports)
 * [Event Related Endpoints](#event-related-endpoints)
   + [/events POST - Create Event](#events-post---create-event)
-  + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)
-  + [/events/searches] GET - Search/Filter Events(#eventssearches-get---search/filter-events)
+  + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
+  + [/events/searches GET - Search/Filter Events](#eventssearches-get---search/filter-events)
 
 
 ## User Related Endpoints
