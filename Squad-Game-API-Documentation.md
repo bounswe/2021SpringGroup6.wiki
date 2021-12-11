@@ -8,6 +8,8 @@
   + [/users/<user_id>/following GET - Get Users Followed By User](#usersuser_idfollowing-get---get-users-followed-by-user) 
   + [/users/<user_id>/follower GET - Get Users Follow User](#usersuser_idfollower-get---get-users-follow-user) 
   + [/users/<user_id>/blocked POST - Block User](#usersuser_idblocked-post---block-user) 
+  + [/users/<user_id>/blocked DELETE - Unblock User](#usersuser_idblocked-delete---unblock-user) 
+  + [/users/<user_id>/blocked GET - Get Blocked Users](#usersuser_idblocked-get---get-blocked-users) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
@@ -486,7 +488,7 @@ Authorization: Token <Token of the user>
 }
 ```
 **Responses:**   
-**200:** "User successfully followed."   
+**200:**   
 **401:** "Invalid token."  
 Example Response:
 ```
@@ -526,6 +528,69 @@ Example Response:
 ```
 {
     "message": "User already blocked."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "An error occured, please try again later."
+}
+```
+
+### /users/<user_id>/blocked DELETE - Unblock User
+**Endpoint:** /users/<user_id>/blocked/  
+**Method:** DELETE 
+**Authorization:** Needed   
+**Author:** Berk Atıl   
+**Path Parameters:** 
+```
+user_id: user_id of the blocking user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:**  
+```
+{
+             “user_id”: Id of the user to unblock. required
+}
+```
+**Responses:**   
+**200:** 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**403:** "Not allowed to unblock for another user."   
+```
+{
+    "message": "Not allowed to unblock for another user."
+}
+```
+**400:** "Input not correct."   
+```
+{
+    "user_id": [
+        "A valid integer is required."
+    ]
+}
+```
+```
+{
+    "message": "User cannot block itself."
+}
+```
+{
+    "message": "Enter a valid user_id to unblock."
 }
 ```
 **500:**"There is an error, try later."   
