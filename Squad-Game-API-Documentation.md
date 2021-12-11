@@ -995,7 +995,7 @@ user_id: event_id of the desired event, integer.
 {
              "@context": Context of the event based on scheme.
              "@type": Type of the event.
-             "name": First name of the user.  
+             "name": Name of the event.  
              "location": Information about the location of the event.  
              "organizer": Information about the organizer of the event.  
              "attendee": Information about the participants of the event.  
@@ -1003,37 +1003,103 @@ user_id: event_id of the desired event, integer.
              "additionalProperty": Additional information about the event.   
              "knowsAbout": Skill levels of the user for different sports.
              "event_id": Id of the event.  
-"event_id": Id of the event.  
-"event_id": Id of the event.  
+             "name": Name of the event.   
+             "sport": Sport type of the event.    
+             "description": Description of the event.    
+             "startDate": Date of the event.    
+             "maximumAttendeeCapacity": Maximum participants that can attend to the event.    
+             "minSkillLevel": Minimum skill level required for the event.    
+             "maxSkillLevel": Maximum skill level required for the event.    
+             "duration": Duration of the event.  
+             "created_on": Creation date of the event.  
 }
 ```
 **Responses:**   
-**200:** "User is returned."
+**200:** "Event is returned."
 Example Response:
 ```
 {
-             "email": "berk@g.com",
-             "user_id": 1,
-             "name": "Berk",
-             "familyName": "",
-             "birthDate": null,
-             "gender": "male",
-             "@context": "https://schema.org/Person",
-             "@id": 1,
-             "knowsAbout": [
-                           {
-                            "@type": "PropertyValue",
-                            "name": "soccer",
-                            "value": 2
-                           }]
-             "@type": "Person"
+             "@context": "https://schema.org"
+             "@type": "SportsEvent"
+             "name": "let's play soccer."  
+             "location": {
+                           "@context": "https://schema.org",
+                           "@type": "Place",
+                           "geo": {
+                                   "@type':"GeoCoordinates",
+                                   "latitude": 32.456,
+                                   "longitude": 45.321
+            },
+            "address": "Sariyer, Istanbul, Turkey"
+        }
+             "organizer": {
+                            "@context":"https://schema.org",    
+                            "@type":"Person",   
+                            "@id':2,   
+                            "identifier":"lion"
+                           }
+             "attendee":[
+                         {
+                          "@context":"https://schema.org",    
+                          "@type":"Person",    
+                          "@id": 2, 
+                          "identifier": "cat"
+                         }
+                        ]
+             "audience": [
+                         {
+                          "@context":"https://schema.org",    
+                          "@type":"Person",    
+                          "@id": 4, 
+                          "identifier": "lion3"
+                         }
+                        ]
+             "additionalProperty": [
+                                    {
+                                     "@type": "PropertyValue",
+                                     "name": "minimumAttendeeCapacity",
+                                     "value": 3
+                                    },  
+                                    {
+                                     "@type": "PropertyValue",
+                                     "name": "maxSpectatorCapacity",
+                                     "value": 10
+                                    },
+                                    {
+                                     "@type": "PropertyValue",
+                                     "name": "interesteds",
+                                     "value":[
+                                              {
+                                               "@context":"https://schema.org",   
+                                               "@type":"Person",   
+                                               "@id": 8, 
+                                               "identifier":"lion8"
+                                              }
+                                             ]
+                                    },
+                                    {
+                                     "@type": "PropertyValue",
+                                     "name": "acceptWithoutApproval",
+                                     "value": False
+                                    }
+                                  ]   
+             "event_id": Id of the event.  
+             "name": Name of the event.   
+             "sport": Sport type of the event.    
+             "description": Description of the event.    
+             "startDate": Date of the event.    
+             "maximumAttendeeCapacity": Maximum participants that can attend to the event.    
+             "minSkillLevel": Minimum skill level required for the event.    
+             "maxSkillLevel": Maximum skill level required for the event.    
+             "duration": Duration of the event.  
+             "created_on": Creation date of the event.  
 }
 ```
-**401:** "User does not exist"  
+**401:** "Event id does not exist"  
 Example Response:
 ```
 {
-    "message": "User id does not exist"
+    "message": "Event id does not exist"
 }
 ```
 **500:** "An error occurred, please try again later"   
