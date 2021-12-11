@@ -21,7 +21,7 @@
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
 * [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
-
+  + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
 ## User Related Endpoints
 
 ### /users POST - Create a User   
