@@ -18,6 +18,7 @@
   + [/sports GET - Get Sports](#sports-get---get-sports)
 * [Event Related Endpoints](#event-related-endpoints)
   + [/events POST - Create Event](#events-post---create-event)
+  + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)
 
 
 ## User Related Endpoints
@@ -975,5 +976,69 @@ Example Response:
 ```
 {
               "error": "Try later."
+}
+```
+
+### /events/<event_id> GET - Get Event
+**Endpoint:** /events/<event_id>  
+**Method:** GET   
+**Authorization:** Not Needed.   
+**Author:** Berk Atıl  
+
+**Path Parameters:** 
+```
+user_id: event_id of the desired event, integer.
+```
+
+**Expected Response When No Error:**
+```
+{
+             "@context": Context of the event based on scheme.
+             "@type": Type of the event.
+             "name": First name of the user.  
+             "location": Information about the location of the event.  
+             "organizer": Information about the organizer of the event.  
+             "attendee": Information about the participants of the event.  
+             "audience": Context of the user based on scheme.
+             "additionalProperty": Additional information about the event.   
+             "knowsAbout": Skill levels of the user for different sports.
+             "event_id": Id of the event.  
+"event_id": Id of the event.  
+"event_id": Id of the event.  
+}
+```
+**Responses:**   
+**200:** "User is returned."
+Example Response:
+```
+{
+             "email": "berk@g.com",
+             "user_id": 1,
+             "name": "Berk",
+             "familyName": "",
+             "birthDate": null,
+             "gender": "male",
+             "@context": "https://schema.org/Person",
+             "@id": 1,
+             "knowsAbout": [
+                           {
+                            "@type": "PropertyValue",
+                            "name": "soccer",
+                            "value": 2
+                           }]
+             "@type": "Person"
+}
+```
+**401:** "User does not exist"  
+Example Response:
+```
+{
+    "message": "User id does not exist"
+}
+```
+**500:** "An error occurred, please try again later"   
+```
+{
+    "message": "An error occurred, please try again later"
 }
 ```
