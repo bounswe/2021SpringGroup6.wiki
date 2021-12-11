@@ -9,7 +9,7 @@
   + [/users/<user_id>/follower GET - Get Users Follow User](#usersuser_idfollower-get---get-users-follow-user) 
   + [/users/<user_id>/blocked POST - Block User](#usersuser_idblocked-post---block-user) 
   + [/users/<user_id>/blocked DELETE - Unblock User](#usersuser_idblocked-delete---unblock-user) 
-  + [/users/<user_id>/blocked GET - Get Blocked Users](#usersuser_idblocked-get---get-blocked-users) 
+  + [/users/<user_id>/blocked GET - Get Users Blocked By User](#usersuser_idblocked-get---get-users-blocked-by-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
