@@ -20,7 +20,7 @@
   + [/events POST - Create Event](#events-post---create-event)
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
-
+* [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
 
 ## User Related Endpoints
 
@@ -1267,3 +1267,5 @@ Example Response:
   "country": "country and coordinate information must not be given together"
 }
 ```
+
+## Activity Stream Related Endpoints
