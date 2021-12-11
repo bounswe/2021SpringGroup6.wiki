@@ -13,6 +13,7 @@
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
+  + [/users/<user_id>/visible_attributes PUT - Change Visible Attributes](#usersuser_idvisible_attributes-put---change-visible-attributes)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 * [Event Related Endpoints](#event-related-endpoints)
@@ -827,6 +828,59 @@ Example Response:
 }
 ```
 
+### /users/<user_id>/visible_attributes PUT - Change Visible Attributes
+**Endpoint:** /users/<user_id>/visible_Attributes  
+**Method:** PUT    
+**Authorization:** Needed  
+**Author:** Berk Atıl  
+
+**Path Parameters:** 
+```
+user_id: user_id of the desired user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:** 
+```
+ {
+             “email_visibility” : Boolean value that represents if email information can be shown to others.  
+             “name_visibility” : Boolean value that represents if first name information can be shown to others.  
+             “familyName_visibility” : Boolean value that represents if family name information can be shown to others.  
+             “birthDate_visibility” : Boolean value that represents if birth date information can be shown to others.  
+             “gender_visibility” : Boolean value that represents if gender information can be shown to others.  
+}
+```
+**Responses:**   
+**200:**
+**400:** "Input not correct."   
+```
+{
+    "gender_visibility": [
+        "The gender_visibility could be True or False."
+    ]
+}
+```
+**401:** "Login required"  
+Example Response:
+```
+{
+    "message": "Login required."
+}
+```
+**403:** "Users cannot change other users' visibility information"   
+```
+{
+    "message": "Users cannot change other users' visibility information"
+}
+```
+**500:** "An error occurred, please try again later."   
+```
+{
+    "message": "An error occurred, please try again later."
+}
+```
 
 ## Sport Related Endpoints
 
