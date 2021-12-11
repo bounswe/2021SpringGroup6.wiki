@@ -7,6 +7,7 @@
   + [/users/<user_id>/following DELETE - Unfollow User](#usersuser_idfollowing-delete---unfollow-user) 
   + [/users/<user_id>/following GET - Get Users Followed By User](#usersuser_idfollowing-get---get-users-followed-by-user) 
   + [/users/<user_id>/follower GET - Get Users Follow User](#usersuser_idfollower-get---get-users-follow-user) 
+  + [/users/<user_id>/blocked POST - Block User](#usersuser_idblocked-post---block-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
@@ -462,6 +463,75 @@ Example Response:
 ```
 {
     "message": "Try later."
+}
+```
+
+### /users/<user_id>/blocked POST - Block User
+**Endpoint:** /users/<user_id>/blocked/  
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Berk Atıl   
+**Path Parameters:** 
+```
+user_id: user_id of the blocking user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:**  
+```
+{
+             “user_id”: Id of the user to block. required
+}
+```
+**Responses:**   
+**200:** "User successfully followed."   
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**403:** "Not allowed to block for another user."   
+```
+{
+    "message": "Not allowed to block for another user."
+}
+```
+**400:** "Input not correct."   
+```
+{
+    "user_id": [
+        "A valid integer is required."
+    ]
+}
+```
+```
+{
+    "message": "User cannot block itself."
+}
+```
+```
+{
+    "message": "Enter a valid user_id to block."
+}
+```
+```
+{
+    "message": "User already blocked."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "An error occured, please try again later."
 }
 ```
 
