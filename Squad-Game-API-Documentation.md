@@ -1274,24 +1274,118 @@ Example Response:
 **Method:** GET   
 **Authorization:** Needed.   
 **Author:** Berk Atıl  
-
+Note: We apply strategy similar to paging here. We have 2 different parameters: offset and limit. Limit represents the desired number of activity streams. Offset represents the position of the last activity stream. It means that when offset is set that activity stream will be the most recent activity.
+**Header Parameters:** 
+```
+limit: total number of requested activity streams, int, required.  
+offset: id of the activity stream which is the latest one (has the largest activity stream id) that will be returned, defaults to the latest activity,int, not required.
+```
 **Expected Response When No Error:**
 ```
 {
-            "sport_names": ['soccer','basketball',...]
-}
+            "@context": Context of the activity stream,
+            "summary": General summary of the response object,
+            "type": Type of the returned object based on scheme,
+            "total_items": Total number of activities returned,
+            "orderedItems": List of activities.
+
+} 
 ```
 **Responses:**   
-**200:** "Sports are returned"
+**200:** "Activities are returned"
 Example Response:
 ```
 {
-            "sport_names": ['soccer','basketball',...]
-}
-```
-**500:**"There is an internal error, try again later."   
-```
-{
-    "message": "There is an internal error, try again later."
+            "@context": "https://www.w3.org/ns/activitystreams",
+            "summary": "Activity stream",
+            "type": "OrderedCollection",
+            "total_items": 5,
+            "orderedItems": [
+                             {
+                              "@context": "https://www.w3.org/ns/activitystreams",
+                              "summary": f"lion1 blocked lion2",
+                              "id": 5,
+                              "type": "Block",
+                              "actor": {
+                                        "type": "https://schema.org/Person", 
+                                        "@id": 1,
+                                        "identifier": "lion1"
+                                     },
+                              "object": {
+                                         "type": "https://schema.org/Person", 
+                                         "@id": 2,
+                                         "identifier": "lion2"
+                                        }
+                             },
+                             {
+                              "@context": "https://www.w3.org/ns/activitystreams",
+                              "summary": f"lion1 followed lion2",
+                              "id": 4,
+                              "type": "Follow",
+                              "actor": {
+                                        "type": "https://schema.org/Person", 
+                                        "@id": 1,
+                                        "identifier": "lion1"
+                                     },
+                              "object": {
+                                         "type": "https://schema.org/Person", 
+                                         "@id": 2,
+                                         "identifier": "lion2"
+                                        }
+                             },
+                              {
+                              "@context": "https://www.w3.org/ns/activitystreams",
+                              "summary": f"lion1 created let's play",
+                              "id": 3,
+                              "type": "Create",
+                              "actor": {
+                                        "type": "https://schema.org/Person", 
+                                        "@id": 1,
+                                        "identifier": "lion1"
+                                     },
+                              "object": {
+                                         "type": "https://schema.org/Event", 
+                                         "@id": 1,
+                                         "name": "let's play"
+                                        }
+                             },
+                             {
+                              "@context": "https://www.w3.org/ns/activitystreams",
+                              "summary": f"lion1 accepted lion2 for let's play",
+                              "id": 2,
+                              "type": "Accept",
+                              "actor": {
+                                        "type": "https://schema.org/Person", 
+                                        "@id": 1,
+                                        "identifier": "lion1"
+                                     },
+                              "object": {
+                                        "type": "https://schema.org/Person", 
+                                        "@id": 2,
+                                        "identifier": "lion2"
+                                     },
+                              "target": {
+                                         "type": "https://schema.org/Event", 
+                                         "@id": 1,
+                                         "name": "let's play"
+                                        }
+                             },
+                               {
+                              "@context": "https://www.w3.org/ns/activitystreams",
+                              "summary": f"lion1 joins to let's play as a spectator",
+                              "id": 3,
+                              "type": "Activity",
+                              "actor": {
+                                        "type": "https://schema.org/Person", 
+                                        "@id": 1,
+                                        "identifier": "lion1"
+                                     },
+                              "target": {
+                                         "type": "https://schema.org/Event", 
+                                         "@id": 1,
+                                         "name": "let's play"
+                                        }
+                             },
+                            ]
 }
 ```
