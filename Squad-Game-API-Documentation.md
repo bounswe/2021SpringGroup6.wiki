@@ -854,7 +854,7 @@ Authorization: Token <Token of the user>
 }
 ```
 **Responses:**   
-**200:**
+**200:**   
 **400:** "Input not correct."   
 ```
 {
