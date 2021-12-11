@@ -1257,3 +1257,28 @@ Example Response:
     "latitude": "latitudeBetweenStart and latitudeBetweenEnd must be given together."
 }
 ```
+```
+{
+   "longitude": "longitudeBetweenStart and longitudeBetweenEnd must be given together."
+}
+```
+```
+{
+   "time": "timeBetweenStart should be smaller than or equal to timeBetweenEnd"
+}
+```
+```
+{
+  "city": "city and coordinate information must not be given together"
+}
+```
+```
+{
+  "district": "district and coordinate information must not be given together"
+}
+```
+```
+{
+  "country": "country and coordinate information must not be given together"
+}
+```
