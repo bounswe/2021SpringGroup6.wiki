@@ -12,6 +12,8 @@
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
+* [Event Related Endpoints](#event-related-endpoints)
+  + [/events POST - Create Event](#events-post---create-event)
 
 
 ## User Related Endpoints
@@ -650,5 +652,71 @@ Example Response:
 ```
 {
     "message": "There is an internal error, try again later."
+}
+```
+
+## Event Related Endpoints
+
+### /events POST - Create Event 
+**Endpoint:** /events   
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Body Parameters:** 
+```
+ {
+             “name” :Name of the event, required
+             “sport” : Sport of the event. Must be a sport stored in the system. required
+             “description” : Description for the event.
+             “startDate” : Date and time of the event. Must be in [iso-8601](https://www.w3.org/TR/NOTE-datetime) format, should include time. required 
+             “latitude” : Latitude of the location of the event. required
+             “longitude” : Longitude of the location of the event. required
+             “minimumAttendeeCapacity” : Minimum number of attendees required for the event. required
+             “maximumAttendeeCapacity” : Maximum number of attendees for the event. required
+             “maxSpectatorCapacity” : Maximum number of spectators for the event. required
+             “minSkillLevel” : Minimum skill level of the users for the event. required
+             “maxSkillLevel” : Maximum skill level of the users for the event. required
+             “acceptWithoutApproval” : Boolean indicating whether approval from the organizer is required for participating. required
+             “duration” : Duration of the event in minutes. required
+}
+```
+**Responses:**   
+**201:** "Event Created"   
+Example Response:
+```
+{         
+              "@context": "https://schema.org/SportsEvent",
+              "@id": 1
+}
+``` 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+    "message": {
+        "latitude": [
+            "Ensure this value is less than or equal to 90."
+        ]
+    }
+}
+``` 
+**400:** "Coordinated does not correspond to a valid place."  
+Example Response:
+```
+{
+              "message": "Check coordinates."
+}
+``` 
+**401:** "Login required"  
+Example Response:
+```
+{
+    "message": "User not logged in."
+}
+```
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
 }
 ```
