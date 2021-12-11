@@ -1117,9 +1117,25 @@ Example Response:
 **Authorization:** Not Needed.   
 **Author:** Berk Atıl  
 
-**Path Parameters:** 
+**Body Parameters:** 
 ```
-user_id: event_id of the desired event, integer.
+ {
+             “creator” : Creator of an event.  
+             “nameContains” : String that can be in the name of an event.  
+             “timeBetweenStart” : The Earliest Time in iso-8601 format. (HH:MM:SS.sss)  
+             “timeBetweenEnd” : The Latest Time in iso-8601 format. (HH:MM:SS.sss ) 
+             “dateBetweenStart” : The Earliest Date in iso-8601 format. (YYYY-MM-DD)  
+             “dateBetweenEnd” : The Latest Date in iso-8601 format. (YYYYY-MM-DD)  
+             “latitudeBetweenStart” : Minimum Latitude Value.    
+             “latitudeBetweenEnd” :  Maximum Latitude Value.    
+             “longitudeBetweenStart” : Minimum Longitude Value.  
+             “longitudeBetweenEnd” : Maximum Longitude Value.   
+             “city” : City information.  
+             “district” : District information.   
+             “country” : Country information.   
+             “sport” : Sport type information.  
+             “skillLevel” : List of skill levels.
+}
 ```
 
 **Expected Response When No Error:**
@@ -1151,6 +1167,12 @@ user_id: event_id of the desired event, integer.
 Example Response:
 ```
 {
+ "@contexT":"https://www.w3.org/ns/activitystreams",   
+ "type":"OrderedCollection",  
+ "total_items":", 
+ "items":
+ [
+  {
              "@context": "https://schema.org"
              "@type": "SportsEvent"
              "name": "let's play soccer."  
@@ -1225,18 +1247,13 @@ Example Response:
              "maxSkillLevel": Maximum skill level required for the event.    
              "duration": Duration of the event.  
              "created_on": Creation date of the event.  
+  }
+ ]
 }
 ```
-**401:** "Event id does not exist"  
-Example Response:
+**400:** "Input not correct."   
 ```
 {
-    "message": "Event id does not exist"
-}
-```
-**500:** "An error occurred, please try again later"   
-```
-{
-    "message": "An error occurred, please try again later"
+    "latitude": "latitudeBetweenStart and latitudeBetweenEnd must be given together."
 }
 ```
