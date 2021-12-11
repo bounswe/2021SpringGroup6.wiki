@@ -470,11 +470,11 @@ Example Response:
 ```
 
 ### /users/<user_id>/blocked POST - Block User
-**Endpoint:** /users/<user_id>/blocked/  
-**Method:** POST   
-**Authorization:** Needed   
-**Author:** Berk Atıl   
-**Path Parameters:** 
+**Endpoint:** /users/<user_id>/blocked/   
+**Method:** POST      
+**Authorization:** Needed     
+**Author:** Berk Atıl      
+**Path Parameters:**    
 ```
 user_id: user_id of the blocking user, integer.
 ```
@@ -539,11 +539,11 @@ Example Response:
 ```
 
 ### /users/<user_id>/blocked DELETE - Unblock User
-**Endpoint:** /users/<user_id>/blocked/  
-**Method:** DELETE 
-**Authorization:** Needed   
-**Author:** Berk Atıl   
-**Path Parameters:** 
+**Endpoint:** /users/<user_id>/blocked/    
+**Method:** DELETE   
+**Authorization:** Needed     
+**Author:** Berk Atıl         
+**Path Parameters:**   
 ```
 user_id: user_id of the blocking user, integer.
 ```
@@ -601,11 +601,11 @@ Example Response:
 }
 ```
 ### /users/<user_id>/blocked GET - Get Users Blocked By User 
-**Endpoint:** /users/<user_id>/blocked 
-**Method:** GET  
-**Authorization:** Needed   
-**Author:** Berk Atıl   
-**Path Parameters:** 
+**Endpoint:** /users/<user_id>/blocked    
+**Method:** GET   
+**Authorization:** Needed     
+**Author:** Berk Atıl     
+**Path Parameters:**  
 ```
 user_id: user_id of the blocking user, integer.
 ```
