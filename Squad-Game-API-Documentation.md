@@ -600,6 +600,73 @@ Example Response:
 }
 ```
 
+### /users/<user_id>/blocked GET - Get Users Blocked By User
+**Endpoint:** /users/<user_id>/blocked 
+**Method:** GET  
+**Authorization:** Needed   
+**Author:** Berk Atıl   
+**Path Parameters:** 
+```
+user_id: user_id of the blocking user, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Responses:**   
+**200:** 
+Example Response:
+```
+{
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "summary": "lion3's blocking activities.",
+    "type": "Collection",
+    "total_items": 1,
+    "items": [
+        {
+            "@context": "https://www.w3.org/ns/activitystreams",
+            "summary": "lion3 blocked esb",
+            "type": "Block",
+            "actor": {
+                "type": "https://schema.org/Person",
+                "@id": 16,
+                "identifier": "lion3"
+            },
+            "object": {
+                "type": "https://schema.org/Person",
+                "@id": 3,
+                "identifier": "esb"
+            }
+        }
+    ]
+}
+``` 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "Login required."
+}
+``` 
+**400:** "Input not correct."   
+
+```
+{
+    "message": "User does not exist."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
+}
+```
+
 ### /users/<user_id> GET - Get User
 **Endpoint:** /users/<user_id>  
 **Method:** GET   
