@@ -91,6 +91,8 @@
 * I have started implementing filter/search events.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/293))
   * [tests and filter functionality are implemented](https://github.com/bounswe/2021SpringGroup6/pull/293/commits)
   * [return events ordered by start date](https://github.com/bounswe/2021SpringGroup6/pull/293/commits/610ee38a6c92133c32634f4b4bd6fb55f4b17f67)
+* I have started implementing delete event endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/301))
+  * [tests and endpoint are added](https://github.com/bounswe/2021SpringGroup6/pull/301/commits/36eadf26e7a5af9a32b8e893ca90387aec3c0abf) 
 </details>
 <details>
   <summary>CmpE 352</summary>
