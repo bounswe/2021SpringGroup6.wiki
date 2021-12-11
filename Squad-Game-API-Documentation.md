@@ -558,7 +558,7 @@ Authorization: Token <Token of the user>
 }
 ```
 **Responses:**   
-**200:** 
+**200:**        
 **401:** "Invalid token."  
 Example Response:
 ```
@@ -583,12 +583,13 @@ Example Response:
     "user_id": [
         "A valid integer is required."
     ]
-}
+} 
 ```
 ```
 {
-    "message": "User cannot block itself."   
-}
+    "message": "User cannot block itself."    
+}  
+```
 ```
 {
     "message": "Enter a valid user_id to unblock."   
