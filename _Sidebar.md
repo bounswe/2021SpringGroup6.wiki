@@ -20,7 +20,6 @@
 ### Cmpe 451
 * [Reviewing Repository And The Project](https://github.com/bounswe/2021SpringGroup6/wiki/Reviewing-Repository)
 * [Database Models](https://github.com/bounswe/2021SpringGroup6/wiki/Database-Models)
-* [API Plan](https://github.com/bounswe/2021SpringGroup6/wiki/API-Plan-Documentation)
 * [Squad Game API Documentation](https://github.com/bounswe/2021SpringGroup6/wiki/Squad-Game-API-Documentation)
 __________
 
