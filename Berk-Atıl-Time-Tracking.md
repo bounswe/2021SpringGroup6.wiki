@@ -93,6 +93,8 @@
   * [return events ordered by start date](https://github.com/bounswe/2021SpringGroup6/pull/293/commits/610ee38a6c92133c32634f4b4bd6fb55f4b17f67)
 * I have started implementing delete event endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/301))
   * [tests and endpoint are added](https://github.com/bounswe/2021SpringGroup6/pull/301/commits/36eadf26e7a5af9a32b8e893ca90387aec3c0abf) 
+* I have started implementing update event endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/306))
+  * [update endpoint is added](https://github.com/bounswe/2021SpringGroup6/pull/306/commits/893aa513767d281f3f890b61ac299a8842025576) 
 </details>
 <details>
   <summary>CmpE 352</summary>
