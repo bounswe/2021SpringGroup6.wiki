@@ -1152,7 +1152,7 @@ Authorization: Token <Token of the user>
 }
 ```
 **Responses:**   
-**200:** "Evet information is updated."
+**200:** "Event information is updated."   
 **400:** "Input not correct."   
 ```
 {
