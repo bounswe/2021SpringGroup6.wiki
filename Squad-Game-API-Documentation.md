@@ -20,6 +20,9 @@
   + [/events POST - Create Event](#events-post---create-event)
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
+  + [/events/<event_id>/spectators GET - Get Spectators of Event](#eventsevent_idspectators-get---get-spectators-of-event)
+  + [/events/<event_id>/spectators POST - Participate as Spectator to Event](#eventsevent_idspectators-post---participate-as-spectator-to-event)
+  + [/events/<event_id>/spectators DELETE - Delete Spectating Status](#eventsevent_idspectators-delete---delete-spectating-status)
 * [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
   + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
 ## User Related Endpoints
@@ -939,6 +942,13 @@ Example Response:
              “duration” : Duration of the event in minutes. required
 }
 ```
+**Expected Response When No Error:**
+```
+{
+             "@context": "https://schema.org/SportsEvent".
+             "@id": Id of the new event.
+}
+```
 **Responses:**   
 **201:** "Event Created"   
 Example Response:
@@ -1265,6 +1275,120 @@ Example Response:
 ```
 {
   "country": "country and coordinate information must not be given together"
+}
+```
+
+### /events/<event_id>/spectators GET - Get Spectators of Event 
+**Endpoint:** /events/<event_id>/spectators   
+**Method:** GET  
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": id of the event,
+    "audience": list of person schemas of the specataors
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": 1,
+    "audience": [
+        {
+            "@context": "https://schema.org/Person",
+            "@id": 3,
+            "identifier": "lion"
+        }
+    ]
+}
+``` 
+**400:** 
+Example Response:
+```
+{
+              "message": "Try with a valid event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/spectators POST - Participate as Spectator to Event 
+**Endpoint:** /events/<event_id>/spectators   
+**Method:** POST  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Notes:**  
+If a users sends request to join event as spectator, that user should not have participation requests or accepted to event as participant before. If user wants to be spectator, should remove those status.  
+**Responses:**   
+**201:**  "Added as spectator"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Already a spectator for the event."
+}
+``` 
+```
+{
+              "message": "Spectator capacity is full for this event."
+}
+``` 
+```
+{
+              "message": "Registered as participant to this event, if being spectator is wanted, remove participating status."
+}
+``` 
+```
+{
+              "message": "Showed interest to participate this event. If spectator status is wanted remove the interest."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/spectators DELETE - Delete Spectating Status
+**Endpoint:** /events/<event_id>/spectators   
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Responses:**   
+**204:**  "Deleted specating status"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Not a spectator for this event"
+}
+ 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
 }
 ```
 
