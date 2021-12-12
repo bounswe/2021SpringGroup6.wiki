@@ -21,6 +21,7 @@
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/<event_id> PUT - Update Event](#eventsevent_id-put---update-event)
   + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
+  + [/events/<event_id>/participants POST - Accept And Reject Participants](#eventsevent_idparticipants-post---accept-and-reject-participants)
   + [/events/<event_id>/spectators GET - Get Spectators of Event](#eventsevent_idspectators-get---get-spectators-of-event)
   + [/events/<event_id>/spectators POST - Participate as Spectator to Event](#eventsevent_idspectators-post---participate-as-spectator-to-event)
   + [/events/<event_id>/spectators DELETE - Delete Spectating Status](#eventsevent_idspectators-delete---delete-spectating-status)
@@ -1355,6 +1356,110 @@ Example Response:
 ```
 {
   "country": "country and coordinate information must not be given together"
+}
+```
+### /events/<event_id>/participants POST - Accept And Reject Participants
+**Endpoint:** /events/<event_id>/participants   
+**Method:** POST  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Body Parameters:** 
+```
+{
+    "accept_user_id_list": list of user ids to accept the event,
+    "reject_user_id_list": list of user ids to accept the event,
+}
+```
+
+**Expected Response When No Error:**
+```
+{
+     "@context": "https://www.w3.org/ns/activitystreams",
+     "summary": "user_name_of_the_organize accepted and rejected users to event_name event",
+     "type": "Collection",
+     "items": list of accepting and rejection activities,
+     "total_items": number of activities
+}
+```
+**Responses:**   
+**201:**    
+Example Response:
+```
+{
+     "@context": "https://www.w3.org/ns/activitystreams",
+     "summary": "user accepted and rejected users to 'lets play' event",
+     "type": "Collection",
+     "items":  [
+                   {
+                      "@context": "https://www.w3.org/ns/activitystreams",
+                      "summary": "user accepted user2 to event 'lets play'.",
+                      "type": "Accept",
+                      "actor": {
+                               "type": "https://schema.org/Person",
+                               "@id": 1,
+                               "identifier": user
+                               },
+                      "object": {
+                               "type": "RequestToParticipate",
+                               "actor": {
+                                        "type": "https://schema.org/Person",
+                                        "@id": 2,
+                                        "identifier": user2
+                                        },
+                               "object": {
+                                        "type": "https://schema.org/SportsEvent",
+                                        "@id": 1
+                                         }
+                                   }
+                       },
+                       {
+                         "@context": "https://www.w3.org/ns/activitystreams",
+                         "summary": "user rejected user3's request to join the event 'lets play'.",
+                         "type": "Reject",
+                         "actor": {
+                                  "type": "https://schema.org/Person",
+                                  "@id": 1,
+                                  "identifier": user
+                                  },
+                          "object": {
+                                  "type": "RequestToParticipate",
+                                  "actor": {
+                                           "type": "https://schema.org/Person",
+                                           "@id": 3,
+                                            "identifier": user3,
+                                           },
+                                   "object": {
+                                            "type": "https://schema.org/SportsEvent",
+                                            "@id": 1
+                                             }
+                                           }
+                                       }
+                      ],
+     "total_items": 2
+}
+``` 
+**400:** 
+Example Response:
+```
+{
+              "message": "This event accepts participants without approval."
+}
+``` 
+**403:** 
+Example Response:
+```
+{
+              "message": "Only organizers can accept users for the event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
 }
 ```
 
