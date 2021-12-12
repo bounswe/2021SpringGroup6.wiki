@@ -19,6 +19,7 @@
 * [Event Related Endpoints](#event-related-endpoints)
   + [/events POST - Create Event](#events-post---create-event)
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
+  + [/events/<event_id> PUT - Update Event](#eventsevent_id-put---update-event)
   + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
   + [/events/<event_id>/spectators GET - Get Spectators of Event](#eventsevent_idspectators-get---get-spectators-of-event)
   + [/events/<event_id>/spectators POST - Participate as Spectator to Event](#eventsevent_idspectators-post---participate-as-spectator-to-event)
@@ -1119,6 +1120,85 @@ Example Response:
     "message": "An error occurred, please try again later"
 }
 ```
+
+### /events/<event_id> PUT - Update Event
+**Endpoint:** /events/<event_id>  
+**Method:** PUT    
+**Authorization:** Needed  
+**Author:** Berk Atıl  
+
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Body Parameters:** 
+```
+ {
+             “name” :Name of the event
+             “description” : Description of the event.
+             “startDate” : Date and time of the event. Must be in [iso-8601](https://www.w3.org/TR/NOTE-datetime) format, should include time. 
+             “latitude” : Latitude of the event place.
+             “longitude” : Longitude of the event place.
+             “minimumAttendeeCapacity“: Minimum number of attendees required for the event.
+             “maximumAttendeeCapacity” : Maximum number of attendees for the event.
+             “maxSpectatorCapacity” : Maximum number of spectators for the event.
+             “minSkillLevel” : Minimum skill level of the users for the event. 
+             “maxSkillLevel” : Maximum skill level of the users for the event.
+             “duration” : DUration of the event
+}
+```
+**Responses:**   
+**200:** "Evet information is updated."
+**400:** "Input not correct."   
+```
+{
+    "minimumAttendeeCapacity": [
+        "The minimumAttendeeCapacity must be greater than 0."
+    ]
+}
+```
+**400:** "Input not correct."   
+```
+{
+   "message": "There are more participants than requested maximumAttendeeCapacity."
+}
+```
+**400:** "Input not correct."   
+```
+{
+   "message": "There is a participant with lower skill level than requested minSkillLevel."
+}
+```
+**400:** "Input not correct."   
+```
+{
+   "message": "There is a participant with higher skill level than requested maxSkillLevel."
+}
+```
+**400:** "Input not correct."   
+```
+{
+   "message": "There are more spectators than requested maxSpectatorCapacity."
+}
+```
+**401:** "Login required"  
+Example Response:
+```
+{
+    "message": "Login required."
+}
+```
+**500:** "An error occurred, please try again later"   
+```
+{
+    "message": "An error occurred, please try again later"
+}
+```
+
 
  
 ### /events/searches GET - Search or Filter Events
