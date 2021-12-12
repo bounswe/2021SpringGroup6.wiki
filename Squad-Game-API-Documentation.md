@@ -1384,8 +1384,9 @@ Example Response:
 {
               "message": "Not a spectator for this event"
 }
- 
+```
 **500:**"There is an internal error, try again later."   
+Example Response:
 ```
 {
               "error": "Try later."
