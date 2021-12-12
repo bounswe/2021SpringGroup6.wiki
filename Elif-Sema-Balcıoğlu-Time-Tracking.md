@@ -500,3 +500,16 @@ At the end of week 2, we started implementation, from this point I will document
 # Week 7
 
 - **27.11.2021** I opened the issues for Berk's tasks. The first one is about getting an event. For this enpoint, I searched the Schema.org website for the correct schema and created additional properties. The issue can be found here: [#260](https://github.com/bounswe/2021SpringGroup6/issues/260). For the second endpoint, filtering an event I created the following issue: [#261](https://github.com/bounswe/2021SpringGroup6/issues/261).
+
+- **28.11.2021** I implemented the databases for the events. Related pull request [Backend event database #262](https://github.com/bounswe/2021SpringGroup6/pull/262). Related commits:
+  - [Create Base For Event Class](https://github.com/bounswe/2021SpringGroup6/pull/262/commits/93047f79cb2543669ab1e4be0bbeb0a3fc8bc38f) After deciding that we were going to use SportsEvent Schema for the Events, I created the Event class with the corresponding properties.
+  - [Create Participant, Spectator Models](https://github.com/bounswe/2021SpringGroup6/pull/262/commits/1a4d4c4fe543dcdee03a21a6a383af565fb2ce2f) I created the database models for event participation and spectation.
+  - [Create Event Validators](https://github.com/bounswe/2021SpringGroup6/pull/262/commits/45e0ce3edf1c93929260be7a5104a9ea0ee57ae6) I searched for the corresponding serializer for the event fields and created the validator.
+  - I then fixed the code based on Berk's reviews. Related commits: [Add Time Validation](https://github.com/bounswe/2021SpringGroup6/pull/262/commits/4e98373ea38220380228a56d5c0f29759224e94d), [Fix Naming](https://github.com/bounswe/2021SpringGroup6/pull/262/commits/8fb3f2e3525744f1034affcd5330ac4de9ae5285)
+
+- **28.11.2021** I implemented create event endpoint. Related issue [#257](https://github.com/bounswe/2021SpringGroup6/issues/257) related pull request [Backend create event #263](https://github.com/bounswe/2021SpringGroup6/pull/263). Related commits:
+  - [Implement Reverse Geocoding Helper](https://github.com/bounswe/2021SpringGroup6/pull/263/commits/327636f3d6693477a882001fb0f024a6c217bd96) I implemented a helper to convert the coordinates given on the create event endpoint to country, city and district as stored on the database. Nominatim API is used.
+  - [Fix Time Event Validation](https://github.com/bounswe/2021SpringGroup6/pull/263/commits/780105b6344481e7352acd75511b63b17f33f419), [Update Event Model with Country](https://github.com/bounswe/2021SpringGroup6/pull/263/commits/59177e3e491452f60ce7bedea4a0a8a63eb24b16), [Update Validation Error Message](https://github.com/bounswe/2021SpringGroup6/pull/263/commits/20089b859944c50bc0b2a58fa158a3725a78016c) are for the bugs on the previous commit.
+  - [Implement Create Event Function](https://github.com/bounswe/2021SpringGroup6/pull/263/commits/885c828def13a147f19cf566bcfef6702ad2fb98) I implemented the static create event function on the Event class. Reverse geocoding is used on this function.
+  - [Implement Create Event Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/263/commits/3a48d38a9e18727f2594c3c43e64066925850665) Endpoint related to above function is implemented.
+ 
