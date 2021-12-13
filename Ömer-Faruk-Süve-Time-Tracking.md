@@ -304,25 +304,37 @@ Spring Break
 **Duration:** 2 hours  
 **Type of Work:** Implemetation  
 
-# Week 6 - Customer Presentation
+# Week 6 - Customer Presentation  
 
 # Week 7
 * **Date:** 27.11.2021  
-**Task:**  
-**Details:**                 
-**Duration:**   
-**Type of Work:**  
+**Task:**  Acitivity and Fragments in Android  
+**Details:** I tried to learn Activities and Fragments in Android Development  
+**Duration:** 2 hours  
+**Type of Work:** Study Research  
 
 # Week 8
 * **Date:** 1.12.2021  
-**Task:**  
-**Details:**                 
-**Duration:**   
-**Type of Work:**  
+**Task:**  Research about ViewModels  
+**Details:** I tried to learn ViewModels in Android Development       
+**Duration:** 1 hour  
+**Type of Work:** Study Research  
 
 # Week 9
 * **Date:** 7.12.2021  
-**Task:**  
-**Details:**                 
-**Duration:**   
-**Type of Work:**  
+**Task:** Navigation in Android  
+**Details:** I tried to learn Navigation Component in Android Development       
+**Duration:** 2 hours  
+**Type of Work:** Study Research  
+
+* **Date:** 12.12.2021  
+**Task:** Deciding the things to implement  
+**Details:** I thougth and decided what we should do about our project development        
+**Duration:** 2 hours  
+**Type of Work:** Study Research  
+
+* **Date:** 13.12.2021  
+**Task:** Implementing event searching functionality  
+**Details:** I wrote the event searching feature of users        
+**Duration:** 3 hours  
+**Type of Work:** Study Research  
