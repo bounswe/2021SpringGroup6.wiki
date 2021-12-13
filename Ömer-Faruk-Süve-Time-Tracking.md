@@ -311,4 +311,18 @@ Spring Break
 **Task:**  
 **Details:**                 
 **Duration:**   
-**Type of Work:** 
+**Type of Work:**  
+
+# Week 8
+* **Date:** 1.12.2021  
+**Task:**  
+**Details:**                 
+**Duration:**   
+**Type of Work:**  
+
+# Week 9
+* **Date:** 7.12.2021  
+**Task:**  
+**Details:**                 
+**Duration:**   
+**Type of Work:**  
