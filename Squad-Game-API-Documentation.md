@@ -1037,9 +1037,18 @@ user_id: event_id of the desired event, integer.
 Example Response:
 ```
 {
-             "@context": "https://schema.org"
-             "@type": "SportsEvent"
-             "name": "let's play soccer."  
+             "@context": "https://schema.org",
+             "@type": "SportsEvent",
+             "name": "let's play soccer.",  
+             "event_id": 1,
+             "sport": "soccer"    
+             "description": "Have a nice match",   
+             "startDate": "2021-12-21T19:00:00Z", 
+             "maximumAttendeeCapacity": 5,  
+             "minSkillLevel": 1,
+             "maxSkillLevel": 3,   
+             "duration": 90
+             "created_on": "2021-12-12T11:24:02.367571Z",  
              "location": {
                            "@context": "https://schema.org",
                            "@type": "Place",
@@ -1101,16 +1110,6 @@ Example Response:
                                      "value": False
                                     }
                                   ]   
-             "event_id": Id of the event.  
-             "name": Name of the event.   
-             "sport": Sport type of the event.    
-             "description": Description of the event.    
-             "startDate": Date of the event.    
-             "maximumAttendeeCapacity": Maximum participants that can attend to the event.    
-             "minSkillLevel": Minimum skill level required for the event.    
-             "maxSkillLevel": Maximum skill level required for the event.    
-             "duration": Duration of the event.  
-             "created_on": Creation date of the event.  
 }
 ```
 **401:** "Event id does not exist"  
