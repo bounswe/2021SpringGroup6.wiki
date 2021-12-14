@@ -1416,6 +1416,7 @@ Example Response:
 **Method:** POST  
 **Authorization:** Needed   
 **Author:** Elif Sema Balcıoğlu  
+**Notes:** Users are evaluated starting from accept_user_list on given order. Therefore if a user is both on accept and reject list, it will be accepted. If capacity gets full while evaluating, first users will get the place therefore the order is important.
 **Path Parameters:** 
 ```
 event_id: event_id of the desired event, integer.
