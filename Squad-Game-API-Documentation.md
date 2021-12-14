@@ -14,6 +14,8 @@
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
   + [/users/<user_id>/visible_attributes PUT - Change Visible Attributes](#usersuser_idvisible_attributes-put---change-visible-attributes)
+  + [/users/<user_id>/badges POST - Give User A Badge](#usersuser_idbadges-post---give-user-a-badge)
+  + [/users/<user_id>/badges GET - Get User Badges](#usersuser_idbadges-get---get-user-badges)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 * [Event Related Endpoints](#event-related-endpoints)
@@ -30,8 +32,12 @@
   + [/events/<event_id>/interesteds GET - Get Interesteds of Event](#eventsevent_idinteresteds-get---get-interesteds-of-event)
   + [/events/<event_id>/interesteds POST - Post Interest To Event](#eventsevent_idinteresteds-post---post-interest-to-event)
   + [/events/<event_id>/interesteds DELETE - Delete Interested Status](#eventsevent_idinteresteds-delete---delete-interested-status)
+  + [/events/<event_id>/badges POST - Add Badge To Event](#eventsevent_idbadges-post---add-badge-to-event-status)
+  + [/events/<event_id>/badges GET - Get Event Badges](#eventsevent_idbadges-get---get-event-badges)
 * [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
   + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
+* [Badge Related Endpoints](#badge-related-endpoints)
+  + [/badges GET - Get System Badges](#badges-get---get-system-badges)
 ## User Related Endpoints
 
 ### /users POST - Create a User   
@@ -924,6 +930,130 @@ Example Response:
 }
 ```
 
+### /users/<user_id>/badges POST - Give User A Badge
+**Endpoint:** /users/<user_id>/badges  
+**Method:** POST  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+user_id: user_id of the user to give the badge to, integer.
+```
+**Body Parameters:** 
+```
+{
+    "badge": name of the badge, required
+}
+```  
+**Responses:**   
+**201:**  "Badge Given"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Users cannot give badge to themselves."
+}
+``` 
+```
+{
+              "message": "Enter a valid badge."
+}
+``` 
+```
+{
+              "message": "Already gave this badge to this user."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /users/<user_id>/badges GET - Get User Badges
+**Endpoint:** /users/<user_id>/badges 
+**Method:** GET 
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+user_id: user_id of the user to give the badge to, integer.
+```
+**Notes:**  
+Event badges are returned when the startDate of the event passes.
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://schema.org/Person".
+    "@id": Id of the user.
+    "additionalProperty": [
+        {
+            "@type": "PropertyValue",
+            "name": "event_badges",
+            "value": [list of event badges]
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "user_badges",
+            "value": [list of user badges]
+        }]
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "@context": "https://schema.org/Person",
+    "@id": 4,
+    "additionalProperty": [
+        {
+            "@type": "PropertyValue",
+            "name": "event_badges",
+            "value": [
+                {
+                    "@context": "https://www.wikidata.org/entity/Q107264587",
+                    "name": "encouraging",
+                    "additionalProperty": {
+                        "@type": "PropertyValue",
+                        "name": "event",
+                        "value": {
+                            "@context": "https://schema.org/SportsEvent",
+                            "@id": 5
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "user_badges",
+            "value": [
+                {
+                    "@context": "https://www.wikidata.org/entity/Q16519308",
+                    "name": "friendliness",
+                    "additionalProperty": {
+                        "@type": "PropertyValue",
+                        "name": "givenBy",
+                        "value": {
+                            "@context": "https://schema.org/Person",
+                            "@id": 1
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
 ## Event Related Endpoints
 
 ### /events POST - Create Event 
@@ -1795,6 +1925,82 @@ Example Response:
 }
 ```
 
+### /events/<event_id>/badges POST - Add Badge To Event
+**Endpoint:** /events/<event_id>/badges 
+**Method:** POST  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Body Parameters:** 
+```
+{
+    "badge": name of the badge, required
+}
+```  
+**Responses:**   
+**201:**  "Badge Added"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Only organizers can add badges to event."
+}
+``` 
+```
+{
+              "message": "Enter a valid badge."
+}
+``` 
+```
+{
+              "message": "Already added this badge to event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/badges GET - Get Event Badges
+**Endpoint:** /events/<event_id>/badges 
+**Method:** GET 
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Responses:**   
+**200:**  "Badge Added"  
+Example Response:
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": 1,
+    "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "event_badges",
+        "value": [
+            {
+                "@context": "https://www.wikidata.org/entity/Q107264587",
+                "name": "encouraging"
+            }
+        ]
+    }
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
 ## Activity Stream Related Endpoints
 ### /activitystream GET - Get Activity Stream
 **Endpoint:** /activitystream  
@@ -1914,5 +2120,45 @@ Example Response:
                                         }
                              },
                             ]
+}
+```
+
+## Badge Related Endpoints
+
+### /badges GET - Get System Badges
+**Endpoint:** /badges  
+**Method:** GET  
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+
+**Expected Response When No Error:**
+```
+{
+    "badges": [
+              list of badges, contains context if wikidata badge
+              ]
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "badges": [
+        {
+            "@context": "https://www.wikidata.org/entity/Q484275",
+            "name": "leadership"
+        },
+        {
+            "name": "good supporter"
+        }
+    ]
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
 }
 ```
