@@ -20,7 +20,7 @@
   + [/events POST - Create Event](#events-post---create-event)
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/<event_id> PUT - Update Event](#eventsevent_id-put---update-event)
-  + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
+  + [/events/searches POST - Search/Filter Events](#eventssearches-post---search-or-filter-events)
   + [/events/<event_id>/participants GET - Get Event Participants](#eventsevent_idparticipants-get---get-event-participants)
   + [/events/<event_id>/participants POST - Accept And Reject Participants](#eventsevent_idparticipants-post---accept-and-reject-participants)
   + [/events/<event_id>/participants DELETE - Delete Participating Status](#eventsevent_idparticipants-delete---delete-participating-status)
@@ -1206,9 +1206,9 @@ Example Response:
 
 
  
-### /events/searches GET - Search or Filter Events
+### /events/searches POST - Search or Filter Events
 **Endpoint:** /events/searches  
-**Method:** GET   
+**Method:** POST   
 **Authorization:** Not Needed.   
 **Author:** Berk Atıl  
 
