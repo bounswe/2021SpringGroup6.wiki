@@ -115,6 +115,23 @@ ________________
 **Type of work:** Coding
 
 
+# Personal Effort Week 8
+________________
+
+## New Event Page Completion
+- **Task:** Opening new event page has been completed in terms of both functionality and styling. Functionality part includes using map too.\
+**Duration:** 4 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/324), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/292) and [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/323).
+
+
+## Search Page 
+- **Task:** Being able to search existing events was very crucial for our application. I have implemented the corresponding front-end page in terms of both functionality and styling. Again functionality includes adding map.\
+**Duration:** 6 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/325), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/292) and [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/323).
+
+
 
 ________________
 # Cmpe 352
