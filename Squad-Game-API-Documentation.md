@@ -21,10 +21,15 @@
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/<event_id> PUT - Update Event](#eventsevent_id-put---update-event)
   + [/events/searches GET - Search/Filter Events](#eventssearches-get---search-or-filter-events)
+  + [/events/<event_id>/participants GET - Get Event Participants](#eventsevent_idparticipants-get---get-event-participants)
   + [/events/<event_id>/participants POST - Accept And Reject Participants](#eventsevent_idparticipants-post---accept-and-reject-participants)
+  + [/events/<event_id>/participants DELETE - Delete Participating Status](#eventsevent_idparticipants-delete---delete-participating-status)
   + [/events/<event_id>/spectators GET - Get Spectators of Event](#eventsevent_idspectators-get---get-spectators-of-event)
   + [/events/<event_id>/spectators POST - Participate as Spectator to Event](#eventsevent_idspectators-post---participate-as-spectator-to-event)
   + [/events/<event_id>/spectators DELETE - Delete Spectating Status](#eventsevent_idspectators-delete---delete-spectating-status)
+  + [/events/<event_id>/interesteds GET - Get Interesteds of Event](#eventsevent_idinteresteds-get---get-interesteds-of-event)
+  + [/events/<event_id>/interesteds POST - Post Interest To Event](#eventsevent_idinteresteds-post---post-interest-to-event)
+  + [/events/<event_id>/interesteds DELETE - Delete Interested Status](#eventsevent_idinteresteds-delete---delete-interested-status)
 * [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
   + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
 ## User Related Endpoints
@@ -1358,6 +1363,54 @@ Example Response:
   "country": "country and coordinate information must not be given together"
 }
 ```
+
+### /events/<event_id>/participants GET - Get Event Participants
+**Endpoint:** /events/<event_id>/participants  
+**Method:** GET  
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": id of the event,
+    "attendee": list of person schemas of the participants
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": 1,
+    "attendee": [
+        {
+            "@context": "https://schema.org/Person",
+            "@id": 3,
+            "identifier": "lion"
+        }
+    ]
+}
+``` 
+**400:** 
+Example Response:
+```
+{
+              "message": "Try with a valid event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
 ### /events/<event_id>/participants POST - Accept And Reject Participants
 **Endpoint:** /events/<event_id>/participants   
 **Method:** POST  
@@ -1457,6 +1510,37 @@ Example Response:
 }
 ``` 
 **500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/participants DELETE - Delete Participating Status
+**Endpoint:** /events/<event_id>/participants 
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Responses:**   
+**204:**  "Deleted specating status"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Not participanting for this event"
+}
+```
+```
+{
+              "message": "Try with a valid event."
+}
+```
+**500:**"There is an internal error, try again later."   
+Example Response:
 ```
 {
               "error": "Try later."
@@ -1568,6 +1652,139 @@ Example Response:
 ```
 {
               "message": "Not a spectator for this event"
+}
+```
+**500:**"There is an internal error, try again later."   
+Example Response:
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/interesteds GET - Get Interesteds of Event 
+**Endpoint:** /events/<event_id>/interesteds 
+**Method:** GET  
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": id of the event,
+    "additionalProperty" : {
+                    "@type": "PropertyValue",
+                    "name": "interesteds",
+                    "value": list of interested users
+                }
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": 1,
+    "additionalProperty": {
+                    "@type": "PropertyValue",
+                    "name": "interesteds",
+                    "value":[
+                                     {
+                                      "@context": "https://schema.org/Person",
+                                      "@id": 3,
+                                      "identifier": "lion"
+                                       }
+                              ]
+                          }
+}
+``` 
+**400:** 
+Example Response:
+```
+{
+              "message": "This event does not require organizer approval to participate."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/interesteds POST - Post Interest To Event
+**Endpoint:** /events/<event_id>/interesteds 
+**Method:** POST  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Notes:**  
+If a users sends interest request to join event, that user should not have participation or spectating status to event before. If user wants to be interested, should remove those status.  
+**Responses:**   
+**201:**  "Added as interested"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Already sent request for the event."
+}
+``` 
+```
+{
+              "message": "Participant capacity is full for this event."
+}
+``` 
+```
+{
+              "message": "Already participating the event."
+}
+``` 
+```
+{
+              "message": "Registered as spectator to this event, if being participant is wanted, remove spectating status."
+}
+``` 
+```
+{
+              "message": "No skill level is entered for the sport."
+}
+``` 
+```
+{
+              "message": "User skill level does not match the requirements for the event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/interesteds DELETE - Delete Interested Status
+**Endpoint:** /events/<event_id>/interesteds 
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Responses:**   
+**204:**  "Deleted specating status"  
+**400:** 
+Example Response:
+```
+{
+              "message": "Not interested for this event"
 }
 ```
 **500:**"There is an internal error, try again later."   
