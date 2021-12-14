@@ -32,7 +32,7 @@
   + [/events/<event_id>/interesteds GET - Get Interesteds of Event](#eventsevent_idinteresteds-get---get-interesteds-of-event)
   + [/events/<event_id>/interesteds POST - Post Interest To Event](#eventsevent_idinteresteds-post---post-interest-to-event)
   + [/events/<event_id>/interesteds DELETE - Delete Interested Status](#eventsevent_idinteresteds-delete---delete-interested-status)
-  + [/events/<event_id>/badges POST - Add Badge To Event](#eventsevent_idbadges-post---add-badge-to-event-status)
+  + [/events/<event_id>/badges POST - Add Badge To Event](#eventsevent_idbadges-post---add-badge-to-event)
   + [/events/<event_id>/badges GET - Get Event Badges](#eventsevent_idbadges-get---get-event-badges)
 * [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
   + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
