@@ -327,14 +327,45 @@ Spring Break
 **Duration:** 2 hours  
 **Type of Work:** Study Research  
 
-* **Date:** 12.12.2021  
+* **Date:** 10.12.2021  
 **Task:** Deciding the things to implement  
 **Details:** I thougth and decided what we should do about our project development        
 **Duration:** 2 hours  
 **Type of Work:** Study Research  
 
-* **Date:** 13.12.2021  
+* **Date:** 11.12.2021  
 **Task:** Implementing event searching functionality  
 **Details:** I wrote the event searching feature of users        
 **Duration:** 3 hours  
 **Type of Work:** Study Research  
+
+# Week 10
+* **Date:** 14.12.2021  
+**Task:** Deciding the future plans in Android  
+**Details:** I tried to find out what we need to write for later time. I created several issues.  
+**Duration:** 2 hours  
+**Type of Work:** Study Planning  
+
+* **Date:** 15.12.2021  
+**Task:** Sign-up functionality implementation  
+**Details:** I solved the bug of registering user operation. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/314)        
+**Duration:** 5 hours  
+**Type of Work:** Implementation  
+
+* **Date:** 15.12.2021  
+**Task:** Token research for Login functionality  
+**Details:** I looked how to implement tokens for looged in users. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/313)        
+**Duration:** 2 hours  
+**Type of Work:** Research  
+
+* **Date:** 16.12.2021  
+**Task:** Folder arrangement  
+**Details:** I solved the bug of registering user operation. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/314)        
+**Duration:** 2 hours  
+**Type of Work:** Arrangement  
+
+* **Date:** 16.12.2021  
+**Task:** Fragment research for Application development  
+**Details:** I solved the bug of registering user operation. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/340)        
+**Duration:** 4 hours  
+**Type of Work:** Research  
