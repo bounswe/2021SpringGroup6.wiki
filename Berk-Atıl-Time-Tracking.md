@@ -95,6 +95,8 @@
   * [tests and endpoint are added](https://github.com/bounswe/2021SpringGroup6/pull/301/commits/36eadf26e7a5af9a32b8e893ca90387aec3c0abf) 
 * I have started implementing update event endpoint(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/306))
   * [update endpoint is added](https://github.com/bounswe/2021SpringGroup6/pull/306/commits/893aa513767d281f3f890b61ac299a8842025576) 
+# Week Starting on 15.12.2021
+* I fixed the bug in update event endpoint(Related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/349/commits/3e39a9667ba258fec34a04f5cef021e5e27faab6), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/349))
 </details>
 <details>
   <summary>CmpE 352</summary>
