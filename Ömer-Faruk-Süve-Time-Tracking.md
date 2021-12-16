@@ -277,28 +277,28 @@ Spring Break
 **Type of Work:** Documentation  
 
 
-* **Date:** 2.11.2021   
+* **Date:** 31.10.2021   
 **Task:** Create a layout for Home Page   
 **Details:** Designing the layout for opening page.                 
 **Duration:** 1 hour      
 **Type of Work:** Implemetation  
 
 # Week 4
-* **Date:** 9.11.2021  
+* **Date:** 4.11.2021  
 **Task:** Android Login Functionality  
 **Details:** Implementing the user login functionality. [Link](https://github.com/bounswe/2021SpringGroup6/issues/237)            
 **Duration:** 2 hours  
 **Type of Work:** Implemetation  
 
 
-* **Date:** 11.11.2021   
+* **Date:** 7.11.2021   
 **Task:** Andoid Signup functionlaity and layout    
 **Details:** Implementing and designing the Sign up page [Link](https://github.com/bounswe/2021SpringGroup6/issues/246)          
 **Duration:** 2 hours  
 **Type of Work:** Implemetation   
 
 # Week 5
-* **Date:** 16.11.2021  
+* **Date:** 12.11.2021  
 **Task:** Android connecting pages  
 **Details:** Inmplemeting the navigation having users able to go over the pages                     
 **Duration:** 2 hours  
