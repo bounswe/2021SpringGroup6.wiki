@@ -1032,7 +1032,7 @@ user_id: user_id of the desired user, integer.
     "additionalProperty" : {
                     "@type": "PropertyValue",
                     "name": "spectatingEvents",
-                    "value": list of participating events
+                    "value": list of spectating events
                 }
 }
 ```
@@ -1119,7 +1119,7 @@ user_id: user_id of the desired user, integer.
     "additionalProperty" : {
                     "@type": "PropertyValue",
                     "name": "interestedEvents",
-                    "value": list of participating events
+                    "value": list of interested events
                 }
 }
 ```
