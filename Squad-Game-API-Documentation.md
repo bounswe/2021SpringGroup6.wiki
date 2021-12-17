@@ -15,7 +15,7 @@
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
   + [/users/<user_id>/visible_attributes PUT - Change Visible Attributes](#usersuser_idvisible_attributes-put---change-visible-attributes)
-  + [/users/<user_id>/participating GET - Get Users Participating Events](#usersuser_idparticipating-get---get-users-participanting-events)
+  + [/users/<user_id>/participating GET - Get Users Participating Events](#usersuser_idparticipating-get---get-users-participating-events)
   + [/users/<user_id>/spectating GET - Get Users Spectating Events](#usersuser_idspectating-get---get-users-spectating-events)
   + [/users/<user_id>/interested GET - Get Interesteds Events](#usersuser_idinterested-get---get-users-interested-events)
   + [/users/<user_id>/badges POST - Give User A Badge](#usersuser_idbadges-post---give-user-a-badge)
