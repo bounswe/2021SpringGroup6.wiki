@@ -15,6 +15,9 @@
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
   + [/users/<user_id>/visible_attributes PUT - Change Visible Attributes](#usersuser_idvisible_attributes-put---change-visible-attributes)
+  + [/users/<user_id>/participating GET - Get Users Participating Events](#usersuser_idparticipating-get---get-users-participanting-events)
+  + [/users/<user_id>/spectating GET - Get Users Spectating Events](#usersuser_idspectating-get---get-users-spectating -events)
+  + [/users/<user_id>/interested GET - Get Interesteds Events](#usersuser_idinterested-get---get-users-interested-events)
   + [/users/<user_id>/badges POST - Give User A Badge](#usersuser_idbadges-post---give-user-a-badge)
   + [/users/<user_id>/badges GET - Get User Badges](#usersuser_idbadges-get---get-user-badges)
 * [Sport Related Endpoints](#sport-related-endpoints)
@@ -943,33 +946,246 @@ Example Response:
     "message": "An error occurred, please try again later."
 }
 ```
-
-## Sport Related Endpoints
-
-### /sports GET - Get Sports
-**Endpoint:** /sports  
-**Method:** GET   
-**Authorization:** Not Needed.   
-**Author:** Berk Atıl  
-
+### /users/<user_id>/participating GET - Get Users Participating Events
+**Endpoint:** /users/<user_id>/participating
+**Method:** GET  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+user_id: user_id of the desired user, integer.
+```
 **Expected Response When No Error:**
 ```
 {
-            "sport_names": ['soccer','basketball',...]
+    "@context": "https://schema.org/Person",
+    "@id": id of the person,
+    "additionalProperty" : {
+                    "@type": "PropertyValue",
+                    "name": "participatingEvents",
+                    "value": list of participating events
+                }
 }
 ```
 **Responses:**   
-**200:** "Sports are returned"
+**200:**    
 Example Response:
 ```
 {
-            "sport_names": ['soccer','basketball',...]
+    "@context": "https://schema.org/Person",
+    "@id": 4,
+    "identifier": "lion3",
+    "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "participatingEvents",
+        "value": [
+            {
+                "type": "https://schema.org/SportsEvent",
+                "@id": 5,
+                "name": "Soccer Event",
+                "sport": "soccer",
+                "startDate": "2021-12-10T19:00:00Z",
+                "location": {
+                    "@context": "https://schema.org",
+                    "@type": "Place",
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 41.002697,
+                        "longitude": 39.716763
+                    },
+                    "address": "Ortahisar, Trabzon, Turkey"
+                },
+                "maximumAttendeeCapacity": 12
+            }
+        ]
+    }
 }
+``` 
+**400:** 
+Example Response:
 ```
+{
+              "message": "User does not exist."
+}
+``` 
 **500:**"There is an internal error, try again later."   
 ```
 {
-    "message": "There is an internal error, try again later."
+              "error": "Try later."
+}
+```
+
+### /users/<user_id>/spectating GET - Get Users Spectating Events
+**Endpoint:** /users/<user_id>/spectating 
+**Method:** GET  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+user_id: user_id of the desired user, integer.
+```
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://schema.org/Person",
+    "@id": id of the person,
+    "additionalProperty" : {
+                    "@type": "PropertyValue",
+                    "name": "spectatingEvents",
+                    "value": list of participating events
+                }
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "@context": "https://schema.org/Person",
+    "@id": 5,
+    "identifier": "Ekrem321",
+    "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "spectatingEvents",
+        "value": [
+            {
+                "type": "https://schema.org/SportsEvent",
+                "@id": 3,
+                "name": "lets s play soccer",
+                "sport": "soccer",
+                "startDate": "2021-12-18T13:00:00Z",
+                "location": {
+                    "@context": "https://schema.org",
+                    "@type": "Place",
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 41.002697,
+                        "longitude": 39.716763
+                    },
+                    "address": "Ortahisar, Trabzon, Turkey"
+                },
+                "maxSpectatorCapacity": 59
+            },
+            {
+                "type": "https://schema.org/SportsEvent",
+                "@id": 5,
+                "name": "Soccer Event",
+                "sport": "soccer",
+                "startDate": "2021-12-10T19:00:00Z",
+                "location": {
+                    "@context": "https://schema.org",
+                    "@type": "Place",
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 41.002697,
+                        "longitude": 39.716763
+                    },
+                    "address": "Ortahisar, Trabzon, Turkey"
+                },
+                "maxSpectatorCapacity": 24
+            }
+        ]
+    }
+}
+``` 
+**400:** 
+Example Response:
+```
+{
+              "message": "User does not exist."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /users/<user_id>/interested GET - Get Users Interested Events
+**Endpoint:** /users/<user_id>/interested 
+**Method:** GET  
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+user_id: user_id of the desired user, integer.
+```
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://schema.org/Person",
+    "@id": id of the person,
+    "additionalProperty" : {
+                    "@type": "PropertyValue",
+                    "name": "interestedEvents",
+                    "value": list of participating events
+                }
+}
+```
+**Responses:**   
+**200:**    
+Example Response:
+```
+{
+    "@context": "https://schema.org/Person",
+    "@id": 5,
+    "identifier": "Ekrem321",
+    "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "interestedEvents",
+        "value": [
+            {
+                "type": "https://schema.org/SportsEvent",
+                "@id": 3,
+                "name": "lets s play soccer",
+                "sport": "soccer",
+                "startDate": "2021-12-18T13:00:00Z",
+                "location": {
+                    "@context": "https://schema.org",
+                    "@type": "Place",
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 41.002697,
+                        "longitude": 39.716763
+                    },
+                    "address": "Ortahisar, Trabzon, Turkey"
+                },
+                "maxSpectatorCapacity": 59
+            },
+            {
+                "type": "https://schema.org/SportsEvent",
+                "@id": 5,
+                "name": "Soccer Event",
+                "sport": "soccer",
+                "startDate": "2021-12-10T19:00:00Z",
+                "location": {
+                    "@context": "https://schema.org",
+                    "@type": "Place",
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 41.002697,
+                        "longitude": 39.716763
+                    },
+                    "address": "Ortahisar, Trabzon, Turkey"
+                },
+                "maxSpectatorCapacity": 24
+            }
+        ]
+    }
+}
+``` 
+**400:** 
+Example Response:
+```
+{
+              "message": "User does not exist."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
 }
 ```
 
@@ -1096,6 +1312,36 @@ Example Response:
               "error": "Try later."
 }
 ```
+## Sport Related Endpoints
+
+### /sports GET - Get Sports
+**Endpoint:** /sports  
+**Method:** GET   
+**Authorization:** Not Needed.   
+**Author:** Berk Atıl  
+
+**Expected Response When No Error:**
+```
+{
+            "sport_names": ['soccer','basketball',...]
+}
+```
+**Responses:**   
+**200:** "Sports are returned"
+Example Response:
+```
+{
+            "sport_names": ['soccer','basketball',...]
+}
+```
+**500:**"There is an internal error, try again later."   
+```
+{
+    "message": "There is an internal error, try again later."
+}
+```
+
+
 
 ## Event Related Endpoints
 
