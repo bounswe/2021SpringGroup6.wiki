@@ -11,6 +11,7 @@
   + [/users/<user_id>/blocked DELETE - Unblock User](#usersuser_idblocked-delete---unblock-user)  
   + [/users/<user_id>/blocked GET - Get Users Blocked By User](#usersuser_idblocked-get---get-users-blocked-by-user) 
   + [/users/<user_id> GET - Get User](#usersuser_id-get---get-user)
+  + [/users/<user_id> DELETE - Delete User](#usersuser_id-delete---delete-user)
   + [/users/<user_id> PUT - Update User Information](#usersuser_id-put---update-user-information)
   + [/users/recover POST - Recover Password](#usersrecover-post---recover-password)
   + [/users/<user_id>/visible_attributes PUT - Change Visible Attributes](#usersuser_idvisible_attributes-put---change-visible-attributes)
@@ -751,6 +752,47 @@ Example Response:
 ```
 {
     "message": "An error occurred, please try again later"
+}
+```
+
+### /users/<user_id> DELETE - Delete User
+**Endpoint:** /users/<user_id>  
+**Method:** DELETE 
+**Authorization:** Needed   
+**Author:** Berk Atıl   
+**Path Parameters:** 
+```
+user_id: user_id of the user what will be deleted, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+
+**Responses:**   
+**200:** "User successfully deleted."   
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "User not logged in."
+}
+``` 
+**400:** "User cannot delete others' accounts."   
+```
+{
+    "message": "User cannot delete others' accounts."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "An error occured, please try again later."
 }
 ```
 
