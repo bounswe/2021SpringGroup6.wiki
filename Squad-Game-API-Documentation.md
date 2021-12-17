@@ -23,6 +23,7 @@
   + [/events POST - Create Event](#events-post---create-event)
   + [/events/<event_id> GET - Get Event](#eventsevent_id-get---get-event)   
   + [/events/<event_id> PUT - Update Event](#eventsevent_id-put---update-event)
+  + [/events/<event_id> DELETE - Delete Event](#eventsevent_id-delete---delete-event)
   + [/events/searches POST - Search/Filter Events](#eventssearches-post---search-or-filter-events)
   + [/events/<event_id>/participants GET - Get Event Participants](#eventsevent_idparticipants-get---get-event-participants)
   + [/events/<event_id>/participants POST - Accept And Reject Participants](#eventsevent_idparticipants-post---accept-and-reject-participants)
@@ -757,12 +758,12 @@ Example Response:
 
 ### /users/<user_id> DELETE - Delete User
 **Endpoint:** /users/<user_id>  
-**Method:** DELETE 
+**Method:** DELETE     
 **Authorization:** Needed   
 **Author:** Berk Atıl   
 **Path Parameters:** 
 ```
-user_id: user_id of the user what will be deleted, integer.
+user_id: user_id of the user that will be deleted, integer.
 ```
 **Header Parameters:** 
 ```
@@ -1373,6 +1374,54 @@ Example Response:
 ```
 {
     "message": "An error occurred, please try again later"
+}
+```
+
+### /events/<event_id> DELETE - Delete Event
+**Endpoint:** /events/<event_id>  
+**Method:** DELETE     
+**Authorization:** Needed   
+**Author:** Berk Atıl   
+**Path Parameters:** 
+```
+event_id: event_id of the event that will be deleted, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+
+**Responses:**   
+**204:** "Event successfully deleted."   
+**400:** "Wrong Input"  
+Example Response:
+```
+{
+    "message": "Try with a valid event."
+}
+``` 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Invalid token."
+}
+``` 
+```
+{
+    "message": "User not logged in."
+}
+``` 
+**403:** "Only organizers can delete events."   
+```
+{
+    "message": "Only organizers can delete events."
+}
+```
+**500:**"There is an error, try later."   
+```
+{
+    "message": "Try later."
 }
 ```
 
