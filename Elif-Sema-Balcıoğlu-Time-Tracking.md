@@ -532,4 +532,53 @@ At the end of week 2, we started implementation, from this point I will document
   - I wrote the endpoints and functions for the delete functionality where user can delete its interest, spectator status and participating status. Related commits: [Add Delete Spectator Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/bf40a2bb046280dd64887e0621090a65ff8bed18), [Add Delete Spectator Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/addd444881762857eb77b6d96e5992baf5f32238), [Add Delete Interest Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/95a3c49b960f4efaa55428c0d0396d4c6afb5734), [Add Delete Interest Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/e81f04cbc561bead87d1569de56d195ab731e5c6), [Add Delete Participant Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/868d7b92087b88c3972cf7f10698da47b22b3084), [Add Delete Participant Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/2ae58500b531614c590a88efb5121a608d7c48a3).
   - [Add Participation Test](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/81dfec4d471caf43cec8e393d9a752ceeba3f642) I then implemented unit tests for the related functionalities. There are in total 12 unit tests.
  
+# Week 10
+
 - **07.12.2021** I fixed the reviews on related pull request [Backend Event Participation #277](https://github.com/bounswe/2021SpringGroup6/pull/277) with commits [Fix Early Return](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/25b54a888efb5fb9cb9528f5e71d57f156d061d1) and [Add Blank To Message Field](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/54492773f59c885cd6f1f2d8f214029ec4554e9d) then participation was merged. 
+
+- **11.12.2021** I realized I did not check skill levels for users before adding them as participants. I updated the functions to check that the skill level is between the requires skill level. I also added unit test for it. Related issue [Skill Levels Should Be Checked on Participation Requests #298](https://github.com/bounswe/2021SpringGroup6/issues/298), related pull request [Backend Fix Skill Level Check #299](https://github.com/bounswe/2021SpringGroup6/pull/299), related commits:
+  - [Check user skill level for the event](https://github.com/bounswe/2021SpringGroup6/pull/299/commits/910ac3899d7ac378488770627f64e03cc9be8226)
+  - [Fix Typo](https://github.com/bounswe/2021SpringGroup6/pull/299/commits/a67e10f2fb0e6c205e844ac5a9f9055c7c4b26a0)
+  - [Add Skill Level Test](https://github.com/bounswe/2021SpringGroup6/pull/299/commits/c8171d9643bbbfb8f1e8b4271bda57eddc4ca0f5)
+
+- **11.12.2021** I implemented the user part of the participation where GET endpoints for users spectating, participating and interested events. Related issues [Create an Endpoint to get Events that the user joins as a Spectator #274](https://github.com/bounswe/2021SpringGroup6/issues/274), [Create an Endpoint to get Events for which the User is accepted #273](https://github.com/bounswe/2021SpringGroup6/issues/273), [Create an endpoint to get Events for which participation request has been sent for the User #272](https://github.com/bounswe/2021SpringGroup6/issues/272), related pull request [Backend User Participation #300](https://github.com/bounswe/2021SpringGroup6/pull/300), related commits:
+  - [Add get spectating events endpoint](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/376be2e92f6f555501cc64474372f128e96c41a4)
+  - [Add get spectating events endpoint](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/7733f5909805de8a3684754aca2dffb05811e8d7)
+  - [Add User Participation Test](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/9bd9b90efc604e2e95ffb49c498cc70352718eb5)
+  - [Add get participating events function](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/860061abda34e6e0b4c9bbd156cc4eea582b566d)
+  - [Add get participating events endpoint](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/cb270caea13ea33cccfe6053d89e3aa2ad2a3dfc)
+  - [Add User Participation Test](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/9bd9b90efc604e2e95ffb49c498cc70352718eb5)
+  - [Add get interested events endpoint](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/2a63e447edd51b034ac159538b2aa77decf9c4f6)
+  - [Add get interested events endpoint](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/a7a3f9ef863c29642a024a33379bb7015380a494)
+  - [Add User Participation Test](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/9bd9b90efc604e2e95ffb49c498cc70352718eb5)
+
+- **11.12.2021** Musa from the front-end team realized that the create event endpoint returns server error on some coordinates and opened an issue. After examining the issue, I realized it was related to the Nominatim API. It does not return all addresses with the same format. It returns different labels for different addresses. For example on an example I tried, "Trabzon" was on the "state" field but on the example Musa tried "Istanbul" is in the "province" field and there isn't a "state" field. To fix this,  I used the admin levels of the addresses. "city" is taken as the biggest level after country without region. "district" is taken as the next present level. And I do not look at hardcoded labels. Related issue [A bug about /events POST - Create Event endpoint #302](https://github.com/bounswe/2021SpringGroup6/issues/302), related pull request [Fix Reverse Geocoding #303](https://github.com/bounswe/2021SpringGroup6/pull/303), related commits:
+  - [Fix Reverse Geocoding](https://github.com/bounswe/2021SpringGroup6/pull/303/commits/de2393d278a940ec910ec784cf13b83360358672)
+  - [Delete print statement](https://github.com/bounswe/2021SpringGroup6/pull/303/commits/67f54c7abc52c9d5b15f479dc915632f6955e791)
+
+- **12.12.2021** Ekrem from front-end team requested that we return more event information on get events that user is participating, interested or spectating. After learning the wanted information, I added the  related information to get endpoints. I also updated the tests to match new information. Related issue [Endpoint for interest, acceptance, spectating information about a user may be modified #304](https://github.com/bounswe/2021SpringGroup6/issues/304), related pull request [Add More Fields To Get User Events #305](https://github.com/bounswe/2021SpringGroup6/pull/305), related commits:
+  - [Add More Event Fields](https://github.com/bounswe/2021SpringGroup6/pull/305/commits/794ca9c34c3b66280136a7959a030ee62e75065b)
+  - [Fix User Participation Tests](https://github.com/bounswe/2021SpringGroup6/pull/305/commits/22360a4ae59269842d13bc4993e0d49ad980d300)
+  - [Add Maximum Capacity](https://github.com/bounswe/2021SpringGroup6/pull/305/commits/a727115d0251c0d3b584a4405c99448e9da06d88)
+
+- **12.12.2021** I started working on the badges. I created a file for the badges we selected from the Wikidata and implemented the Get system badges endpoint. Related issues [Create an Endpoint to get Badges in the system #286](https://github.com/bounswe/2021SpringGroup6/issues/286), [Add predefined badges into the System #287](https://github.com/bounswe/2021SpringGroup6/issues/287), [Create a DB model For Badges #289](https://github.com/bounswe/2021SpringGroup6/issues/289), related commits:
+  - [Add Predefined Badges](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/3167cbacb2106302f30e3c243807fa220c55d725)
+  - [Add Badges To Database On Start](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/b5cc4bce38f94667806d6e552b719cfe4c42f4b0)
+  - [Add Badge Database Models](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/211d82ff502840b3df28fe7468e52bf8964fab61)
+  - [Add Model View Inits](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/a9b73f0130e56f87b66cc521964ad17be294fc90)
+  - [Add init](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/7058d00d202f21a9f4011fcde9bc8dfb85a9d54e)
+  - [Add Get Badge Url](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/06898b5b494bf3ca3d825d424b05761ee1279a9e)
+
+- **13.12.2021** I continued to work on the badges. I implemented the functionality related to assigning badges. I started by separating the database and implementing the endpoints. Related issues [Modify Get Event Endpoint to get Badges related to it #288](https://github.com/bounswe/2021SpringGroup6/issues/288), [Create a DB model for user badge relation #290](https://github.com/bounswe/2021SpringGroup6/issues/290), [Create an Endpoint to give badges to other users. #291](https://github.com/bounswe/2021SpringGroup6/issues/291), related pull request [Backend Badge Basics #326](https://github.com/bounswe/2021SpringGroup6/pull/326), related commits:
+  - [Seperate Badge Models](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/0b4ee75c0538cff79b4cc7f39e23383c8053f9ac)
+  - [Add Badge Validation](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/90951695bdd31f0c84f9c16b7b8611081c67a9fa)
+  - [Add Get Event Badges](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/26cb6685cf940a352ed7fb1c0dd1e60b387a9bf3)
+  - [Add Get Event Badges Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/8681e0e947775fa0366971b5ec0494c4379a4a16)
+  - [Add Add Event Badge Function](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/66da0ff26bd245034f48b4cf9cfa95a003a44dd2)
+  - [Add Add Event Badges Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/d15fefd9b40f571907f82855024b472da9a751c8)
+  - [Add Badge Test](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e0c9e5bfc1ed96a0cb8ac0da79e4905f33354722)
+  - [Add Get User Badges Function](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/a3d387bdf70447080b0471ca1440bf33f8a77c47)
+  - [Add Get User Badges Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/9bf8e346b25ea7d63f23d9c5c4896c71a9ec3f68)
+  - [Add Give Badges To Other User Function](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/939aca6ff47f7f5fbb124d409a7ff7b79190bccd)
+  - [Add Give Badge To Other Users Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e977298f1b9f12765ba47ac7697e0889c81a56f1)
+  - [Add Badge Test](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e0c9e5bfc1ed96a0cb8ac0da79e4905f33354722)
