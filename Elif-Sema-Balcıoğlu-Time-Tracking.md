@@ -582,3 +582,5 @@ At the end of week 2, we started implementation, from this point I will document
   - [Add Give Badges To Other User Function](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/939aca6ff47f7f5fbb124d409a7ff7b79190bccd)
   - [Add Give Badge To Other Users Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e977298f1b9f12765ba47ac7697e0889c81a56f1)
   - [Add Badge Test](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e0c9e5bfc1ed96a0cb8ac0da79e4905f33354722)
+
+- **14.12.2021** Deployment of the front-end was a task of the front-end team. However, since they were not able to do it and I finished my tasks earlier, I looked at deploying the front-end to the AWS. After some research, I was able to deploy it to the server. Berk also helped me on the task. I used this [resource](https://mherman.org/blog/dockerizing-a-react-app/).
