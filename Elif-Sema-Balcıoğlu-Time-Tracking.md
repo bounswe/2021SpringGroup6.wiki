@@ -499,6 +499,8 @@ At the end of week 2, we started implementation, from this point I will document
 
 # Week 7
 
+- **25.11.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/251), did not catch any errors, I merged it. But I opened [an issue](https://github.com/bounswe/2021SpringGroup6/issues/256) for further consideration but it did not get implemented. I also reviewed [another pull request](https://github.com/bounswe/2021SpringGroup6/pull/252), wrote a comment. [The final request](https://github.com/bounswe/2021SpringGroup6/pull/253) I reviewed was about deleting a user. I wrote a comment to make sure other users cannot delete other accounts.
+
 - **27.11.2021** I opened the issues for Berk's tasks. The first one is about getting an event. For this enpoint, I searched the Schema.org website for the correct schema and created additional properties. The issue can be found here: [#260](https://github.com/bounswe/2021SpringGroup6/issues/260). For the second endpoint, filtering an event I created the following issue: [#261](https://github.com/bounswe/2021SpringGroup6/issues/261).
 
 - **28.11.2021** I implemented the databases for the events. Related pull request [Backend event database #262](https://github.com/bounswe/2021SpringGroup6/pull/262). Related commits:
@@ -522,6 +524,8 @@ At the end of week 2, we started implementation, from this point I will document
   - [Add Add Interest Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/240eefe51662568e7fd69df0fcf6ba828952bf94) and [Add Add Spectator Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/fddb91c1ae7feec974680c36ee4a75ccee9a594b) are the base functions on Event class to send participation request and spectator request. [Add Add Interest Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/973089651d21882f4b4486f9375d4c449e93a5e2) and [Add Add Spectator Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/1bdac2b656c59ce20d305ae8c802cb370163073d) are their corresponding endpoint implementations.
   - [Add Accept Participant Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/19da5b0a29ca1c9d97db4854aa675a6bb3467309) Then I implemented the accept participant endpoint which enables event creators to select interested users as participants. [Create Accept Participant Validator](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/b36f208c61898419c900d370788343097147ff0c) is the request validator for the endpoint. Its related function on event class can be found on commit [Add Add Participant Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/9113567f33a34886ab25bd3aa575127b3a0944dd).
 
+- **01.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/264), did not catch any errors, I merged it. I reviewed [Berk's another pull request](https://github.com/bounswe/2021SpringGroup6/pull/265), did not catch any errors, I merged it.
+
 # Week 9
 
 - **06.12.2021** I continued working on event participation. Related pull request [Backend Event Participation #277](https://github.com/bounswe/2021SpringGroup6/pull/277). Related commits:
@@ -532,14 +536,22 @@ At the end of week 2, we started implementation, from this point I will document
   - I wrote the endpoints and functions for the delete functionality where user can delete its interest, spectator status and participating status. Related commits: [Add Delete Spectator Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/bf40a2bb046280dd64887e0621090a65ff8bed18), [Add Delete Spectator Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/addd444881762857eb77b6d96e5992baf5f32238), [Add Delete Interest Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/95a3c49b960f4efaa55428c0d0396d4c6afb5734), [Add Delete Interest Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/e81f04cbc561bead87d1569de56d195ab731e5c6), [Add Delete Participant Function](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/868d7b92087b88c3972cf7f10698da47b22b3084), [Add Delete Participant Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/2ae58500b531614c590a88efb5121a608d7c48a3).
   - [Add Participation Test](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/81dfec4d471caf43cec8e393d9a752ceeba3f642) I then implemented unit tests for the related functionalities. There are in total 12 unit tests.
  
-# Week 10
+- **07.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/278), wrote some new comments.
 
 - **07.12.2021** I fixed the reviews on related pull request [Backend Event Participation #277](https://github.com/bounswe/2021SpringGroup6/pull/277) with commits [Fix Early Return](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/25b54a888efb5fb9cb9528f5e71d57f156d061d1) and [Add Blank To Message Field](https://github.com/bounswe/2021SpringGroup6/pull/277/commits/54492773f59c885cd6f1f2d8f214029ec4554e9d) then participation was merged. 
+
+- **08.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/278) after his fix, wrote a comment.
+- **08.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/279), wrote a small comment.
+
+- **09.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/280), did not catch any errors, I merged it.
 
 - **11.12.2021** I realized I did not check skill levels for users before adding them as participants. I updated the functions to check that the skill level is between the requires skill level. I also added unit test for it. Related issue [Skill Levels Should Be Checked on Participation Requests #298](https://github.com/bounswe/2021SpringGroup6/issues/298), related pull request [Backend Fix Skill Level Check #299](https://github.com/bounswe/2021SpringGroup6/pull/299), related commits:
   - [Check user skill level for the event](https://github.com/bounswe/2021SpringGroup6/pull/299/commits/910ac3899d7ac378488770627f64e03cc9be8226)
   - [Fix Typo](https://github.com/bounswe/2021SpringGroup6/pull/299/commits/a67e10f2fb0e6c205e844ac5a9f9055c7c4b26a0)
   - [Add Skill Level Test](https://github.com/bounswe/2021SpringGroup6/pull/299/commits/c8171d9643bbbfb8f1e8b4271bda57eddc4ca0f5)
+
+- **11.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/293), did not catch any errors, I merged it. I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/301), wrote a comment to change the status code.
+
 
 - **11.12.2021** I implemented the user part of the participation where GET endpoints for users spectating, participating and interested events. Related issues [Create an Endpoint to get Events that the user joins as a Spectator #274](https://github.com/bounswe/2021SpringGroup6/issues/274), [Create an Endpoint to get Events for which the User is accepted #273](https://github.com/bounswe/2021SpringGroup6/issues/273), [Create an endpoint to get Events for which participation request has been sent for the User #272](https://github.com/bounswe/2021SpringGroup6/issues/272), related pull request [Backend User Participation #300](https://github.com/bounswe/2021SpringGroup6/pull/300), related commits:
   - [Add get spectating events endpoint](https://github.com/bounswe/2021SpringGroup6/pull/300/commits/376be2e92f6f555501cc64474372f128e96c41a4)
@@ -555,6 +567,8 @@ At the end of week 2, we started implementation, from this point I will document
 - **11.12.2021** Musa from the front-end team realized that the create event endpoint returns server error on some coordinates and opened an issue. After examining the issue, I realized it was related to the Nominatim API. It does not return all addresses with the same format. It returns different labels for different addresses. For example on an example I tried, "Trabzon" was on the "state" field but on the example Musa tried "Istanbul" is in the "province" field and there isn't a "state" field. To fix this,  I used the admin levels of the addresses. "city" is taken as the biggest level after country without region. "district" is taken as the next present level. And I do not look at hardcoded labels. Related issue [A bug about /events POST - Create Event endpoint #302](https://github.com/bounswe/2021SpringGroup6/issues/302), related pull request [Fix Reverse Geocoding #303](https://github.com/bounswe/2021SpringGroup6/pull/303), related commits:
   - [Fix Reverse Geocoding](https://github.com/bounswe/2021SpringGroup6/pull/303/commits/de2393d278a940ec910ec784cf13b83360358672)
   - [Delete print statement](https://github.com/bounswe/2021SpringGroup6/pull/303/commits/67f54c7abc52c9d5b15f479dc915632f6955e791)
+
+- **12.12.2021** I reviewed [Berk's pull request](https://github.com/bounswe/2021SpringGroup6/pull/306), did not catch any errors, I merged it. I reviewed [Berk's another pull request](https://github.com/bounswe/2021SpringGroup6/pull/308), did not catch any errors, I merged it.
 
 - **12.12.2021** Ekrem from front-end team requested that we return more event information on get events that user is participating, interested or spectating. After learning the wanted information, I added the  related information to get endpoints. I also updated the tests to match new information. Related issue [Endpoint for interest, acceptance, spectating information about a user may be modified #304](https://github.com/bounswe/2021SpringGroup6/issues/304), related pull request [Add More Fields To Get User Events #305](https://github.com/bounswe/2021SpringGroup6/pull/305), related commits:
   - [Add More Event Fields](https://github.com/bounswe/2021SpringGroup6/pull/305/commits/794ca9c34c3b66280136a7959a030ee62e75065b)
@@ -583,4 +597,9 @@ At the end of week 2, we started implementation, from this point I will document
   - [Add Give Badge To Other Users Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e977298f1b9f12765ba47ac7697e0889c81a56f1)
   - [Add Badge Test](https://github.com/bounswe/2021SpringGroup6/pull/326/commits/e0c9e5bfc1ed96a0cb8ac0da79e4905f33354722)
 
+# Week 10
+
 - **14.12.2021** Deployment of the front-end was a task of the front-end team. However, since they were not able to do it and I finished my tasks earlier, I looked at deploying the front-end to the AWS. After some research, I was able to deploy it to the server. Berk also helped me on the task. I used this [resource](https://mherman.org/blog/dockerizing-a-react-app/).
+
+
+- **14.12.2021** While looking through through the code I realized non-organizer users can also edit the eventas. I opened a [new issue](https://github.com/bounswe/2021SpringGroup6/issues/338) for this issue.
