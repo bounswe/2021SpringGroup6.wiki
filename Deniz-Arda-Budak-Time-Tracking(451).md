@@ -1,3 +1,37 @@
+# 19.10.2021 - 26.10.2021
+
+**Date:** 20.10.2021:  \
+**Description:** I downloaded Android Studio. Related issue: https://github.com/bounswe/2021SpringGroup6/issues/140 
+
+**Date:** 23.10.2021: \
+**Description:** I completed the Kotlin basics part of this course: https://developer.android.com/kotlin/androidbasics 
+
+# 26.10.2021 - 02.11.2021
+**Date:** 28.10.2021: \
+**Description:** I completed the Layouts part of this course: https://developer.android.com/kotlin/androidbasics
+
+**Date:** 01.11.2021: \
+**Description:** I edited and improved the Sequence Diagram, “Sending request to attend an event”. Related [issue](https://github.com/bounswe/2021SpringGroup6/issues/190) \
+Link for the diagram [(The 8th diagram)](https://github.com/bounswe/2021SpringGroup6/wiki/Sequence-Diagrams)
+	.
+# 02.11.2021 - 09.11.2021
+**Date:** 02.11.2021:\
+**Description:** I completed the Navigation part of this course: https://developer.android.com/kotlin/androidbasics
+
+# 09.11.2021 - 16.11.2021
+**Date:** 13.11.2021: \
+**Description:** We started the login functionality implementation with Android team. We met on Zoom and did the initial design.
+
+**Date:** 14.11.2021: \
+**Description:** We arranged a Zoom meeting and finished the login functionality implementation. Here is the [issue](https://github.com/bounswe/2021SpringGroup6/issues/190) \
+The related [commit](https://github.com/bounswe/2021SpringGroup6/commit/2f8dddda8bcd17ce2748e453c80fee8bb4ef74af) \
+PS:We were on Zoom meeting, Ömer shared his screen and we wrote the code together. I forgot to open an issue for myself for this task, hence i wrote the link for Ömer’s related issue above.
+
+# 16.11.2021 - 23.11.2021
+
+**Date:** 16.11.2021: \
+**Description:** I did the Android presentation representing my team for Customer Presentation 1.
+
 # 06.12.2021 - 13.12.2021
 
 **Date:** 11.12.2021 \
