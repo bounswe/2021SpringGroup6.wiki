@@ -1,6 +1,5 @@
 ## Who am I?
-I am Elif Sema, a junior computer engineering student at Boğaziçi University. I had two internships one at Nokia and one at cimri.com. I am interested in distributed systems and back-end development.
-
+I am Elif Sema, a junior computer engineering student at Boğaziçi University. I am currently a data science intern at Hepsiburada. I am interested in deep learning.
 ## My Skills
 * Programming Languages: Java, C++, Python, Go
 
