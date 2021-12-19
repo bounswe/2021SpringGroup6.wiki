@@ -603,3 +603,5 @@ At the end of week 2, we started implementation, from this point I will document
 
 
 - **14.12.2021** While looking through through the code I realized non-organizer users can also edit the eventas. I opened a [new issue](https://github.com/bounswe/2021SpringGroup6/issues/338) for this issue.
+
+- **19.12.2021** Berk solved the issue [#338](https://github.com/bounswe/2021SpringGroup6/issues/338). I wrote a small comment to change the return code. And merged the code.
