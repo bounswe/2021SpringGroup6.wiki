@@ -98,6 +98,9 @@
 # Week Starting on 15.12.2021
 * I fixed the bug in update event endpoint(Related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/349/commits/3e39a9667ba258fec34a04f5cef021e5e27faab6), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/349))
 * I changed the get user endpoint so that users cannot see the user pages who blocked them (Related commit is [here](https://github.com/bounswe/2021SpringGroup6/pull/358/commits/a76225ad1a5849fd7e4c93a129338de260f517eb), related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/358))
+* I have started implementing filter/search users.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/359))
+  * [search user](https://github.com/bounswe/2021SpringGroup6/pull/359/commits/73ff72319e3d14cd0646f103d5c23ddfd8af327f)
+  * [search user and tests](https://github.com/bounswe/2021SpringGroup6/pull/359/commits/301f19a192f7941ed5ca5fa9d47373f3a7518234)
 </details>
 <details>
   <summary>CmpE 352</summary>
