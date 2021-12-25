@@ -605,3 +605,11 @@ At the end of week 2, we started implementation, from this point I will document
 - **14.12.2021** While looking through through the code I realized non-organizer users can also edit the eventas. I opened a [new issue](https://github.com/bounswe/2021SpringGroup6/issues/338) for this issue.
 
 - **19.12.2021** Berk solved the issue [#338](https://github.com/bounswe/2021SpringGroup6/issues/338). I wrote a small comment to change the return code. And merged the code.
+
+# Week 11
+
+- **25.12.2021** We did not add location to user on previous milestones. Berk opened and issue [#357](https://github.com/bounswe/2021SpringGroup6/issues/357) and I fixed it. I updated the related databases and validations. Related pull request [Retrieve Location Information From the User
+#394](https://github.com/bounswe/2021SpringGroup6/pull/394). Related commits:
+ - [Add Location To User Fields](https://github.com/bounswe/2021SpringGroup6/pull/394/commits/4d38de5574fe067596b5f0d6cb1526fd66014ce3)
+ - [Add Location Validators](https://github.com/bounswe/2021SpringGroup6/pull/394/commits/93d24ab36f661f0e1e31eea0e5f0adf74817d34a)
+ - [Update Visibility Filter](https://github.com/bounswe/2021SpringGroup6/pull/394/commits/8281a6ae811befecc3422bcfb736256188623aac)
