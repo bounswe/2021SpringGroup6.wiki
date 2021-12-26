@@ -101,6 +101,9 @@
 * I have started implementing filter/search users.(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/359))
   * [search user](https://github.com/bounswe/2021SpringGroup6/pull/359/commits/73ff72319e3d14cd0646f103d5c23ddfd8af327f)
   * [search user and tests](https://github.com/bounswe/2021SpringGroup6/pull/359/commits/301f19a192f7941ed5ca5fa9d47373f3a7518234)
+# Week Starting on 22.12.2021
+* I have started implementing sort functionality to event search endpoint (Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/396))
+  * [sort event](https://github.com/bounswe/2021SpringGroup6/pull/396/commits)
 </details>
 <details>
   <summary>CmpE 352</summary>
