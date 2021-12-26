@@ -104,6 +104,11 @@
 # Week Starting on 22.12.2021
 * I have started implementing sort functionality to event search endpoint (Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/396))
   * [sort event](https://github.com/bounswe/2021SpringGroup6/pull/396/commits)
+* I have started implementing notification functionality (Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/397))
+  * [notification is implemented](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/ec0e2f3bfef6f85f0e8fc8944b86dd7bf615351d)
+  * [helper function for notification is added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/fac65f4c78de4e1390e74a24c089c8bafa036907)
+  * [tests are added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/9e72ffd06901a357c87dca0989fbe696a76b0787)
+  * [bugs related to naming are fixed](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/5982e35f6c58131a75e343663673e67d52f72fb1)
 </details>
 <details>
   <summary>CmpE 352</summary>
