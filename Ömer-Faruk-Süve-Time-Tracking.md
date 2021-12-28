@@ -386,12 +386,19 @@ android fragments to implement them within Activities. [issue1](https://github.c
 
 * **Date:** 23.12.2021  
 **Task:** User layout design implemetation start. [issue](https://github.com/bounswe/2021SpringGroup6/issues/320)  
-**Details:** I started to implement user searching  
-**Duration:** 5 hours  
+**Details:** I implemented user searching design.  
+**Duration:** 3 hours  
 **Type of Work:** Implementation  
 
 * **Date:** 24.12.2021  
 **Task:** Logout Functionality  
 **Details:**  I have implemented user logout operation. [issue](https://github.com/bounswe/2021SpringGroup6/issues/374)  
+**Duration:** 4 hours  
+**Type of Work:** Implementation    
+
+# Week 12  
+* **Date:** 27.12.2021  
+**Task:** User Search Functionality  
+**Details:**  I have starterd to implemented the user searching feature. [issue](https://github.com/bounswe/2021SpringGroup6/issues/372)  
 **Duration:** 4 hours  
 **Type of Work:** Implementation    
