@@ -369,3 +369,29 @@ Spring Break
 **Details:** I solved the bug of registering user operation. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/340)        
 **Duration:** 4 hours  
 **Type of Work:** Research  
+
+# Week 11  
+* **Date:** 21.12.2021  
+**Task:**  Research about Generic class and Fragments  
+**Details:**  I had a research about making classes generic and  
+android fragments to implement them within Activities. [issue1](https://github.com/bounswe/2021SpringGroup6/issues/352) [issue2](https://github.com/bounswe/2021SpringGroup6/issues/340)  
+**Duration:** 2 hours  
+**Type of Work:** Study Planning  
+
+* **Date:** 22.12.2021  
+**Task:** User layout design  
+**Details:**  I created user layout design for searching users. [issue1](https://github.com/bounswe/2021SpringGroup6/issues/365) [issue2](https://github.com/bounswe/2021SpringGroup6/issues/322)  
+**Duration:** 2 hours  
+**Type of Work:** Desing Planning  
+
+* **Date:** 23.12.2021  
+**Task:** User layout design implemetation start. [issue](https://github.com/bounswe/2021SpringGroup6/issues/320)  
+**Details:** I started to implement user searching  
+**Duration:** 5 hours  
+**Type of Work:** Implementation  
+
+* **Date:** 24.12.2021  
+**Task:** Logout Functionality  
+**Details:**  I have implemented user logout operation. [issue](https://github.com/bounswe/2021SpringGroup6/issues/374)  
+**Duration:** 4 hours  
+**Type of Work:** Implementation    
