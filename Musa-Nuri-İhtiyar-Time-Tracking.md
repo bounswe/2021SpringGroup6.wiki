@@ -131,6 +131,39 @@ ________________
 **Type of work:** Coding\
 **Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/325), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/292) and [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/323).
 
+# Personal Effort Week 9
+________________
+
+## Executive Summary For Milestone 2 Report
+- **Task:** One of the parts of the milestone 2 report was executive summary in which we summarize the current situation of the project in general. I have written that part for the team.\
+**Duration:** 1 hours\
+**Type of work:** Documentation
+
+## Screenshots For Certain Front-end Pages 
+- **Task:** Screenshots for the existing front-end pages was required in the second milestone report; therefore, I have added the screenshots for the pages I have written.\
+**Duration:** 10 mins\
+**Type of work:** Documentation
+
+
+## Writing personal report for the milestone 2
+- **Task:** I have written personal milestone report for milestone 2 according to the description given in the moodle.\
+**Duration:** 1.5 hours\
+**Type of work:** Documentation
+
+
+# Personal Effort Week 10
+________________
+
+## Open New Equipment Page
+- **Task:** Equipments are one of the additional features that our application ought to provide, so I have prepared the main skeleton of the page which will be used for defining a new equipment in the system, yet it isn't connected to the back-end since that part isn't ready yet.\
+**Duration:** 1 hours\
+**Type of work:** Coding
+
+## Search Equipment Page
+- **Task:** When we have equipments in the application, being able to search the existing ones is a must; because of this, I have prepared the main skeleton of that page in the front-end part. This part is not connected to the back-end, either due to the same reason with the previous one.\
+**Duration:** 1 hours\
+**Type of work:** Coding
+
 
 
 ________________
