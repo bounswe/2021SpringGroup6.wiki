@@ -109,6 +109,8 @@
   * [helper function for notification is added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/fac65f4c78de4e1390e74a24c089c8bafa036907)
   * [tests are added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/9e72ffd06901a357c87dca0989fbe696a76b0787)
   * [bugs related to naming are fixed](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/5982e35f6c58131a75e343663673e67d52f72fb1)
+* I have started implementing recommendation functionality(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/409))
+  * [recommendation endpoint and tests](https://github.com/bounswe/2021SpringGroup6/pull/409/commits/4e0c2de4eda8a9176d9aa2602db89b7cd9acb4cc)
 </details>
 <details>
   <summary>CmpE 352</summary>
