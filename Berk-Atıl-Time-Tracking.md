@@ -111,6 +111,8 @@
   * [bugs related to naming are fixed](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/5982e35f6c58131a75e343663673e67d52f72fb1)
 * I have started implementing recommendation functionality(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/409))
   * [recommendation endpoint and tests](https://github.com/bounswe/2021SpringGroup6/pull/409/commits/4e0c2de4eda8a9176d9aa2602db89b7cd9acb4cc)
+* I have started implementing filtering activity stream(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/421))
+  * [filter activities](https://github.com/bounswe/2021SpringGroup6/pull/421/commits/c994763f4374e836ac7a5ff7984ff88f38191d65)
 </details>
 <details>
   <summary>CmpE 352</summary>
