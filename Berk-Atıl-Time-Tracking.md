@@ -110,6 +110,7 @@
   * [tests are added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/9e72ffd06901a357c87dca0989fbe696a76b0787)
   * [bugs related to naming are fixed](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/5982e35f6c58131a75e343663673e67d52f72fb1)
   * [remaining time notification is added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/fa9a57a9be6ea73bcb6f3c28cbecc92efb92a8bc)
+  * [spectator capacity full notification is added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/8dfd6ef023a7b73077ad9ebb8ae3a9cf2444c133)
 * I have started implementing recommendation functionality(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/409))
   * [recommendation endpoint and tests](https://github.com/bounswe/2021SpringGroup6/pull/409/commits/4e0c2de4eda8a9176d9aa2602db89b7cd9acb4cc)
 * I have started implementing filtering activity stream(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/421))
