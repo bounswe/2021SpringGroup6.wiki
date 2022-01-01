@@ -113,6 +113,7 @@
   * [spectator capacity full notification is added](https://github.com/bounswe/2021SpringGroup6/pull/397/commits/8dfd6ef023a7b73077ad9ebb8ae3a9cf2444c133)
 * I have started implementing recommendation functionality(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/409))
   * [recommendation endpoint and tests](https://github.com/bounswe/2021SpringGroup6/pull/409/commits/4e0c2de4eda8a9176d9aa2602db89b7cd9acb4cc)
+  * [filter passed events](https://github.com/bounswe/2021SpringGroup6/pull/409/commits/636c0424add3bfcac810fa29ed3cd4c839aa60bb)
 * I have started implementing filtering activity stream(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/421))
   * [filter activities](https://github.com/bounswe/2021SpringGroup6/pull/421/commits/c994763f4374e836ac7a5ff7984ff88f38191d65)
 </details>
