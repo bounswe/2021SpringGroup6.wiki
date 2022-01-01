@@ -116,6 +116,8 @@
   * [filter passed events](https://github.com/bounswe/2021SpringGroup6/pull/409/commits/636c0424add3bfcac810fa29ed3cd4c839aa60bb)
 * I have started implementing filtering activity stream(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/421))
   * [filter activities](https://github.com/bounswe/2021SpringGroup6/pull/421/commits/c994763f4374e836ac7a5ff7984ff88f38191d65)
+* I have added more visibility options(Related commits are below, related PR is [here](https://github.com/bounswe/2021SpringGroup6/pull/426))
+  * [add visibility options](https://github.com/bounswe/2021SpringGroup6/pull/426/commits/8bdd452ee39250599728c7e628a6f8a29315fd30)
 </details>
 <details>
   <summary>CmpE 352</summary>
