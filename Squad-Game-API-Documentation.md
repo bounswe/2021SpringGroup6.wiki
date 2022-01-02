@@ -43,6 +43,17 @@
   + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
 * [Badge Related Endpoints](#badge-related-endpoints)
   + [/badges GET - Get System Badges](#badges-get---get-system-badges)
+* [Equipment Related Endpoints](#equipment-related-endpoints)
+  + [/equipments POST - Create Equipment](#equipments-post---create-equipment)
+  + [/equipments/<equipment_id> GET - Get Equipment](#equipmentsequipment_id-get---get-equipment)
+  + [/equipments/<equipment_id> DELETE - Delete Equipment](#equipmentsequipment_id-delete---delete-equipment)
+  + [/equipments/<equipment_id>/discussion GET - Get Equipment Posts](#equipmentsequipment_iddiscussion-get---get-equipment-posts)
+  + [/equipments/<equipment_id>/discussion POST - Create Equipment Posts](#equipmentsequipment_iddiscussion-post---create-equipment-posts)
+  + [/equipments/<equipment_id>/discussion/<post_id> POST - Create Equipment Post Comment](#equipmentsequipment_iddiscussionpost_id-post---create-equipment-post-comment)
+  + [/equipments/<equipment_id>/discussion/<post_id> DELETE - Delete Equipment Post](#equipmentsequipment_iddiscussionpost_id-delete---delete-equipment-post)
+  + [/equipments/<equipment_id>/discussion/<post_id>/comment/<comment_id> DELETE - Delete Equipment Comment](#equipmentsequipment_iddiscussionpost_idcommentcomment_id-delete---delete-equipment-comment)
+  + [/equipments/searches POST - Search Equipment](#equipmentssearches-post---search-equipment)
+
 ## User Related Endpoints
 
 ### /users POST - Create a User   
@@ -2467,8 +2478,6 @@ Example Response:
 **Method:** GET  
 **Authorization:** Not Needed   
 **Author:** Elif Sema Balcıoğlu  
-**Path Parameters:** 
-
 **Expected Response When No Error:**
 ```
 {
@@ -2491,6 +2500,432 @@ Example Response:
             "name": "good supporter"
         }
     ]
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+## Equipment Related Endpoints
+
+### /equipments POST - Create Equipment  
+**Endpoint:** /equipments   
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Body Parameters:**   
+latitude and longitude should be given together if given.
+```
+ {
+             "name" : Name of the equipment, required
+             "sport" : Sport related to equipment, must be one of the sports on the system. required
+             "description" : A description of the equipment. not required
+             "sharedContent" : Url for an image of the equipment. not required
+             "latitude" : Latitude of the equipment. required  
+             "longitude" : Longitude of the equipment. required  
+             
+}
+```
+**Responses:**   
+**201:** "Equipment created."  
+Example Response: 
+```
+{
+              "@context": 'https://schema.org/Product',
+              "@id": 1
+}
+``` 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Enter a valid sport."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "There is an internal error, try again later."
+}
+```
+
+### /equipments/<equipment_id> GET - Get Equipment  
+**Endpoint:** /equipments/<equipment_id>   
+**Method:** GET     
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment
+```  
+**Responses:**   
+**200:**   
+Example Response:
+```
+{
+    "@context": "https://schema.org/Product",
+    "@id": 1,
+    "name": "equipment post",
+    "sport": {
+        "@type": "Thing",
+        "name": "soccer"
+    },
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.002697,
+        "longitude": 39.716763
+    },
+    "description": "",
+    "additionalProperty": [
+        {
+            "@type": "PropertyValue",
+            "name": "created_on",
+            "value": "2022-01-02T10:27:48.399761Z"
+        }
+    ],
+    "creator": {
+        "@type": "Person",
+        "@id": 1,
+        "identifier": "lion2"
+    }
+}
+```   
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Equipment id does not exist."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "An error occured, please try again later."
+}
+```
+
+### /equipments/<equipment_id> DELETE - Delete Equipment    
+**Endpoint:** /equipments/<equipment_id>   
+**Method:** DELETE     
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment
+```  
+**Responses:**   
+**204:**    
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Try with a valid equipment."
+}
+``` 
+**403:** "Only creators can delete equipments."  
+Example Response:
+```
+{
+              "message": "Only creators can delete equipments."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+
+### /equipments/<equipment_id>/discussion GET - Get Equipment Posts    
+**Endpoint:** /equipments/<equipment_id>/discussion      
+**Method:** GET     
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment
+```  
+**Responses:**   
+**200:** 
+Example Response:
+```
+{
+    "@context": "https://schema.org/Product",
+    "@id": 1,
+    "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "posts",
+        "value": [
+            {
+                "@context": "https://schema.org/SocialMediaPosting",
+                "@id": 1,
+                "sharedContent": "https://google.com",
+                "author": {
+                    "@context": "https://schema.org/Person",
+                    "@id": 1,
+                    "identifier": "lion2"
+                },
+                "text": "hey",
+                "dateCreated": "2022-01-02T10:28:49.692598Z",
+                "comment": [
+                    {
+                        "@context": "https://schema.org/Comment",
+                        "@id": 1,
+                        "author": {
+                            "@context": "https://schema.org/Person",
+                            "@id": 1,
+                            "identifier": "lion2"
+                        },
+                        "text": "I agree",
+                        "dateCreated": "2022-01-02T10:29:21.031934Z"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```    
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Try with a valid equipment."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /equipments/<equipment_id>/discussion POST - Create Equipment Posts      
+**Endpoint:** /equipments/<equipment_id>/discussion      
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment
+```  
+**Body Parameters:**   
+```
+ {
+             "sharedContent" : Url for an image of the equipment. not required
+             "text" : Text of the post. required  
+         
+}
+```
+**Responses:**   
+**201:** 
+Example Response:
+```
+{
+    "@context": "https://schema.org/SocialMediaPosting",
+    "@id": 1,
+}
+```    
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Try with a valid equipment."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /equipments/<equipment_id>/discussion/<post_id> POST - Create Equipment Post Comment     
+**Endpoint:** /equipments/<equipment_id>/discussion/<post_id>      
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment,
+    post_id: id of the post to comment
+```  
+**Body Parameters:**   
+```
+ {
+             "text" : Text of the comment. required  
+         
+}
+```
+**Responses:**   
+**201:** 
+ 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "This post does not belong to that equipment_id."
+}
+``` 
+```
+{
+              "message": "Try with a valid post.."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /equipments/<equipment_id>/discussion/<post_id> DELETE - Delete Equipment Post  
+**Endpoint:** /equipments/<equipment_id>/discussion/<post_id>      
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment,
+    post_id: id of the post to comment
+```  
+**Responses:**   
+**204:** 
+ 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "This post does not belong to that equipment_id."
+}
+``` 
+```
+{
+              "message": "Only post authors and equipment creators can delete posts."
+}
+``` 
+```
+{
+              "message": "Try with a valid discussion post."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /equipments/<equipment_id>/discussion/<post_id>/comment/<comment_id> DELETE - Delete Equipment Comment 
+**Endpoint:** /equipments/<equipment_id>/discussion/<post_id>/comment/<comment_id>      
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    equipment_id: id of the equipment,
+    post_id: id of the post,
+    comment_id: id of the comment to delete
+```  
+**Responses:**   
+**204:** 
+ 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "This comment does not belong to that equipment_id."
+}
+``` 
+```
+{
+              "message": "This comment does not belong to that post_id."
+}
+``` 
+```
+{
+              "message": "Only comment authors and equipment creators can delete posts."
+}
+``` 
+```
+{
+              "message": "Try with a valid discussion comment."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /equipments/searches POST - Search Equipment  
+**Endpoint:** /equipments/searches     
+**Method:** POST  
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Body Parameters:**  
+End and start for latitude and longitude must be given together 
+```
+ {
+             "creator" : Url for an image of the equipment. not required
+             "nameContains" : Text of the post. not required  
+             "latitudeBetweenStart": Start latitude. not required
+             "latitudeBetweenEnd": End latitude. not required
+             "longitudeBetweenStart": Start longitude. not required
+             "longitudeBetweenEnd": End longitude. not required
+}
+```
+**Responses:**   
+**200:** 
+```
+{
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "type": "OrderedCollection",
+    "total_items": 1,
+    "items": [
+        {
+            "@context": "https://schema.org/Product",
+            "@id": 1,
+            "name": "equipment post",
+            "sport": {
+                "@type": "Thing",
+                "name": "soccer"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 41.002697,
+                "longitude": 39.716763
+            },
+            "description": "",
+            "additionalProperty": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "created_on",
+                    "value": "2022-01-02T10:27:48.399761Z"
+                }
+            ],
+            "creator": {
+                "@type": "Person",
+                "@id": 1,
+                "identifier": "lion2"
+            }
+        }
+    ]
+}
+```
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+    "message": {
+        "latitudeBetweenStart": [
+            "A valid number is required."
+        ]
+    }
 }
 ``` 
 **500:**"There is an internal error, try again later."   
