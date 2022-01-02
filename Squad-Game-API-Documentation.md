@@ -2877,6 +2877,7 @@ End and start for latitude and longitude must be given together
              "latitudeBetweenEnd": End latitude. not required
              "longitudeBetweenStart": Start longitude. not required
              "longitudeBetweenEnd": End longitude. not required
+             "sport": Sport of the equipment. not required       
 }
 ```
 **Responses:**   
