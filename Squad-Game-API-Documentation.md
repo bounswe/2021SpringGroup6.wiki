@@ -40,10 +40,18 @@
   + [/events/<event_id>/interesteds DELETE - Delete Interested Status](#eventsevent_idinteresteds-delete---delete-interested-status)
   + [/events/<event_id>/badges POST - Add Badge To Event](#eventsevent_idbadges-post---add-badge-to-event)
   + [/events/<event_id>/badges GET - Get Event Badges](#eventsevent_idbadges-get---get-event-badges)
+  + [/events/<event_id>/badges DELETE - Delete Event Badge](#eventsevent_idbadges-delete---gdeletet-event-badge)
+  + [/events/<event_id>/discussion GET - Get Event Posts](#eventsevent_iddiscussion-get---get-event-posts)
+  + [/events/<event_id>/discussion POST - Create Event Posts](#eventsevent_iddiscussion-post---create-event-posts)
+  + [/events/<event_id>/discussion/<post_id> POST - Create Event Post Comment](#eventsevent_iddiscussionpost_id-post---create-event-post-comment)
+  + [/events/<event_id>/discussion/<post_id> DELETE - Delete Event Post](#eventsevent_iddiscussionpost_id-delete---delete-event-post)
+  + [/events/<event_id>/discussion/<post_id>/comment/<comment_id> DELETE - Delete Event Comment](#eventsevent_iddiscussionpost_idcommentcomment_id-delete---delete-event-comment)
 * [Activity Stream Related Endpoints](#activity-stream-related-endpoints)
   + [/activitystream/ GET - Get Activity Stream](#activitystream-get---get-activity-stream)
 * [Badge Related Endpoints](#badge-related-endpoints)
   + [/badges GET - Get System Badges](#badges-get---get-system-badges)
+  + [/badges POST - Request New Badges](#badges-post---request-new-badges)
+  + [/badges/<sport_name> GET - Get Sport Related Badges](#badgessport_name-get---get-sport-related-badges)
 * [Equipment Related Endpoints](#equipment-related-endpoints)
   + [/equipments POST - Create Equipment](#equipments-post---create-equipment)
   + [/equipments/<equipment_id> GET - Get Equipment](#equipmentsequipment_id-get---get-equipment)
@@ -2443,6 +2451,255 @@ Example Response:
 }
 ```
 
+### /events/<event_id>/badges DELETE - Delete Event Badge
+**Endpoint:** /events/<event_id>/badges 
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+event_id: event_id of the desired event, integer.
+```
+**Responses:**   
+**204:**  "Badge Deleted"  
+**400:** "Parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Only organizers can delete badges to event."
+}
+``` 
+```
+{
+              "message": "Event does not exist."
+}
+``` 
+```
+{
+              "message": "Badge does not exist."
+}
+``` 
+```
+{
+              "message": "Badge does not exist for that event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/discussion GET - Get Event Posts    
+**Endpoint:** /events/<event_id>/discussion      
+**Method:** GET     
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    event_id: id of the equipment
+```  
+**Responses:**   
+**200:** 
+Example Response:
+```
+{
+    "@context": "https://schema.org/SportsEvent",
+    "@id": 1,
+    "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "posts",
+        "value": [
+            {
+                "@context": "https://schema.org/SocialMediaPosting",
+                "@id": 2,
+                "author": {
+                    "@context": "https://schema.org/Person",
+                    "@id": 8,
+                    "identifier": "lion2"
+                },
+                "text": "Great event, will try to join.",
+                "dateCreated": "2022-01-03T19:12:00.412002Z",
+                "comment": []
+            }
+        ]
+    }
+}
+```    
+**400:** "Parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Try with a valid event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/discussion POST - Create Event Posts       
+**Endpoint:** /events/<event_id>/discussion      
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    event_id: id of the equipment
+```  
+**Body Parameters:**   
+```
+ {
+             "sharedContent" : Url for an image of the event. not required
+             "text" : Text of the post. required  
+}
+```
+**Responses:**   
+**201:** 
+Example Response:
+```
+{
+    "@context": "https://schema.org/SocialMediaPosting",
+    "@id": 1,
+}
+```    
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "Try with a valid event."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/discussion/<post_id> POST - Create Event Post Comment     
+**Endpoint:** /events/<event_id>/discussion/<post_id>      
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    event_id: id of the event,
+    post_id: id of the post to comment
+```  
+**Body Parameters:**   
+```
+ {
+             "text" : Text of the comment. required  
+         
+}
+```
+**Responses:**   
+**201:** 
+ 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "This post does not belong to that event_id."
+}
+``` 
+```
+{
+              "message": "Try with a valid post.."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/discussion/<post_id> DELETE - Delete Event Post  
+**Endpoint:** /events/<event_id>/discussion/<post_id>      
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    event_id: id of the event,
+    post_id: id of the post to comment
+```  
+**Responses:**   
+**204:** 
+ 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "This post does not belong to that event_id."
+}
+``` 
+```
+{
+              "message": "Only post authors and event creators can delete posts."
+}
+``` 
+```
+{
+              "message": "Try with a valid discussion post."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /events/<event_id>/discussion/<post_id>/comment/<comment_id> DELETE - Delete Event Comment
+**Endpoint:** /events/<event_id>/discussion/<post_id>/comment/<comment_id>      
+**Method:** DELETE   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:** 
+```
+    event_id: id of the event,
+    post_id: id of the post,
+    comment_id: id of the comment to delete
+```  
+**Responses:**   
+**204:** 
+ 
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+              "message": "This comment does not belong to that event_id."
+}
+``` 
+```
+{
+              "message": "This comment does not belong to that post_id."
+}
+``` 
+```
+{
+              "message": "Only comment authors and event creators can delete posts."
+}
+``` 
+```
+{
+              "message": "Try with a valid discussion comment."
+}
+``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+
 ## Activity Stream Related Endpoints
 ### /activitystream GET - Get Activity Stream
 **Endpoint:** /activitystream  
@@ -2596,6 +2853,68 @@ Example Response:
     ]
 }
 ``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /badges POST - Request New Badges
+**Endpoint:** /badges  
+**Method:** POST   
+**Authorization:** Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Body Parameters:**
+```
+{
+    "sport": Related sport. not required
+    "description": Request description. required
+}
+```
+**Responses:**   
+**201:**     
+**500:**"There is an internal error, try again later."   
+```
+{
+              "error": "Try later."
+}
+```
+
+### /badges/<sport_name> GET - Get Sport Related Badges
+**Endpoint:** /badges/<sport_name>  
+**Method:** POST   
+**Authorization:** Not Needed   
+**Author:** Elif Sema Balcıoğlu  
+**Path Parameters:**
+```
+    sport_name: name of the sport to get the badges
+```
+**Responses:**   
+**200:** 
+Example Response: 
+```
+{
+    "badges": [
+        {
+            "name": "football supporter",
+            "@context": "https://www.wikidata.org/entity/Q3504889",
+            "sport": "soccer"
+        },
+        {
+            "name": "freekick master",
+            "sport": "soccer"
+        }
+    ]
+}
+```    
+**400:**"Wrong path parameter."  
+Example Response:  
+```
+{
+              "message": "Enter valid sport."
+}
+```
 **500:**"There is an internal error, try again later."   
 ```
 {
