@@ -53,6 +53,8 @@
   + [/equipments/<equipment_id>/discussion/<post_id> DELETE - Delete Equipment Post](#equipmentsequipment_iddiscussionpost_id-delete---delete-equipment-post)
   + [/equipments/<equipment_id>/discussion/<post_id>/comment/<comment_id> DELETE - Delete Equipment Comment](#equipmentsequipment_iddiscussionpost_idcommentcomment_id-delete---delete-equipment-comment)
   + [/equipments/searches POST - Search Equipment](#equipmentssearches-post---search-equipment)
+* [Notification Endpoints](#notification-endpoints)
+  + [/notifications GET - Get Notifications](#notifications-get---get-notifications)
 
 ## User Related Endpoints
 
@@ -2933,5 +2935,34 @@ Example Response:
 ```
 {
               "error": "Try later."
+}
+```
+
+## Notification Endpoints
+
+### /notifications GET - Get Notifications   
+**Endpoint:** /notifications  
+**Method:** GET   
+**Authorization:** Needed.   
+**Author:** Berk Atıl  
+
+**Expected Response When No Error:**
+```
+{
+            "sport_names": ['soccer','basketball',...]
+}
+```
+**Responses:**   
+**200:** "Sports are returned"
+Example Response:
+```
+{
+            "sport_names": ['soccer','basketball',...]
+}
+```
+**500:**"There is an internal error, try again later."   
+```
+{
+    "message": "There is an internal error, try again later."
 }
 ```
