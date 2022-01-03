@@ -20,6 +20,7 @@
   + [/users/<user_id>/interested GET - Get Interesteds Events](#usersuser_idinterested-get---get-users-interested-events)
   + [/users/<user_id>/badges POST - Give User A Badge](#usersuser_idbadges-post---give-user-a-badge)
   + [/users/<user_id>/badges GET - Get User Badges](#usersuser_idbadges-get---get-user-badges)
+  + [/users/searches POST - Search Users](#userssearches-post---search-events)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 * [Event Related Endpoints](#event-related-endpoints)
@@ -1326,6 +1327,95 @@ Example Response:
               "error": "Try later."
 }
 ```
+### /users/searches POST - Search Users
+**Endpoint:** /users/searches  
+**Method:** POST   
+**Authorization:** Not Needed.   
+**Author:** Berk Atıl  
+
+**Body Parameters:** 
+```
+ {
+             “name” : Name of the user, it can be sub-name.  
+             “familyName” : Family Name of the user, it can be sub-name
+             “identifier” : Username/identifier of the user, it can be sub-word as well.
+}
+```
+**Expected Response When No Error:**
+```
+{
+    "@context": "https://www.w3.org/ns/activitystreams",     
+    "type": "Collection",
+    "total_items": 1,
+    "items": [
+              {
+             "email": "berk@g.com",
+             "user_id": 1,
+             "name": "Berk",
+             "familyName": "",
+             "birthDate": null,
+             "gender": "male",
+             "@context": "https://schema.org/Person",
+             "@id": 1,
+             "knowsAbout": [
+                           {
+                            "@type": "PropertyValue",
+                            "name": "soccer",
+                            "value": 2
+                           }]
+             "@type": "Person"
+              }
+]
+}
+```
+**Responses:**   
+**200:** "Users are returned."
+Example Response:
+```
+{
+"@context": "https://www.w3.org/ns/activitystreams",     
+    "type": "Collection",
+    "total_items": 1,
+    "items": [
+              {
+             "email": "berk@g.com",
+             "user_id": 1,
+             "name": "Berk",
+             "familyName": "",
+             "birthDate": null,
+             "gender": "male",
+             "@context": "https://schema.org/Person",
+             "@id": 1,
+             "knowsAbout": [
+                           {
+                            "@type": "PropertyValue",
+                            "name": "soccer",
+                            "value": 2
+                           }]
+             "@type": "Person"
+              }
+]
+}
+```
+**400:** "Body parameters are not correct."  
+Example Response:
+```
+{
+    "message": {
+        "name": [
+            "Exactly 1 filter should be provided. Options are name, familyName and identifier""
+        ]
+    }
+}
+``` 
+
+**500:**"There is an internal error, try again later."   
+```
+{
+              "message": "Try later."
+}
+```
+
 ## Sport Related Endpoints
 
 ### /sports GET - Get Sports
