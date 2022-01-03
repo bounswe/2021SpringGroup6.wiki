@@ -55,6 +55,7 @@
   + [/equipments/searches POST - Search Equipment](#equipmentssearches-post---search-equipment)
 * [Notification Related Endpoints](#notification-related-endpoints)
   + [/notifications GET - Get Notifications](#notifications-get---get-notifications)
+  + [/notifications/<notification_id> POST - Read Notification](#notificationsnotification_id-post---read-notification)
 
 ## User Related Endpoints
 
@@ -2946,6 +2947,11 @@ Example Response:
 **Authorization:** Needed.   
 **Author:** Berk Atıl  
 
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+
 **Expected Response When No Error:**
 ```
 {
@@ -2972,7 +2978,7 @@ Example Response:
 }
 ```
 **Responses:**   
-**200:** "Sports are returned"
+**200:** "Notifications are returned"
 Example Response:
 ```
 {
@@ -3005,6 +3011,49 @@ Example Response:
     "message": "Login required."
 }
 ``` 
+**500:**"There is an internal error, try again later."   
+```
+{
+    "message": "Try later."
+}
+```
+
+### /notifications/<notification_id> POST - Read Notification   
+**Endpoint:** /notifications/<notification_id>  
+**Method:** POST   
+**Authorization:** Needed.   
+**Author:** Berk Atıl  
+
+**Path Parameters:** 
+```
+notification_id: notification_id of the desired notification, integer.
+```
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+**Responses:**   
+**200:** "Notification is read"
+**400:** "Notification does not exist.."  
+Example Response:
+```
+{
+              "message": "Notification does not exist."
+}
+``` 
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Login required."
+}
+``` 
+**403:** "Not allowed to read notifications of another user."   
+```
+{
+    "message": "Not allowed to read notifications of another user."
+}
+```
 **500:**"There is an internal error, try again later."   
 ```
 {
