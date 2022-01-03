@@ -20,7 +20,7 @@
   + [/users/<user_id>/interested GET - Get Interesteds Events](#usersuser_idinterested-get---get-users-interested-events)
   + [/users/<user_id>/badges POST - Give User A Badge](#usersuser_idbadges-post---give-user-a-badge)
   + [/users/<user_id>/badges GET - Get User Badges](#usersuser_idbadges-get---get-user-badges)
-  + [/users/searches POST - Search Users](#userssearches-post---search-events)
+  + [/users/searches POST - Search Users](#userssearches-post---search-users)
 * [Sport Related Endpoints](#sport-related-endpoints)
   + [/sports GET - Get Sports](#sports-get---get-sports)
 * [Event Related Endpoints](#event-related-endpoints)
