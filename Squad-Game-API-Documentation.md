@@ -57,7 +57,8 @@
 * [Notification Related Endpoints](#notification-related-endpoints)
   + [/notifications GET - Get Notifications](#notifications-get---get-notifications)
   + [/notifications/<notification_id> POST - Read Notification](#notificationsnotification_id-post---read-notification)
-
+* [Recommendation Related Endpoints](#recommendation-related-endpoints)
+  + [/recommendations GET - Get Recommendations](#recommendations-get---get-notifications)
 ## User Related Endpoints
 
 ### /users POST - Create a User   
@@ -3144,6 +3145,90 @@ Example Response:
     "message": "Not allowed to read notifications of another user."
 }
 ```
+**500:**"There is an internal error, try again later."   
+```
+{
+    "message": "Try later."
+}
+```
+
+## Recommendation Related Endpoints
+
+### /recommendations GET - Get Recommendations   
+**Endpoint:** /recommendations  
+**Method:** GET   
+**Authorization:** Needed.   
+**Author:** Berk Atıl  
+
+**Header Parameters:** 
+```
+Authorization: Token <Token of the user>
+```
+
+**Expected Response When No Error:**
+```
+[
+     {       
+      "event_id": Id of the event.
+      "name": Name of the event.  
+      "sport": Sport type of the event.       
+      "organizer": Organizer of the event.    
+      "description": Description of the event.   
+      "startDate": Date of the event.   
+      "additionalProperty": Additional information about the event.   
+      "latitude": Latitude of the event location.  
+      "longitude": Longitude of the event location.    
+      "city": City of the event.     
+      "district": District of the event.  
+      "country": Country of the event.   
+      "minimumAttendeeCapacity": Minimum participants that must attend to the event.      
+      "maximumAttendeeCapacity": Maximum participants that can attend to the event. 
+      "maxSpectatorCapacity": Maximum spectators that should attend to the event. 
+      "minSkillLevel": Minimum skill level required for the event.    
+      "maxSkillLevel": Maximum skill level required for the event.
+      "acceptWithoutApproval": Boolean to indicate if approval is needed to participate.  
+      "canEveryonePostPosts": Boolean to indicate if everyone can post posts to the event.    
+      "duration": Duration of the event.  
+      "created_on": Creation date of the event.
+   }
+]
+```
+**Responses:**   
+**200:** "Recommended events are returned"
+Example Response:
+```
+[
+ {       
+      "event_id": 2,  
+      "name": "play soccer",  
+      "sport": "soccer",       
+      "organizer": 12,     
+      "description": "",  
+      "startDate": "2022-01-31T13:00:00",    
+      "latitude": 38.2331,  
+      "longitude": 32.2345,      
+      "city": "Istanbul",     
+      "district": "Sariyer",   
+      "country": "Turkey",    
+      "minimumAttendeeCapacity": 2,        
+      "maximumAttendeeCapacity": 10,   
+      "maxSpectatorCapacity": 45, 
+      "minSkillLevel": 3,    
+      "maxSkillLevel": 4,    
+      "acceptWithoutApproval": True,    
+      "canEveryonePostPosts": True,  
+      "duration": 60,   
+      "created_on": "2021-12-31T13:00:00",  
+   }
+]
+```
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Login required."
+}
+``` 
 **500:**"There is an internal error, try again later."   
 ```
 {
