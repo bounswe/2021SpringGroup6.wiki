@@ -53,7 +53,7 @@
   + [/equipments/<equipment_id>/discussion/<post_id> DELETE - Delete Equipment Post](#equipmentsequipment_iddiscussionpost_id-delete---delete-equipment-post)
   + [/equipments/<equipment_id>/discussion/<post_id>/comment/<comment_id> DELETE - Delete Equipment Comment](#equipmentsequipment_iddiscussionpost_idcommentcomment_id-delete---delete-equipment-comment)
   + [/equipments/searches POST - Search Equipment](#equipmentssearches-post---search-equipment)
-* [Notification Endpoints](#notification-endpoints)
+* [Notification Related Endpoints](#notification-related-endpoints)
   + [/notifications GET - Get Notifications](#notifications-get---get-notifications)
 
 ## User Related Endpoints
@@ -2938,7 +2938,7 @@ Example Response:
 }
 ```
 
-## Notification Endpoints
+## Notification Related Endpoints
 
 ### /notifications GET - Get Notifications   
 **Endpoint:** /notifications  
@@ -2949,7 +2949,26 @@ Example Response:
 **Expected Response When No Error:**
 ```
 {
-            "sport_names": ['soccer','basketball',...]
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "summary": "Notifications",
+    "type": "Collection",
+    "total_items": 2,
+    "items": [
+      {
+            "description": "The spectator capacity for the event with name let's play is full now.",   
+            "notification_id": 1,  
+            "event_id": 1,  
+            "date": "2021-12-31T13:00:00",
+            "type": "Event Full"
+    },
+    {
+            "description": "1 Day Left for the event with name let's cycle that you will participate",
+            "notification_id": 2,  
+            "event_id": 4,  
+            "date": "2022-01-31T13:00:00",
+            "type": 1 Day Left"
+    },
+    ]
 }
 ```
 **Responses:**   
@@ -2957,12 +2976,38 @@ Example Response:
 Example Response:
 ```
 {
-            "sport_names": ['soccer','basketball',...]
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "summary": "Notifications",
+    "type": "Collection",
+    "total_items": 2,
+    "items": [
+      {
+            "description": "The spectator capacity for the event with name let's play is full now.",   
+            "notification_id": 1,  
+            "event_id": 1,  
+            "date": "2021-12-31T13:00:00",
+            "type": "Event Full"
+    },
+    {
+            "description": "1 Day Left for the event with name let's cycle that you will participate",
+            "notification_id": 2,  
+            "event_id": 4,  
+            "date": "2022-01-31T13:00:00",
+            "type": 1 Day Left"
+    },
+    ]
 }
 ```
+**401:** "Invalid token."  
+Example Response:
+```
+{
+    "message": "Login required."
+}
+``` 
 **500:**"There is an internal error, try again later."   
 ```
 {
-    "message": "There is an internal error, try again later."
+    "message": "Try later."
 }
 ```
