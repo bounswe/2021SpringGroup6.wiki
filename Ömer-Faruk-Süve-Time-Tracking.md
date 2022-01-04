@@ -1,6 +1,6 @@
-## Cmpe 352
+# Cmpe 352
 
-# Week 1
+## Week 1
 
 * **Date:** 28.03.2021   
 **Task:** Learning how to use github.  
@@ -29,7 +29,7 @@
 **Duration:** 1 hour  
 **Type of Work:** Making progress
 
-# Week 2
+## Week 2
 
 * **Date:** 04.04.2021  
 **Task:** Creating issues  
@@ -55,7 +55,7 @@
 **Duration:** 1 hour  
 **Type of Work:** Documentation
 
-# Week 3  
+## Week 3  
 
 * **Date:** 14.04.2021  
 **Task:** Beginning Creating Mockups  
@@ -63,7 +63,7 @@
 **Duration:** 2 hour  
 **Type of Work:** Requirements
 
-# Week 4
+## Week 4
 
 * **Date:** 18.04.2021  
 **Task:** Writing Scenarios  
@@ -89,7 +89,7 @@
 **Duration:** 3 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 5
+## Week 5
 
 * **Date:** 22.04.2021  
 **Task:** Class Diagrams  
@@ -103,7 +103,7 @@
 **Duration:** 2 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 6
+## Week 6
 
 * **Date:** 28.04.2021  
 **Task:** Sequence Diagrams  
@@ -123,7 +123,7 @@
 **Duration:** 3 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 7  
+## Week 7  
 
 * **Date:** 8.05.2021  
 **Task:** Project Plan  
@@ -137,10 +137,10 @@
 **Duration:** 1 hour  
 **Type of Work:** Requirements and Documentation  
 
-# Week 8
+## Week 8
 Spring Break
 
-# Week 9
+## Week 9
 
 * **Date:** 20.05.2021  
 **Task:** Back-end Meeting for Practice App  
@@ -154,7 +154,7 @@ Spring Break
 **Duration:** 3 hour  
 **Type of Work:** Research  
 
-# Week 10
+## Week 10
 
 * **Date:** 25.05.2021    
 **Task:** More Research on Restful API   
@@ -174,7 +174,7 @@ Spring Break
 **Duration:** 1 hour  
 **Type of Work:** Study  
 
-# Week 11
+## Week 11
 
 * **Date:** 1.06.2021  
 **Task:** Opening a Branch   
@@ -206,7 +206,7 @@ Spring Break
 **Duration:** 3 hour  
 **Type of Work:** Documentation
 
-# Week 12
+## Week 12
 
 * **Date:** 9.06.2021  
 **Task:** Equipment Post Unit test  
@@ -239,9 +239,9 @@ Spring Break
 **Type of Work:** Documentation 
 
 
-## Cmpe 451
+# Cmpe 451
 
-# Week 1
+## Week 1
 * **Date:** 16.10.2021   
 **Task:** Study Android and Kotlin  
 **Details:** We decided to use Android Studio and Kotlin as android IDE and language, I looked at some tutorials                   
@@ -255,7 +255,7 @@ Spring Break
 **Duration:** 30 minutes      
 **Type of Work:** Documentation  
 
-# Week 2
+## Week 2
 * **Date:** 20.10.2021  
 **Task:** Android App Initizilation. [Link](https://github.com/bounswe/2021SpringGroup6/issues/192)  
 **Details:** Creating the home page for our Android App.               
@@ -269,7 +269,7 @@ Spring Break
 **Duration:** 2 hours  
 **Type of Work:** Documentation  
 
-# Week 3
+## Week 3
 * **Date:** 28.10.2021  
 **Task:** Revision fo Sequence Diagram  
 **Details:** Updating the Sequence diagram for Unblocking user opearation. [Link](https://github.com/bounswe/2021SpringGroup6/issues/158)                
@@ -283,7 +283,7 @@ Spring Break
 **Duration:** 1 hour      
 **Type of Work:** Implemetation  
 
-# Week 4
+## Week 4
 * **Date:** 4.11.2021  
 **Task:** Android Login Functionality  
 **Details:** Implementing the user login functionality. [Link](https://github.com/bounswe/2021SpringGroup6/issues/237)            
@@ -297,30 +297,30 @@ Spring Break
 **Duration:** 2 hours  
 **Type of Work:** Implemetation   
 
-# Week 5
+## Week 5
 * **Date:** 12.11.2021  
 **Task:** Android connecting pages  
 **Details:** Inmplemeting the navigation having users able to go over the pages                     
 **Duration:** 2 hours  
 **Type of Work:** Implemetation  
 
-# Week 6 - Customer Presentation  
+## _Customer Presentation 1_
 
-# Week 7
+## Week 7
 * **Date:** 27.11.2021  
 **Task:**  Acitivity and Fragments in Android  
 **Details:** I tried to learn Activities and Fragments in Android Development  
 **Duration:** 2 hours  
 **Type of Work:** Study Research  
 
-# Week 8
+## Week 8
 * **Date:** 1.12.2021  
 **Task:**  Research about ViewModels  
 **Details:** I tried to learn ViewModels in Android Development       
 **Duration:** 1 hour  
 **Type of Work:** Study Research  
 
-# Week 9
+## Week 9
 * **Date:** 7.12.2021  
 **Task:** Navigation in Android  
 **Details:** I tried to learn Navigation Component in Android Development       
@@ -339,7 +339,9 @@ Spring Break
 **Duration:** 3 hours  
 **Type of Work:** Study Research  
 
-# Week 10
+## _Customer Presentation 2_  
+
+## Week 10
 * **Date:** 14.12.2021  
 **Task:** Deciding the future plans in Android  
 **Details:** I tried to find out what we need to write for later time. I created several issues.  
@@ -370,7 +372,7 @@ Spring Break
 **Duration:** 4 hours  
 **Type of Work:** Research  
 
-# Week 11  
+## Week 11  
 * **Date:** 21.12.2021  
 **Task:**  Research about Generic class and Fragments  
 **Details:**  I had a research about making classes generic and  
@@ -396,9 +398,30 @@ android fragments to implement them within Activities. [issue1](https://github.c
 **Duration:** 4 hours  
 **Type of Work:** Implementation    
 
-# Week 12  
+## Week 12  
 * **Date:** 27.12.2021  
 **Task:** User Search Functionality  
 **Details:**  I have starterd to implemented the user searching feature. [issue](https://github.com/bounswe/2021SpringGroup6/issues/372)  
 **Duration:** 4 hours  
 **Type of Work:** Implementation    
+
+* **Date:** 02.01.2022  
+**Task:** User Profile Update Functionality  
+**Details:** I have implemented Updating Profile feature for Users. Users can update their informations in the Profile tab. [issue](https://github.com/bounswe/2021SpringGroup6/issues/364)  
+**Duration:** 2 hours  
+**Type of Work:** Implementation   
+
+## Week 13  
+* **Date:** 03.01.2022  
+**Task:** User Following Functionality  
+**Details:**  I have implemented the user following feature. User can follow another User by clicking the _Follow_ button in User detail page. [issue](https://github.com/bounswe/2021SpringGroup6/issues/316)  
+**Duration:** 2 hours  
+**Type of Work:** Implementation    
+
+* **Date:** 03.01.2022  
+**Task:** Adding User Badge Functionality  
+**Details:**  I have implemented the adding badge to User feature. User can add badge to another User by clicking the _Add Badge_ button in User detail page. [issue](https://github.com/bounswe/2021SpringGroup6/issues/403)  
+**Duration:** 2 hours  
+**Type of Work:** Implementation    
+
+## _Final Customer Presentation_  
