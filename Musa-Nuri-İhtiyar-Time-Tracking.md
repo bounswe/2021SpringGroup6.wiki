@@ -165,6 +165,37 @@ ________________
 **Type of work:** Coding
 
 
+# Personal Effort Week 11
+________________
+
+## Adding badge functionality to opening a new event.
+- **Task:** Opening a new event page was already ready, yet it didn't have the option to add a badge to the event so that each user who attends the event will get that badge. I have changed new event page accordingly.\
+**Duration:** 1 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/466), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/420) and [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/436).
+
+
+## Complete Open New Equipment Page
+- **Task:** The page which will allow user to open new equipment was ready in terms of skeleton from the previous week; however, it wasn't connected to the back-end since that part wasn't ready. I have made the corresponding changes so that the page is now functioning.\
+**Duration:** 1 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/414), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/420), [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/432) and [pull request3](https://github.com/bounswe/2021SpringGroup6/pull/435).
+
+
+## Complete Search Equipment Page
+- **Task:** The page which will allow user to search for an equipment was ready in general from the previous week; nonetheless, it wasn't connected to the back-end since that part wasn't ready. I have made the corresponding changes so that the page is now functioning.\
+**Duration:** 1 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/414), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/420) and [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/432).
+
+
+
+## View Equipment Information Page
+- **Task:** Even though searching for an equipment is a crucial feature for the application, it doesn't have much meaning unless the user can view more detailed information about the a certain equipment among the results came from the search, so prepare the front-end page in which all information related with a certain equipment will be shown.\
+**Duration:** 1 hours\
+**Type of work:** Coding\
+**Details:** More information can be found in the [corresponding issue page](https://github.com/bounswe/2021SpringGroup6/issues/467), [pull request1](https://github.com/bounswe/2021SpringGroup6/pull/420), [pull request2](https://github.com/bounswe/2021SpringGroup6/pull/432) and [pull request3](https://github.com/bounswe/2021SpringGroup6/pull/435).
+
 
 ________________
 # Cmpe 352
