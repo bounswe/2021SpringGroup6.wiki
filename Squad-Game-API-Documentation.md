@@ -40,7 +40,7 @@
   + [/events/<event_id>/interesteds DELETE - Delete Interested Status](#eventsevent_idinteresteds-delete---delete-interested-status)
   + [/events/<event_id>/badges POST - Add Badge To Event](#eventsevent_idbadges-post---add-badge-to-event)
   + [/events/<event_id>/badges GET - Get Event Badges](#eventsevent_idbadges-get---get-event-badges)
-  + [/events/<event_id>/badges DELETE - Delete Event Badge](#eventsevent_idbadges-delete---gdeletet-event-badge)
+  + [/events/<event_id>/badges DELETE - Delete Event Badge](#eventsevent_idbadges-delete---delete-event-badge)
   + [/events/<event_id>/discussion GET - Get Event Posts](#eventsevent_iddiscussion-get---get-event-posts)
   + [/events/<event_id>/discussion POST - Create Event Posts](#eventsevent_iddiscussion-post---create-event-posts)
   + [/events/<event_id>/discussion/<post_id> POST - Create Event Post Comment](#eventsevent_iddiscussionpost_id-post---create-event-post-comment)
