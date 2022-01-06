@@ -362,13 +362,13 @@ Spring Break
 
 * **Date:** 16.12.2021  
 **Task:** Folder arrangement  
-**Details:** I solved the bug of registering user operation. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/314)        
+**Details:** I arranged the folders to make us writing the tasks easily. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/314)        
 **Duration:** 2 hours  
 **Type of Work:** Arrangement  
 
 * **Date:** 16.12.2021  
 **Task:** Fragment research for Application development  
-**Details:** I solved the bug of registering user operation. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/340)        
+**Details:** As a result of my research, I realized that using Fragments instead of Activities for tasks provides not only ease of implementation but also faster execution of jobs.[Issue](https://github.com/bounswe/2021SpringGroup6/issues/340)        
 **Duration:** 4 hours  
 **Type of Work:** Research  
 
