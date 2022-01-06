@@ -1,10 +1,12 @@
 ## General
 :house:	[Home](https://github.com/bounswe/2021SpringGroup6/wiki)  
 
+:book: [Project Description](https://github.com/bounswe/2021SpringGroup6/wiki/Squad-Game-Project-Description)
+ 
 :telephone_receiver: [Communication Plan](https://github.com/bounswe/2021SpringGroup6/wiki/Communication-Plan) 
 
 :memo: [Contributing](https://github.com/bounswe/2021SpringGroup6/wiki/Contributing)
- 
+
 ## Team
 * [Berk Atıl](https://github.com/bounswe/2021SpringGroup6/wiki/Berk-At%C4%B1l)
 * [Elif Sema Balcıoğlu](https://github.com/bounswe/2021SpringGroup6/wiki/Elif-Sema-Balc%C4%B1o%C4%9Flu)
