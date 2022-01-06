@@ -49,9 +49,27 @@ Event searching implementation is started with bugs](https://github.com/bounswe/
 **Date:** 13.12.2021 \
 **Description:** I reviewed Ömer's PR: [Starting to implement Blocking Operation ](https://github.com/bounswe/2021SpringGroup6/pull/310) 
 
-# 13.12.2021 - 20.12.2021
-
 # 20.12.2021 - 27.12.2021
+
+**Date:** 21.12.2021 \
+**Description:** I renamed the first activity to LoginActivity from MainActivity. The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/376)
+
+**Date:** 21.12.2021 \
+**Description:** Tabbar is integrated to main page. \
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/377)\
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/471)
+
+**Date:** 21.12.2021 \
+**Description:** I created the homepage layout. I created new event button, logout button and RecycleView for viewing events attending and events created for logged in user. \
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/379) \
+The related issues: \
+[issue](https://github.com/bounswe/2021SpringGroup6/issues/390)\
+[issue](https://github.com/bounswe/2021SpringGroup6/issues/470)
+
+
 # 27.12.2021 - 03.01.2021
+
+
+
 # 03.12.2021 - 05.01.2021
 
