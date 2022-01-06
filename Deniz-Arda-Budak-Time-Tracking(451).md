@@ -52,7 +52,9 @@ Event searching implementation is started with bugs](https://github.com/bounswe/
 # 20.12.2021 - 27.12.2021
 
 **Date:** 21.12.2021 \
-**Description:** I renamed the first activity to LoginActivity from MainActivity. The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/376)
+**Description:** I renamed the first activity to LoginActivity from MainActivity. \
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/376) \
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/472)
 
 **Date:** 21.12.2021 \
 **Description:** Tabbar is integrated to main page. \
@@ -66,7 +68,20 @@ The related issues: \
 [issue](https://github.com/bounswe/2021SpringGroup6/issues/390)\
 [issue](https://github.com/bounswe/2021SpringGroup6/issues/470)
 
+**Date:** 22.12.2021 \
+**Description:** I integrated the user's participating(attending) events endpoint.\
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/380) \ 
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/366)
 
+**Date:** 23.12.2021 \
+**Description:** I created the item layout for user's participating events. I created the Adapter for the RecyclerView which is for user's participating events. onCreateViewHolder and onBindViewHolder functions are overridden in adapter \
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/389) \ 
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/366)
+
+**Date:** 24.12.2021 \
+**Description:** SearchFragment is created. \
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/392) \ 
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/373)
 # 27.12.2021 - 03.01.2021
 
 
