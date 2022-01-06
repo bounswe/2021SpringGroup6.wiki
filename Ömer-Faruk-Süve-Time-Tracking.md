@@ -362,7 +362,7 @@ Spring Break
 
 * **Date:** 16.12.2021  
 **Task:** Folder arrangement  
-**Details:** I arranged the folders to make us writing the tasks easily. [Issue](https://github.com/bounswe/2021SpringGroup6/issues/314)        
+**Details:** I arranged the folders to make us writing the tasks easily.       
 **Duration:** 2 hours  
 **Type of Work:** Arrangement  
 
