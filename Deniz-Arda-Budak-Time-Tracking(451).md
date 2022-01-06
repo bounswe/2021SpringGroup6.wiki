@@ -49,5 +49,9 @@ Event searching implementation is started with bugs](https://github.com/bounswe/
 **Date:** 13.12.2021 \
 **Description:** I reviewed Ömer's PR: [Starting to implement Blocking Operation ](https://github.com/bounswe/2021SpringGroup6/pull/310) 
 
+# 13.12.2021 - 20.12.2021
 
+# 20.12.2021 - 27.12.2021
+# 27.12.2021 - 03.01.2021
+# 03.12.2021 - 05.01.2021
 
