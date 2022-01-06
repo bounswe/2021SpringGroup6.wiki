@@ -155,27 +155,27 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/429)
 # 03.01.2021 - 05.01.2021
 
 **Date:** 03.01.2021 \
-**Description:** I implemented adding badges to event and viewing them on User Detail Page. Moreover, while creating an event, the user is shown sport-specific badges for selection(only if there exists specific badges for that sport type).\ 
-The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/439)\
+**Description:** I implemented adding badges to event and viewing them on User Detail Page. Moreover, while creating an event, the user is shown sport-specific badges for selection(only if there exists specific badges for that sport type).   
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/439)   
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/437)
 
 **Date:** 03.01.2021 \
-**Description:** I implemented the "deleting an event" feature. The user is able to delete the events created by him/her. There is a button in the Event Detail Page for this operation, and a pop up will appear asking if the user is sure about deleting the event(I implemented a popup class for this purpose. the [commit](https://github.com/bounswe/2021SpringGroup6/pull/445/commits/b27615ab8577205f2556ece77b89e31a06ed952e) ).  \ 
-The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/445)\
+**Description:** I implemented the "deleting an event" feature. The user is able to delete the events created by him/her. There is a button in the Event Detail Page for this operation, and a pop up will appear asking if the user is sure about deleting the event(I implemented a popup class for this purpose. the [commit](https://github.com/bounswe/2021SpringGroup6/pull/445/commits/b27615ab8577205f2556ece77b89e31a06ed952e) ).   
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/445)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/442)
 
 **Date:** 03.01.2021 \
-**Description:** I added error interceptor to okhttp client to show user more obvious and clear error messages. I implemented that error interceptor on some screens.\ 
-The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/448)\
+**Description:** I added error interceptor to okhttp client to show user more obvious and clear error messages. I implemented that error interceptor on some screens.     
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/448)     
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/447)
 
-**Date:** 03.01.2021 \
-**Description:** I did a hot fix on error messages gotten from API calls and a previously confused endpoint(getting the interesteds of an events).\
+**Date:** 03.01.2021     
+**Description:** I did a hot fix on error messages gotten from API calls and a previously confused endpoint(getting the interesteds of an events).    
 The[commit](https://github.com/bounswe/2021SpringGroup6/commit/ba6ab11cd24348b78c0a0efd825545096af0b215) ). 
 
 **Date:** 04.01.2021 \
-**Description:** I implemented "showing the location of the event on Event Detail Page" feature successfully. When user clicks the button, he/she is directed to the map, which shows the location of the event as blue marker.\ 
-The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/458)\
+**Description:** I implemented "showing the location of the event on Event Detail Page" feature successfully. When user clicks the button, he/she is directed to the map, which shows the location of the event as blue marker.  
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/458)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/452)
 
 **Date:** 04.01.2021 \
