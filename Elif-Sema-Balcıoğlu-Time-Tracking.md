@@ -645,6 +645,8 @@ At the end of week 2, we started implementation, from this point I will document
   - [Add Get Posts Function](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/61290721251b8bbabb050e1828ca24f5479b86ed)
   - [Add Get Posts Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/45e9d0ac7d27e42b9ddda30e04dd9ef7772154f6)
 
+# Week 12
+
 - **30.12.2021** When we first talked about the equipments. We decided to find an external API and use it to have equipment types on our system. However, I was not able to find such API. I checked the Wikidata and found the instances of the sports equipment but most of the instances did not have labels. Therefore we decided not to have predefined equipments. I then implemented the database for equipments. Related issue [Create a DB model For Equipments and add predefined equipment types into the system #383](https://github.com/bounswe/2021SpringGroup6/issues/383), related pull request [Equipment #411](https://github.com/bounswe/2021SpringGroup6/pull/411), related commits:
   - [Add Equipment Classes](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/5694a6fa94aa31d05294129c1e36464ca1a6586a)
   - [Add Model To Init](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/f15169c37024aac423e53f40e64acf60c7a49195)
