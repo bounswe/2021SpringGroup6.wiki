@@ -85,6 +85,8 @@
              “birthDate” : Birth date of the user. It should be YYYY-MM-DD format.
              “gender” : Gender of the user. It can be male, female or decline_to_report.
              “sports” : Skill levels of the user for different sports. It is a list of dictionaries and each dictionary contain sport name and skill level
+             “latitude” : latitude of the user. not required.     
+             “longitude” : latitude of the user. not required.      
 }
 ```
 **Responses:**   
@@ -847,6 +849,8 @@ Authorization: Token <Token of the user>
              “birthDate” : Birth date of the user. It should be YYYY-MM-DD format.
              “gender” : Gender of the user. It can be male, female or decline_to_report.
              “sports” : Skill levels of the user for different sports. It is a list of dictionaries and each dictionary contain sport name and skill level
+             “latitude” : latitude of the user.    
+             “longitude” : latitude of the user.    
 }
 ```
 **Responses:**   
@@ -939,6 +943,7 @@ Authorization: Token <Token of the user>
              “familyName_visibility” : Boolean value that represents if family name information can be shown to others.  
              “birthDate_visibility” : Boolean value that represents if birth date information can be shown to others.  
              “gender_visibility” : Boolean value that represents if gender information can be shown to others.  
+             “location_visibility” : Boolean value that represents if location information can be shown to others.  
 }
 ```
 **Responses:**   
