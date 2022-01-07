@@ -431,7 +431,7 @@ android fragments to implement them within Activities. [issue1](https://github.c
 **Type of Work:** Implementation    
 
 * **Date:** 03.01.2022  
-**Task:** User Profile Deleting
+**Task:** User Profile Deleting  
 **Details:**  I have implemented the profile deleting functionality. User can delete his/her profile by clicking the _Delete Profile_ button in User profile page. [issue](https://github.com/bounswe/2021SpringGroup6/issues/360)  
 **Duration:** 2 hours  
 **Type of Work:** Implementation    
