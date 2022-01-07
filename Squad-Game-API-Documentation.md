@@ -66,7 +66,7 @@
   + [/notifications GET - Get Notifications](#notifications-get---get-notifications)
   + [/notifications/<notification_id> POST - Read Notification](#notificationsnotification_id-post---read-notification)
 * [Recommendation Related Endpoints](#recommendation-related-endpoints)
-  + [/recommendations GET - Get Recommendations](#recommendations-get---get-notifications)
+  + [/recommendations GET - Get Recommendations](#recommendations-get---get-recommendations)
 ## User Related Endpoints
 
 ### /users POST - Create a User   
