@@ -85,6 +85,7 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/373)
 
 **Date:** 24.12.2021 \
 **Description:** I started to the event search implementation. I updated the SearchFragment layout. I applied the event search endpoint. \
+The related [commit](https://github.com/bounswe/2021SpringGroup6/pull/398/commits/fbf757f42e76b87fdfb9ae82e4d1c53f877c6944)  
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/398)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/370)  
 
@@ -143,6 +144,18 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/407)
 **Date:** 29.12.2021            
 **Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/405) from Ömer.   
 
+**Date:** 29.12.2021   
+**Description:**  I have started Event Detail page design and navigation implementation. I combined the adapters for two event lists(user's created events and user's participating events) together.   
+The related [commit](https://github.com/bounswe/2021SpringGroup6/pull/406/commits/cb0a0688f57093fde36760f7a17bf5f62785b3ec)   
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/406)    
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/350)
+
+**Date:** 30.12.2021   
+**Description:**  I finished the Event Detail Page design and navigation implementation. I created EventDetailFragment and its layout , implemented click on events list, handled click listeners on screens that use the events list. The click I implemented implemented directs user to new EventDetailFragment.     
+The related [commit](https://github.com/bounswe/2021SpringGroup6/pull/406/commits/15e4e2caa58f4cfb8c8876310c1272b6ea3d05e5)   
+The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/406)    
+The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/350)
+
 **Date:** 30.12.2021 \
 **Description:** I started implementing Event Detail Page, the page on which all the information about the event will be showed(including location, the location will be showed on the map).\
 The commits: [commit1](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/a9fd9fc9b779db66d856029b033334c6a20325cc) [commit2](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/6cc265f88ac63155855945f4c8b58f645fd5e614) [commit3](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/10372baa5884fa5f1ca9a035a689b19a850eb7c5) [commit4](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/b1cd7df2c09e39acb6cdb75a06d1c5bef475bf1f) [commit5](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/10274301dd1cf45a59071a22bc290b1c4f1612ec)\
@@ -196,18 +209,13 @@ The [commit](https://github.com/bounswe/2021SpringGroup6/commit/ba6ab11cd24348b7
 **Date:** 03.12.2021                       
 **Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/440) from Ömer.     
 
-
-
 **Date:** 04.01.2021 \
 **Description:** I implemented "showing the location of the event on Event Detail Page" feature successfully. When user clicks the button, he/she is directed to the map, which shows the location of the event as blue marker.  
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/458)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/452)
 
-
 **Date:** 04.12.2021                       
 **Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/457) from Ömer.     
-
-
 
 **Date:** 04.01.2021 \
 **Description:** I merged the "Android" branch, in which all of our Android app developments were made, to the master branch of the repository.  
