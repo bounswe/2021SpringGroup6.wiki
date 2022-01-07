@@ -171,7 +171,7 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/447)
 
 **Date:** 03.01.2021     
 **Description:** I did a hot fix on error messages gotten from API calls and a previously confused endpoint(getting the interesteds of an events).    
-The[commit](https://github.com/bounswe/2021SpringGroup6/commit/ba6ab11cd24348b78c0a0efd825545096af0b215) ). 
+The [commit](https://github.com/bounswe/2021SpringGroup6/commit/ba6ab11cd24348b78c0a0efd825545096af0b215) 
 
 **Date:** 04.01.2021 \
 **Description:** I implemented "showing the location of the event on Event Detail Page" feature successfully. When user clicks the button, he/she is directed to the map, which shows the location of the event as blue marker.  
