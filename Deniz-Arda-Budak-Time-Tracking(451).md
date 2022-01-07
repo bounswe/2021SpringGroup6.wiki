@@ -100,6 +100,12 @@ The related commits: [commit1](https://github.com/bounswe/2021SpringGroup6/pull/
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/398)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/370)
 
+**Date:** 26.12.2021   
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/393) from Ömer.   
+
+**Date:** 26.12.2021   
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/395) from Ömer.   
+
 
 # 27.12.2021 - 03.01.2021
 
@@ -130,6 +136,13 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/391)
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/408)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/407)
 
+
+**Date:** 29.12.2021           
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/401) from Ömer.   
+
+**Date:** 29.12.2021            
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/405) from Ömer.   
+
 **Date:** 30.12.2021 \
 **Description:** I started implementing Event Detail Page, the page on which all the information about the event will be showed(including location, the location will be showed on the map).\
 The commits: [commit1](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/a9fd9fc9b779db66d856029b033334c6a20325cc) [commit2](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/6cc265f88ac63155855945f4c8b58f645fd5e614) [commit3](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/10372baa5884fa5f1ca9a035a689b19a850eb7c5) [commit4](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/b1cd7df2c09e39acb6cdb75a06d1c5bef475bf1f) [commit5](https://github.com/bounswe/2021SpringGroup6/pull/413/commits/10274301dd1cf45a59071a22bc290b1c4f1612ec)\
@@ -152,6 +165,10 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/416)
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/430)\
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/429)
 
+
+**Date:** 02.12.2021               
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/428) from Ömer.      
+
 # 03.01.2021 - 05.01.2021
 
 **Date:** 03.01.2021 \
@@ -169,18 +186,33 @@ The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/442)
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/448)     
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/447)
 
-**Date:** 03.01.2021     
+**Date:** 03.01.2021          
 **Description:** I did a hot fix on error messages gotten from API calls and a previously confused endpoint(getting the interesteds of an events).    
 The [commit](https://github.com/bounswe/2021SpringGroup6/commit/ba6ab11cd24348b78c0a0efd825545096af0b215) 
+
+**Date:** 03.12.2021                     
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/438) from Ömer.      
+
+**Date:** 03.12.2021                       
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/440) from Ömer.     
+
+
 
 **Date:** 04.01.2021 \
 **Description:** I implemented "showing the location of the event on Event Detail Page" feature successfully. When user clicks the button, he/she is directed to the map, which shows the location of the event as blue marker.  
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/458)  
 The related [issue](https://github.com/bounswe/2021SpringGroup6/issues/452)
 
+
+**Date:** 04.12.2021                       
+**Description:** I reviewed this [PR](https://github.com/bounswe/2021SpringGroup6/pull/457) from Ömer.     
+
+
+
 **Date:** 04.01.2021 \
 **Description:** I merged the "Android" branch, in which all of our Android app developments were made, to the master branch of the repository.  
 The related [PR](https://github.com/bounswe/2021SpringGroup6/pull/462)
+
 
 
 
