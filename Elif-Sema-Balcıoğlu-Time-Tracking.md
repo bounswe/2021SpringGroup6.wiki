@@ -613,3 +613,98 @@ At the end of week 2, we started implementation, from this point I will document
   - [Add Location To User Fields](https://github.com/bounswe/2021SpringGroup6/pull/394/commits/4d38de5574fe067596b5f0d6cb1526fd66014ce3)
   - [Add Location Validators](https://github.com/bounswe/2021SpringGroup6/pull/394/commits/93d24ab36f661f0e1e31eea0e5f0adf74817d34a)
   - [Update Visibility Filter](https://github.com/bounswe/2021SpringGroup6/pull/394/commits/8281a6ae811befecc3422bcfb736256188623aac)
+
+- **25.12.2021** According to requirement 1.3.2.3.2 Who can post or see the posts on this page can be adjusted by the event creator. I started by adding two fields to the events. canEveryoneSeePosts and canEveryonePostPosts, these fields indicate who has the permissions to post and see event discussions. When true, everyone has access when false, only event creators, participants and spectators can see or post event discussions. Related issue [Create an Endpoint to not allow for some users to comment or create a discussion post #348](https://github.com/bounswe/2021SpringGroup6/issues/348), related pull request [Discussion Related Endpoints #399](https://github.com/bounswe/2021SpringGroup6/pull/399), related commits:
+  - [Add canEveryonePostPosts and canEveryoneSeePosts Fields](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/285d33d345dd4786c984fc49dc226f5a62ed03ee)
+  - [Add DiscussionPost and DiscussionComment Classes](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/02808a76bb4241cb2390a96fbbdd51db2d622ce4)
+  - [Make canEveryoneSeePosts and canEveryonePostPosts Not Required](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/31ae4f739412ae405d7e78cba1caf1aa67323911)
+
+- **26.12.2021** Users should be able to post discussion posts related to the events. I started by creating a database for the discussion posts. Discussion posts have the image and text parts. Then I implemented the POST endpoint to create posts. I wrote unit test for the endpoint and API documentation. Related issue [Create an Endpoint to Create a Discussion Post for an Event #345](https://github.com/bounswe/2021SpringGroup6/issues/345), related pull request [Discussion Related Endpoints #399](https://github.com/bounswe/2021SpringGroup6/pull/399), related commits:
+  - [Add Create Post Function](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/18fe85b2b7093df398e5e56f27b52eb3f9ac5125)
+  - [Add Post and Comment Validation](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/30e13f61274590847bab3c2a3c5303b7b537f2a6)
+  - [Add Post Post Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/1abd62e92baf814f50d2e4edabfdf101cb685ad1)
+  - [Add Discussion Test](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/8bcda712af19697c3d2e8e32752c4813e046d2c1)
+  - [Return Post Id](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/af9a9501c5dfb1fd42c246e5f4c7a780d7b598c7)
+
+- **26.12.2021** Users should be able to delete discussion posts related to the events. I implemented a new endpoint to enable users to delete discussion posts. The users that can delete a post are event creators and user who created the post. Related issue [Create an Endpoint to Delete a Discussion Post for an Event #346](https://github.com/bounswe/2021SpringGroup6/issues/346), related pull request [Discussion Related Endpoints #399](https://github.com/bounswe/2021SpringGroup6/pull/399), related commits:
+  - [Add Delete Post Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/40acd0f366d2ab9560fa15136be8b26131da1cc2)
+  - [Delete Request Method](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/237d579dea9622dc8f629638c3267e032f64aefc)
+  - [Add Discussion Urls](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/b805e0afa912caead1c323ad0f1f19e42a3149aa)
+  - [Add Discussion Test](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/8bcda712af19697c3d2e8e32752c4813e046d2c1)
+
+
+- **26.12.2021** Users should be able to post comments to event discussion posts created by other users and also be able to delete them. I implemented  new enpoints that enables users to comment on posts and delete. I created a new database for this purpose and each comment is connected to a discussion post. Related issue [Create an Endpoint to Add Comments to the Discussions #347](https://github.com/bounswe/2021SpringGroup6/issues/347), related pull request [Discussion Related Endpoints #399](https://github.com/bounswe/2021SpringGroup6/pull/399), related commits:
+  - [Add Comment Post Function](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/ec30c37982faf89fb087b9b7c46a62deb252d4a0)
+  - [Add Post and Comment Validation](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/30e13f61274590847bab3c2a3c5303b7b537f2a6)
+  - [Add Post Comment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/13a3fdf42fd661f04ac385afbca768419aaa01de)
+  - [Add Discussion Test](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/8bcda712af19697c3d2e8e32752c4813e046d2c1)
+  - [Add Delete Comment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/ec7a5f33ca602743799c3eedd867675b91587193)
+
+
+- **26.12.2021** The functionality of getting discussion posts and comments of an event. For the posts on events I chose the schema SocialMediaPosting. And for the comments Comment schema is used. The “comment” property of the SocialMediaPosting combines the discussions to comments. I therefore created an GET endpoint for users to get event posts and comments.  Related issue [Create an Endpoint to Add Comments to the Discussions #347](https://github.com/bounswe/2021SpringGroup6/issues/347), related pull request [Discussion Related Endpoints #399](https://github.com/bounswe/2021SpringGroup6/pull/399), related commits:
+  - [Add Get Posts Function](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/61290721251b8bbabb050e1828ca24f5479b86ed)
+  - [Add Get Posts Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/399/commits/45e9d0ac7d27e42b9ddda30e04dd9ef7772154f6)
+
+- **30.12.2021** When we first talked about the equipments. We decided to find an external API and use it to have equipment types on our system. However, I was not able to find such API. I checked the Wikidata and found the instances of the sports equipment but most of the instances did not have labels. Therefore we decided not to have predefined equipments. I then implemented the database for equipments. Related issue [Create a DB model For Equipments and add predefined equipment types into the system #383](https://github.com/bounswe/2021SpringGroup6/issues/383), related pull request [Equipment #411](https://github.com/bounswe/2021SpringGroup6/pull/411), related commits:
+  - [Add Equipment Classes](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/5694a6fa94aa31d05294129c1e36464ca1a6586a)
+  - [Add Model To Init](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/f15169c37024aac423e53f40e64acf60c7a49195)
+
+- **30.12.2021** : Using the above database models, I implemented endpoints for users to create, get and delete equipment. Each equipment must be related to a sport type. Related pull request [Equipment #411](https://github.com/bounswe/2021SpringGroup6/pull/411), related commits:
+  - [Add Create Equipment Function](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/53109f43fc73f3a347c657c3bd803ab4d91653df)
+  - [Add Create Equipment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/5e42c640d6b29b98726b0aca957c5ce35d0f1fb5)
+  - [Add Equipment Validation](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/1bf0149cd0971f10469dab8750cd5c6eb34684fe)
+  - [Add Views To Init](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/46d34ba582c120222d2bc266f29fbb3963802ac4)
+  - [Add Urls](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/ad0cca72e7a0ab41aa86af8148a90869ecdb85bf)
+  - [Add Test Create Equipment](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/98ca71e340eb00121724dba8ab6e3c32dfc031bc)
+  - [Add Get Equipment Function](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/f6500186556043d72be7aa0f0220b5232b19c6d6)
+  - [Add Get Equipment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/6fc6dd12de03df5a0c122b3e5b2ea4ab341c10ee)
+  - [Add Delete Equipment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/c5be15f527f5be26f1cb2ea939dcdc9aeef4dbd3)
+
+- **30.12.2021** : For the equipments I implemented the discussion functionality. It is highly similar to event dicsussion. Related issues [Create an Endpoint to Add discussion to the equitment #386](https://github.com/bounswe/2021SpringGroup6/issues/386), [Create an Endpoint to delete equipment posts #387](https://github.com/bounswe/2021SpringGroup6/issues/387). Related pull request [Equipment #411](https://github.com/bounswe/2021SpringGroup6/pull/411), related commits:
+  - [Add Create Equipment Post Function](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/69540b2863ee70c29fe07a3e4cc1a616c5bfc42f)
+  - [Add Create Equipment Post Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/fc0ef14809fe023d9748ce76a03917ac348333aa)
+  - [Add Equipment Validation](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/1bf0149cd0971f10469dab8750cd5c6eb34684fe)
+  - [Add Test Equipment Discussion](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/7af675c8ef3ca8f608107fd0f25b60334175a22f)
+  - [Add Delete Equipment Post Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/1a305c3f9f406250593766dd6eb4e01149de8fb4)
+  - [Add Create Equipment Comment Function](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/7d8cd510bd6c02003fb6d944a4f16ba68b9459dc)
+  - [Add Create Equipment Comment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/25aa675c708ed7622cac8dead9e8317f2fc4dedb)
+  - [Add Delete Equipment Comment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/4a56c477f9b3afee90fc8d1e39b17f4f620e1630)
+  - [Add Get Equipment Posts Function](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/17cfb051c1be6a2e832c46ccd787cc98e9fac472)
+  - [Add Get Equipment Posts Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/f97504d2dcfff7a143c2dad16f577e5f4066f6f8)
+
+- **30.12.2021** : For the search, creator, location, sport, and the name of the equipment can be used. For these filters I implemented the necessary validation. I wrote the class function and the endpoint. Related issues [Create a Search Endpoint for equipment posts #388
+](https://github.com/bounswe/2021SpringGroup6/issues/388). Related pull request [Equipment #411](https://github.com/bounswe/2021SpringGroup6/pull/411), related commits:
+  - [Add Search Equipment Functions](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/e5b7a57b4de0a71703c28c85163470b328cc7b3b)
+  - [Add Search Equipment Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/4f6a6afffddbd753d97367158300eac558a9eae0)
+  - [Add Test Search Equipment](https://github.com/bounswe/2021SpringGroup6/pull/411/commits/64caf7fce44925c021c0e87bebc91c37754a4053)
+
+- **1.1.2022** : According to requirement 1.4.1.2, users should be able to request new badges from the system. I implemented a new endpoint where registered users can send badge requests to the system.  Related issues [Create a DB Model and An Endpoint For New Badge Requests #344](https://github.com/bounswe/2021SpringGroup6/issues/344). Related pull request [New badge request #418](https://github.com/bounswe/2021SpringGroup6/pull/418), related commits:
+  - [Add Badge Request Model](https://github.com/bounswe/2021SpringGroup6/pull/418/commits/7706ef1bc475c0cd8f3820f72fc82ae8b30f09e5)
+  - [Add New Badge Request Function](https://github.com/bounswe/2021SpringGroup6/pull/418/commits/803598e9f0e5a67bf99073e1b5c96e3499ef3e44)
+  - [Add New Badge Request Validation](https://github.com/bounswe/2021SpringGroup6/pull/418/commits/03593f46e5014ba31c64e728a55825bd1db6a41f)
+  - [Add New Badge Request Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/418/commits/0ede61be8a2750d527e7aaff3c4cf946f99cb5d8)
+
+- **1.1.2022** : Users should not be able to add themselves as participants or send requests after the event start date. Since I wrote the participation related codes on the previous milestone, I just added the necessary checks to make sure other users cannot change participation status after the event start date. Related issues [Add Date Check for Participation Request #341](https://github.com/bounswe/2021SpringGroup6/issues/341). Related pull request [Check Participation Date #419](https://github.com/bounswe/2021SpringGroup6/pull/419), related commits:
+  - [Check if startDate is passed](https://github.com/bounswe/2021SpringGroup6/pull/419/commits/28017d6cca11d97f80aaae5eaba6552611c3168f)
+  - [Add Time Passed Response To Endpoints](https://github.com/bounswe/2021SpringGroup6/pull/419/commits/d54737bbac21c9e5127db798df1391a2137c95c2)
+  - [Add Time Passed Tests](https://github.com/bounswe/2021SpringGroup6/pull/419/commits/9754c31db7923490953f38baa9dd71cfbb8bcc66)
+
+
+- **1.1.2022** : I wrote the functionality of adding a badge to an event on the previous milestone but the event creators did not have the chance to delete those badges. I implemented an new DELETE endpoint for event creators to delete badges that will be given after the event. Related issues [Create an Endpoint to delete a badge for particular Event #342](https://github.com/bounswe/2021SpringGroup6/issues/342). Related pull request [Delete event badge #423](https://github.com/bounswe/2021SpringGroup6/pull/423), related commits:
+  - [Add Delete Event Badge Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/423/commits/c06f300f0b6fbb1c4197e60018c11a73a79d0a8d)
+  - [Add Delete Badge Test](https://github.com/bounswe/2021SpringGroup6/pull/423/commits/b32e87191a416e9a7b29bac134bcbd764cf13c75)
+
+- **2.1.2022** : To have sport-specific functionality, we decided to implement sport specific badges. We added a sport field to the badges model additional to wikidata and name. This was events related to a specific sport can have more personalized badges. This also affects other endpoints that return badges so I fixed them also. I corrected the database model and wrote an endpoint to return badges specific to a sport. Related issues [Add Sport Specific Badges #422](https://github.com/bounswe/2021SpringGroup6/issues/422). Related pull request [Sport Specific Badges #425](https://github.com/bounswe/2021SpringGroup6/pull/425), related commits:
+  - [Add Sport To Badge Model](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/e7544f8876096e3f291806d651fcf28cdac11c54)
+  - [Add Get Sport Badges Endpoint](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/46a70dd2ed093d4d3796e654a765c2f02ecef04a)
+  - [Add Endpoint Url](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/ba236c54a50a110c816a5f25bbef01944bf372f5)
+  - [Add Sport Badge Test](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/4a5379e0b1f98738036e34e8ddecfb4fa0eb0113)
+  - [Add Sport Specific Badges](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/594c1e35b2cc9f59ccdf68f68edcf4b4ac394083)
+  - [Add Null To Sports](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/6bba321d9924711823eed09a57f83450cd9b4e9e)
+  - [Fix Adding Predefined Badges To System](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/1bf4752eec3f030691fdd9ceb80d82ab33345b30)
+  - [Fix Get Event Badges](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/9d8e5d9f48940cc1c3f302adf996ec254e2a79e4)
+  - [Fix Get User Badges](https://github.com/bounswe/2021SpringGroup6/pull/425/commits/0fee38be1f10ad69938c702c4b66c95b931ce60f)
+
+- **3.1.2022** : While checking whether user has allowed the badge_visibility and returning the information based on that information, the check line was not working correctly and was giving error when no token is given. Berk opened an issue for the bug and I fixed it. Related issues 
+[Bug in get user badges endpoint. #454](https://github.com/bounswe/2021SpringGroup6/issues/454). Related pull request [Bug in get user badges endpoint #455](https://github.com/bounswe/2021SpringGroup6/pull/455), related commits:
+  - [Update user\_views.py](https://github.com/bounswe/2021SpringGroup6/pull/455/commits/3e22044f883cc18689b631e6d9bc6bc5840e8cb5)
