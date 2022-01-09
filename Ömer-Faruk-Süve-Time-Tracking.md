@@ -437,3 +437,9 @@ android fragments to implement them within Activities. [issue1](https://github.c
 **Type of Work:** Implementation    
 
 ## _Final Customer Presentation_  
+
+* **Date:** 06.01.2022  
+**Task:** Creating APK file for Android  
+**Details:**  I have created APK file for our Android Sports Platform app called Squad Game. [commit](https://github.com/bounswe/2021SpringGroup6/commit/b6b7ca02fa8f370e3d92097c8fe0df87528ebbcd)  
+**Duration:** 1 hours  
+**Type of Work:** Study/Implementation   
