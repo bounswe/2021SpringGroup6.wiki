@@ -1,3 +1,66 @@
+# 3-9 January
+* Delete operations: account and event   
+
+I noticed that deleting an event is important because this is the way to cancel an event. I also noticed we should give users the opportunity to delete their accounts. So, I added these two features.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/485    
+PR: https://github.com/bounswe/2021SpringGroup6/pull/486      
+
+Duration: 1 hour
+
+##
+* Display available badges
+
+After finishing the above tasks, I felt finished and thought of extra features. I decided to add a system badges page so that users can see what they can give or receive.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/483    
+PR: https://github.com/bounswe/2021SpringGroup6/pull/484  
+
+Duration: 1 hour
+
+##
+* Development in frontend: complete participation function
+
+I started working on event participation function before milestone 2 because it looks nice and it may bring us some extra points. I finished the work before the milestone 3. Honestly, the old version was very buggy and creating the final product took time. However, it was not because of the old version’s bugs, it was because there were actually many things to do and many things to take into account.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/481    
+PR: https://github.com/bounswe/2021SpringGroup6/pull/482    
+
+Duration: 4 hours
+
+##
+* Feature: users may follow/block each other
+
+As mentioned before, we want users to interact with each other. I implemented follow/block functionality and changed profile view’s deficiencies based on the block scenario.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/479    
+PR: https://github.com/bounswe/2021SpringGroup6/pull/480    
+
+Duration: 4 hours
+
+## 
+* Add feature to profile view page: events
+
+We want the user to interact with each other easily. To do that, we planned to add follow feature, recommendation stream and enriched profile page. So, my duty was to add the events tab to the profile page. I did it but I added only the event a user created, I forgot to add the events a user participated in.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/477    
+https://github.com/bounswe/2021SpringGroup6/pull/478    
+
+Duration: 2 hours
+
+##
+* Add features to profile page: badges
+
+As badges feature is added to the application, we should display it in the user profile page. I added a new tab to the profile page and created containers for different kinds of badges a user can have.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/475    
+PR: https://github.com/bounswe/2021SpringGroup6/pull/476    
+
+Duration: 2 hours
+
+## 
+* Add profile info privacy funtion   
+
+Profile information privacy is an important aspect. We did not add it until milestone 3. This is because it was my job and I prioritize other features in milestone 2. I did this as my first job for milestone 3.   
+Issue: https://github.com/bounswe/2021SpringGroup6/issues/469    
+PR: https://github.com/bounswe/2021SpringGroup6/pull/474    
+
+Duration: 4 hours
+
 # 6-12 Dec   
 * Finish Event Page   
 
