@@ -1484,6 +1484,8 @@ Example Response:
              “maxSkillLevel” : Maximum skill level of the users for the event. required
              “acceptWithoutApproval” : Boolean indicating whether approval from the organizer is required for participating. required
              “duration” : Duration of the event in minutes. required
+             "canEveryoneSeePosts": If everyone can see posts. default true. not required
+             "canEveryonePostPosts": If everyone can post posts. default true. not required
 }
 ```
 **Expected Response When No Error:**
