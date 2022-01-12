@@ -1817,7 +1817,7 @@ Example Response:
              “country” : Country information.   
              “sport” : Sport type information.  
              “skillLevel” : List of skill levels.
-             “sortBY” : Attribute that will be used to sort events.(It can be distance, startDate, or skillLevel)
+             “sortBy” : Attribute that will be used to sort events.(It can be distance, startDate, or skillLevel)
              “order” : Either ascending or descending
 }
 ```
